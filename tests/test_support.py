@@ -121,12 +121,14 @@ def test_a_customers_login_does_not_open_the_desk(web):
     assert browser(web).post("/api/desk/sign-in", json={"email": "nisha@example.com", "password": PASSWORD}).status_code == 403
 
 
-def test_google_opens_the_desk_only_for_an_account_an_approver_linked(start, monkeypatch):
+def test_google_opens_the_desk_only_for_an_account_an_approver_connected(start, monkeypatch):
     web = start(GOOGLE_CLIENT_ID="our-shop")
     monkeypatch.setattr(accounts, "from_google", lambda token, _: {"google": f"g-{token}", "email": f"{token}@example.com", "name": token})
-    stranger = browser(web).post("/api/desk/google", json={"credential": "priya", "join": True})
-    assert (stranger.status_code, stranger.json()["detail"][:40]) == (403, "No approver uses that Google account. Si")
-    assert approver(web).post("/api/desk/google", json={"credential": "priya"}).json()["google"] is True
+    stranger = browser(web)
+    refused = stranger.post("/api/desk/google", json={"credential": "priya", "join": True})
+    assert (refused.status_code, refused.json()["detail"]) == (404, "priya@example.com is not connected to an approver yet.")
+    assert stranger.get("/api/desk/state").status_code == 401 and web.service.desk.store.person("approver", "Priya") is None  # nothing was saved
+    assert approver(web).post("/api/desk/google", json={"credential": "priya"}).json()["google"] is True  # signed in with a staff code, so it is theirs
     assert browser(web).post("/api/desk/google", json={"credential": "priya"}).json()["name"] == "Priya"
 
 

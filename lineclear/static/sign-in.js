@@ -13,12 +13,24 @@ const field = (id, label, more) => [el("label", { htmlFor: id }, label),
   el("input", { id, name: id, required: true, autocapitalize: "off", spellcheck: false, "aria-describedby": "wrong", ...more })];
 const other = (text, step) => el("button", { type: "button", className: "swap", onclick: () => show(step) }, text);
 
+const codeField = () => field("code", "Your staff code", { type: "password", autocomplete: "current-password", maxLength: 40 });
+const WHERE = "The codes are printed where the app was started.";
+
 const STEPS = {
   code: () => ({
-    title: "Support team",
-    parts: [field("code", "Your staff code", { type: "password", autocomplete: "current-password", maxLength: 40 })],
-    button: "Sign in", more: [other("Use your email instead", "email")], hint: "The codes are printed where the app was started.",
+    title: "Support team", parts: [codeField()],
+    button: "Sign in", more: [other("Use your email instead", "email")], hint: WHERE,
     send: async ({ code }) => { const me = await api("/api/desk/code", { code }); me.email ? enter() : show("login"); },
+  }),
+  // They pressed Google first, and no approver has that account yet. Their code connects it.
+  connect: () => ({
+    title: "Connect Google",
+    parts: [el("p", { className: "hint" }, `${account.about} Enter your staff code once. Next time, Google is enough.`), codeField()],
+    button: "Connect and sign in", more: [other("Go back", "code")], hint: WHERE,
+    send: async ({ code }) => {
+      await api("/api/desk/code", { code });
+      try { await api("/api/desk/google", { credential: account.credential }); enter(); } catch (error) { show("login", error.message); }
+    },
   }),
   email: () => ({
     title: "Support team",
@@ -35,7 +47,7 @@ const STEPS = {
   }),
 };
 
-let step, wrong;
+let step, wrong, account;
 
 function enter() {
   scene.pull(1);
@@ -48,8 +60,12 @@ function show(name, problem = "") {
   const google = el("div", { className: "google" });
   face.replaceChildren(el("h2", {}, step.title), ...step.parts.flat(), wrong, el("button", { className: "big" }, step.button), google, ...step.more,
     ...(step.hint ? [el("p", { className: "hint" }, step.hint)] : []));
-  googleButton(door.google, google, async ({ credential }) => {
-    try { await api("/api/desk/google", { credential }); enter(); } catch (error) { wrong.textContent = error.message; }
+  if (name !== "connect") googleButton(door.google, google, async ({ credential }) => {
+    try { await api("/api/desk/google", { credential }); enter(); } catch (error) {
+      if (error.status !== 404) return void (wrong.textContent = error.message);
+      account = { credential, about: error.message };
+      show("connect");
+    }
   }, name === "login" ? "continue_with" : "signin_with");
   $("input", face).focus();
 }

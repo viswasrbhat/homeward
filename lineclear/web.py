@@ -745,14 +745,14 @@ def staff_sign_in(body: Login, request: Request, response: Response) -> dict:
 
 @app.post("/api/desk/google")
 def staff_google(body: GoogleToken, request: Request, response: Response, desk: DeskDep) -> dict:
-    """Opens the desk for a Google account an approver has linked. Links it, if they are signed in already."""
+    """Opens the desk for a Google account an approver has connected. Connects it, if they are signed in already."""
     who, name = _ask_google(body, request), _signed_in(request)
     if name:
         desk.store.change("approver", name, google=who["google"], email=who["email"])
         return _start_shift(request, response, name)
     known = desk.store.by_login("approver", "google", who["google"])
-    if not known:
-        raise HTTPException(403, "No approver uses that Google account. Sign in with your staff code first, then link it.")
+    if not known:  # the page asks for their staff code next, and then connects the account
+        raise HTTPException(404, f"{who['email']} is not connected to an approver yet.")
     return _start_shift(request, response, known["name"])
 
 

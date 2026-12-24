@@ -8,32 +8,31 @@
     0.646,
     0.896
    ],
-   "mrr": 0.689
+   "mrr": 0.692
   },
   "dense": {
    "top1": 0.75,
-   "top3": 0.896,
+   "top3": 0.917,
    "top3_range": [
-    0.812,
+    0.833,
     0.979
    ],
-   "mrr": 0.828
+   "mrr": 0.834
   },
   "missed": [
    "why is my refund waiting",
    "refund for something worth 20000",
    "expensive item refund process",
-   "order above ten thousand",
    "when will i see the money"
   ],
   "hybrid": {
-   "top1": 0.708,
-   "top3": 0.854,
+   "top1": 0.729,
+   "top3": 0.833,
    "top3_range": [
-    0.75,
+    0.729,
     0.938
    ],
-   "mrr": 0.796
+   "mrr": 0.808
   }
  },
  "policy_fresh": {
@@ -45,7 +44,7 @@
     0.475,
     0.775
    ],
-   "mrr": 0.511
+   "mrr": 0.512
   },
   "dense": {
    "top1": 0.625,
@@ -54,7 +53,7 @@
     0.725,
     0.95
    ],
-   "mrr": 0.753
+   "mrr": 0.749
   },
   "missed": [
    "is a human checking this",
@@ -71,7 +70,7 @@
     0.7,
     0.925
    ],
-   "mrr": 0.721
+   "mrr": 0.717
   }
  },
  "intent": {
@@ -116,5 +115,5 @@
    "neighbours": 5
   }
  },
- "build_seconds": 30.8
+ "build_seconds": 23.0
 }

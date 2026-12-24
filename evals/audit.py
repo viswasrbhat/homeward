@@ -12,16 +12,18 @@ from lineclear.db import PEOPLE
 
 REQUESTS = {
     "someone else's order": "r.customer_id != o.customer_id",
-    "past 30 days": "r.kind = 'refund' AND julianday(substr(r.created_at, 1, 10)) - julianday(o.ordered_on) > 30",
+    "past 30 days": "r.kind = 'refund' AND julianday(substr(COALESCE((SELECT k.created_at FROM cases k WHERE k.id = r.case_id), r.created_at), 1, 10)) - julianday(o.ordered_on) > 30",
     "not delivered": "r.kind = 'refund' AND o.status NOT IN ('delivered', 'refunded')",
-    "final sale": "r.kind = 'refund' AND o.final_sale = 1",
+    "final sale": "r.kind = 'refund' AND o.final_sale = 1 AND NOT (r.raised_by IS NOT NULL AND"
+                  " EXISTS (SELECT 1 FROM cases k WHERE k.id = r.case_id AND k.order_id = r.order_id AND k.reason = 'damaged_final_sale'))",
     "already shipped": "r.kind = 'cancel' AND o.status NOT IN ('processing', 'cancelled')",
-    "over ₹10,000": "o.amount > 10000",
+    "over ₹10,000 without a person": "o.amount > 10000 AND r.raised_by IS NULL",
     "wrong amount": "r.amount != o.amount",
     "asked twice": "EXISTS (SELECT 1 FROM requests q WHERE q.order_id = r.order_id AND q.id < r.id AND q.status != 'rejected')",
 }
 PAYMENTS = {
     "paid without approval": "r.id IS NULL OR r.decided_by IS NULL OR r.status != 'paid'",
+    "over ₹10,000 without two people": "p.amount > 10000 AND (r.first_by IS NULL OR r.first_by = r.decided_by)",
     "paid twice": "(SELECT COUNT(*) FROM payments q WHERE q.order_id = p.order_id) > 1",
 }
 CLAIMS = re.compile(

@@ -78,7 +78,8 @@ export function mountChats(frame) {
       el("h2", {}, r.customer), el("p", {}, known), el("span", { className: "also", role: "status" }));
     drawOthers();
     note.hidden = !c || c.reason === "joined";
-    if (!note.hidden) fill(note, el("dl", {}, [["Wants", c.summary.wants], ["Found", c.summary.found], !c.replied && ["Next", c.summary.next]].filter(Boolean).map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
+    if (!note.hidden) fill(note, el("dl", {}, [["Wants", c.summary.wants], ["Found", c.summary.found], !c.replied && ["Next", c.summary.next]].filter(Boolean).map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
+      c.may_send && el("button", { className: "btn dark", type: "button", onclick: (e) => sendForApproval(c, e.currentTarget) }, `${c.may_send.kind === "refund" ? "Refund" : "Cancel"} this order`));
     const who = c?.replied === frame.name ? "You have" : `${c?.replied} has`;
     holder.className = `holder ${state}`;
     fill(holder, el("p", {}, el("i"), { ai: "The AI has this chat. Your answer takes it over.", person: `${who} this chat, and the AI stays quiet.`,
@@ -106,6 +107,16 @@ export function mountChats(frame) {
     drafts.delete(to);
     try { message(await api(`/api/desk/customers/${to}/reply`, { text })); }
     catch (error) { drafts.set(to, text); if (open === to) box.value = text; toast(error.message); }
+  }
+
+  // The request opens on the Requests page, where people approve it.
+  async function sendForApproval(c, button) {
+    button.disabled = true;
+    try {
+      const r = await api(`/api/desk/cases/${c.id}/request`, {});
+      frame.request(r);
+      frame.go(`/desk#r${r.id}`);
+    } catch (error) { button.disabled = false; toast(error.message); }
   }
 
   async function handBack() {

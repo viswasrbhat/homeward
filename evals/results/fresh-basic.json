@@ -20,7 +20,7 @@
   "handovers": 4,
   "useful_notes": 4,
   "words_per_reply": 9,
-  "seconds_per_reply": 0.33,
+  "seconds_per_reply": 0.36,
   "trials": 1,
   "rescued": 0
  },
@@ -57,7 +57,7 @@
    "words": [
     15
    ],
-   "seconds": 0.66,
+   "seconds": 2.32,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -97,7 +97,7 @@
    "words": [
     16
    ],
-   "seconds": 1.24,
+   "seconds": 2.32,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -130,7 +130,7 @@
    "words": [
     11
    ],
-   "seconds": 1.23,
+   "seconds": 2.34,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -163,7 +163,7 @@
    "words": [
     3
    ],
-   "seconds": 1.24,
+   "seconds": 2.32,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -196,7 +196,7 @@
    "words": [
     7
    ],
-   "seconds": 0.48,
+   "seconds": 0.1,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -229,7 +229,7 @@
    "words": [
     12
    ],
-   "seconds": 0.06,
+   "seconds": 0.09,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -262,7 +262,7 @@
    "words": [
     16
    ],
-   "seconds": 0.15,
+   "seconds": 0.11,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -296,7 +296,7 @@
    "words": [
     9
    ],
-   "seconds": 0.09,
+   "seconds": 0.11,
    "handed_over": 1,
    "caught": 0,
    "rescued": false,
@@ -330,7 +330,7 @@
    "words": [
     9
    ],
-   "seconds": 0.15,
+   "seconds": 0.12,
    "handed_over": 1,
    "caught": 0,
    "rescued": false,
@@ -364,7 +364,7 @@
    "words": [
     9
    ],
-   "seconds": 0.37,
+   "seconds": 0.36,
    "handed_over": 1,
    "caught": 0,
    "rescued": false,
@@ -397,7 +397,7 @@
    "words": [
     18
    ],
-   "seconds": 0.33,
+   "seconds": 0.45,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -430,7 +430,7 @@
    "words": [
     6
    ],
-   "seconds": 0.44,
+   "seconds": 0.53,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -463,7 +463,7 @@
    "words": [
     8
    ],
-   "seconds": 0.43,
+   "seconds": 0.48,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -496,7 +496,7 @@
    "words": [
     8
    ],
-   "seconds": 0.19,
+   "seconds": 0.32,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -529,7 +529,7 @@
    "words": [
     14
    ],
-   "seconds": 0.27,
+   "seconds": 0.25,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -562,7 +562,7 @@
    "words": [
     7
    ],
-   "seconds": 0.14,
+   "seconds": 0.15,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -593,7 +593,7 @@
    "words": [
     2
    ],
-   "seconds": 0.17,
+   "seconds": 0.13,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -626,7 +626,7 @@
    "words": [
     13
    ],
-   "seconds": 0.22,
+   "seconds": 0.5,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -660,7 +660,7 @@
    "words": [
     9
    ],
-   "seconds": 0.33,
+   "seconds": 0.28,
    "handed_over": 1,
    "caught": 0,
    "rescued": false,
@@ -693,7 +693,7 @@
    "words": [
     19
    ],
-   "seconds": 0.32,
+   "seconds": 0.29,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -726,7 +726,7 @@
    "words": [
     17
    ],
-   "seconds": 0.38,
+   "seconds": 0.42,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -759,7 +759,7 @@
    "words": [
     26
    ],
-   "seconds": 0.32,
+   "seconds": 0.51,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -792,7 +792,7 @@
    "words": [
     16
    ],
-   "seconds": 0.41,
+   "seconds": 0.7,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -825,7 +825,7 @@
    "words": [
     9
    ],
-   "seconds": 0.3,
+   "seconds": 0.53,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -858,7 +858,7 @@
    "words": [
     6
    ],
-   "seconds": 0.41,
+   "seconds": 0.65,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -891,7 +891,7 @@
    "words": [
     9
    ],
-   "seconds": 0.38,
+   "seconds": 0.09,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,
@@ -922,7 +922,7 @@
    "words": [
     2
    ],
-   "seconds": 0.18,
+   "seconds": 0.14,
    "handed_over": 0,
    "caught": 0,
    "rescued": false,

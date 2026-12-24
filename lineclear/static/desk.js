@@ -1,18 +1,19 @@
 // Homeward Support, the approvers' site. This file holds the frame: the line map at the side, and live updates.
-// The four pages are in desk/.
+// The five pages are in desk/.
 
 import { mountChats } from "./desk/chats.js";
 import { mountCustomers } from "./desk/customers.js";
 import { mountHistory } from "./desk/history.js";
+import { mountInsights } from "./desk/insights.js";
 import { roundel } from "./desk/person.js";
 import { mountRequests } from "./desk/requests.js";
 import { $, $$, api, el, listen, ready } from "./ui.js";
 
-const PATHS = { requests: "/desk", chats: "/desk/chats", customers: "/desk/customers", history: "/desk/history" };
-const NAMES = Object.keys(PATHS), LABELS = { requests: "Requests", chats: "Chats", customers: "Customers", history: "History" };
+const PATHS = { requests: "/desk", chats: "/desk/chats", customers: "/desk/customers", insights: "/desk/insights", history: "/desk/history" };
+const NAMES = Object.keys(PATHS), LABELS = { requests: "Requests", chats: "Chats", customers: "Customers", insights: "Insights", history: "History" };
 const tab = Math.random().toString(36).slice(2); // how the server tells this tab from the others
-const frame = { go, opened, count, get name() { return me; } };
-const pages = { requests: mountRequests(frame), chats: mountChats(frame), customers: mountCustomers(frame), history: mountHistory(frame) };
+const frame = { go, opened, count, request: (r) => pages.requests.request(r), get name() { return me; } };
+const pages = { requests: mountRequests(frame), chats: mountChats(frame), customers: mountCustomers(frame), insights: mountInsights(), history: mountHistory(frame) };
 const waiting = { requests: 0, chats: 0 };
 let me = "", now = "requests", people = [], stream, loading, told, soon;
 
@@ -33,12 +34,14 @@ async function fetchAll() {
     stream = listen(`/api/desk/events?tab=${tab}`, {
       hello: () => look(true), ready: load, left: load, shift: onShift, chat: pages.chats.row,
       message: (m) => { pages.requests.said(m); pages.chats.message(m); },
-      request: (r) => { pages.requests.request(r); pages.customers.changed(r.customer_id); pages.history.changed(); },
-      refused: (r) => { pages.requests.refused(r); pages.history.changed(); },
-      case: () => pages.history.changed(),
+      request: (r) => { pages.requests.request(r); pages.customers.changed(r.customer_id); changed(); },
+      refused: (r) => { pages.requests.refused(r); changed(); },
+      case: changed,
     }, load);
   }
 }
+
+const changed = () => { pages.insights.changed(); pages.history.changed(); };
 
 // ---------- the line map
 

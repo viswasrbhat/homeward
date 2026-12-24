@@ -8,7 +8,7 @@ import { $, api, el, listen, ready, rupees, toast } from "./ui.js";
 const main = $("#main"), scene = mountScene($("#scene")), pick = $("#who"), address = new URL(location);
 let who = address.searchParams.get("as") || "asha", stream, loading;
 
-const chat = mountChat($("#chat"), { base: "" });
+const chat = mountChat($("#chat"), { base: "", photos: true });
 const desk = mountApprovals({ list: $("#list"), done: $("#done"), work: $("#work"), scene, both: true, onChange, onName: lookAs });
 const load = () => (loading ??= fetchAll().finally(() => { loading = null; }));
 

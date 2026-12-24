@@ -3,7 +3,7 @@
 import { $, api, el, fill, rupees, toast } from "../ui.js";
 import { when } from "./person.js";
 
-const TONE = [[/paid back|approved/, "paid"], [/refused|rejected|stopped|wrong/, "blocked"], [/person|asked/, "pending"]];
+const TONE = [[/paid back|approved/, "paid"], [/refused|rejected|stopped|wrong/, "blocked"], [/person|asked|sent a/, "pending"]];
 const capital = (text) => text[0].toUpperCase() + text.slice(1);
 
 export function mountHistory(frame) {

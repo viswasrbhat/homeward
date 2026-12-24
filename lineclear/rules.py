@@ -10,8 +10,11 @@ from typing import Literal
 
 WINDOW_DAYS = 30
 CHAT_LIMIT = 10_000
+DAMAGED = ("damaged", "wrong_item")
 
 Kind = Literal["refund", "cancel"]
+# What the agent hands to a person, who may then send it for approval. The reason is what the rules go by.
+FOR_PEOPLE = {"over_limit": "other", "damaged_final_sale": "damaged"}
 Outcome = Literal["allow", "refuse", "escalate", "not_found"]
 
 
@@ -37,6 +40,11 @@ class Verdict:
         return [asdict(c) for c in self.checks]
 
 
+def needs_two(amount: int) -> bool:
+    """Large amounts are approved by two different people."""
+    return amount > CHAT_LIMIT
+
+
 def rupees(amount: int) -> str:
     """12345 -> ₹12,345 and 1234567 -> ₹12,34,567 (Indian grouping)."""
     digits = str(amount)
@@ -60,11 +68,15 @@ def check(
     today: date,
     open_request: dict | None = None,
     reason: str = "",
+    by_person: bool = False,
 ) -> Verdict:
     """Decide what may happen to one order. `order` is a row from the database.
 
     `reason` is the only thing here that comes from the model, and the most it can
     do is send a final sale item to a person instead of refusing it.
+
+    `by_person` is set when an approver sends the request, from a case the agent passed on. That opens the
+    two things the policy leaves to people, large amounts and damaged final sale items. Nothing else changes.
     """
     if order is None or order["customer_id"] != customer_id:
         # The same answer for "missing" and "someone else's", so nothing leaks.
@@ -75,17 +87,17 @@ def check(
 
     checks = [Check("owner", True, "Their order", "", 1)]
     if kind == "refund":
-        checks += _refund_checks(order, today)
+        checks += _refund_checks(order, today, by_person and reason in DAMAGED)
     else:
         checks += _cancel_checks(order)
 
     checks.append(_no_repeat(order, open_request))
 
-    small = order["amount"] <= CHAT_LIMIT
+    small = not needs_two(order["amount"])
     checks.append(
         Check(
             "limit",
-            small,
+            small or by_person,
             f"{'Under' if small else 'Over'} {rupees(CHAT_LIMIT)}",
             f"Amounts above {rupees(CHAT_LIMIT)} go to a person.",
             7,
@@ -95,13 +107,13 @@ def check(
     failed = [c.key for c in checks if not c.ok]
     if not failed:
         return Verdict("allow", tuple(checks))
-    damaged_final_sale = "final_sale" in failed and reason in ("damaged", "wrong_item")
+    damaged_final_sale = "final_sale" in failed and reason in DAMAGED
     if set(failed) <= {"limit", "final_sale"} and ("final_sale" not in failed or damaged_final_sale):
         return Verdict("escalate", tuple(checks))
     return Verdict("refuse", tuple(checks))
 
 
-def _refund_checks(order: dict, today: date) -> list[Check]:
+def _refund_checks(order: dict, today: date, damaged: bool) -> list[Check]:
     age = (today - date.fromisoformat(order["ordered_on"])).days
     delivered = order["status"] in ("delivered", "refunded")
     not_delivered = {
@@ -120,8 +132,8 @@ def _refund_checks(order: dict, today: date) -> list[Check]:
         ),
         Check(
             "final_sale",
-            not order["final_sale"],
-            "Final sale" if order["final_sale"] else "Refundable item",
+            damaged or not order["final_sale"],
+            ("Final sale, damaged" if damaged else "Final sale") if order["final_sale"] else "Refundable item",
             "This is a final sale item. Those cannot be refunded unless they arrive damaged.",
             3,
         ),

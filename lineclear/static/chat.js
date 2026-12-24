@@ -1,16 +1,19 @@
 // One customer's chat, used by the customer page and the demo.
 // The demo also shows what the agent did, because only there does the server send the steps.
 
-import { api, el, glide, icon, rupees, stepName, toast } from "./ui.js";
+import { api, el, glide, icon, photo, rupees, shrink, stepName, toast } from "./ui.js";
 
-export function mountChat(root, { base, promise, hint = "Ask about an order…", door, signIn, sent }) {
-  let live = null, pending = null, busy = false, where = base;
+export function mountChat(root, { base, promise, hint = "Ask about an order…", door, signIn, sent, photos = false }) {
+  let live = null, pending = null, sending = null, busy = false, where = base;
 
   const log = el("div", { className: "log", role: "log", "aria-live": "polite", tabIndex: 0, "aria-label": "Messages" });
   const box = el("textarea", { id: "text", name: "message", rows: 1, maxLength: 1000, placeholder: hint, autocomplete: "off", enterkeyhint: "send",
     oninput: () => fit(), onkeydown: (e) => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(box.value); } } });
-  root.append(log, el("form", { className: "say", onsubmit: (e) => { e.preventDefault(); send(box.value); } },
-    el("label", { className: "hidden", htmlFor: "text" }, "Message"), box, el("button", { "aria-label": "Send" }, icon("send"))));
+  const file = el("input", { type: "file", accept: "image/jpeg,image/png,image/webp", hidden: true, onchange: () => { sendPhoto(file.files[0]); file.value = ""; } });
+  const attach = photos ? () => file.click() : null;
+  root.append(log, el("form", { className: `say ${photos ? "with-photo" : ""}`, onsubmit: (e) => { e.preventDefault(); send(box.value); } },
+    el("label", { className: "hidden", htmlFor: "text" }, "Message"),
+    photos && [file, el("button", { type: "button", className: "camera", "aria-label": "Send a photo", title: "Send a photo", onclick: attach }, icon("camera"))], box, el("button", { "aria-label": "Send" }, icon("send"))));
 
   const fit = () => { if (!CSS.supports("field-sizing", "content")) { box.style.height = "auto"; box.style.height = `${box.scrollHeight + 3}px`; } };
   const toEnd = () => log.scrollTo({ top: log.scrollHeight, behavior: glide() });
@@ -24,11 +27,17 @@ export function mountChat(root, { base, promise, hint = "Ask about an order…",
     if (near || node.classList.contains("customer")) toEnd();
   }
 
+  function answered() { // once a photo is here, the button that asked for it goes
+    const last = [...log.querySelectorAll(".m.customer .photo")].at(-1);
+    for (const ask of log.querySelectorAll(".add-photo")) if (last && ask.compareDocumentPosition(last) & Node.DOCUMENT_POSITION_FOLLOWING) ask.remove();
+  }
+
   // With nothing said yet, it offers a few things to say.
   function draw(messages, ideas, tickets = []) {
     if (busy && !messages.length) return; // the first message is still on its way
     live = pending = null;
-    log.replaceChildren(...messages.map((m) => bubble(m, send, signIn)));
+    log.replaceChildren(...messages.map((m) => bubble(m, send, signIn, attach)));
+    answered();
     if (!messages.length) {
       log.append(...(tickets.length ? [el("ul", { className: "tickets", "aria-label": "Orders" }, tickets.map((t) => el("li", {}, t)))] : []),
         el("div", { className: "try" }, ideas.map((t) => el("button", { className: "chip", onclick: () => send(t) }, t))),
@@ -43,10 +52,12 @@ export function mountChat(root, { base, promise, hint = "Ask about an order…",
       if (m.role === "agent" && !busy) { live?.node.remove(); live = null; } // a step that arrived after its reply
       return;
     }
-    if (m.role === "customer" && pending) { pending.dataset.id = m.id; pending = null; return; }
-    const node = bubble(m, send, signIn);
+    if (m.extra?.photo) { sending?.remove(); sending = null; }
+    else if (m.role === "customer" && pending) { pending.dataset.id = m.id; pending = null; return; }
+    const node = bubble(m, send, signIn, attach);
     if (m.role === "agent" && live) { live.node.replaceWith(node); live = null; toEnd(); }
     else put(node);
+    answered();
   }
 
   function thinking() {
@@ -91,6 +102,20 @@ export function mountChat(root, { base, promise, hint = "Ask about an order…",
     } finally { busy = false; }
   }
 
+  async function sendPhoto(chosen) {
+    if (!chosen || busy) return;
+    busy = true;
+    const asked = where, mine = sending = el("div", { className: "m customer" }, "Sending your photo…");
+    put(mine);
+    try {
+      const said = await api(`${asked}/chat/photo`, await shrink(chosen));
+      if (asked !== where) return;
+      said.forEach(add);
+      sent?.();
+    } catch (error) { toast(error.message); }
+    finally { mine.remove(); sending = null; busy = false; began(); }
+  }
+
   return {
     draw, add, step, send,
     from: (next) => { where = next; },
@@ -102,10 +127,14 @@ export function mountChat(root, { base, promise, hint = "Ask about an order…",
 
 // ---------- one message
 
-export function bubble(m, send, signIn) {
+export function bubble(m, send, signIn, attach) {
   const node = el("div", { className: `m ${m.role}`, title: m.at?.slice(11, 16) });
   if (m.id) node.dataset.id = m.id;
-  if (m.role === "person") node.append(el("b", {}, m.author), m.text);
+  if (m.extra?.photo) { node.classList.add("shows"); node.append(photo(m.extra.photo, "Photo from the customer")); }
+  else if (m.role === "person") {
+    node.append(el("b", {}, m.author), m.text);
+    if (attach && m.extra.photo_for) node.append(el("button", { className: "add-photo", onclick: attach }, icon("camera"), "Add a photo"));
+  }
   else if (m.role === "update") node.append(icon(m.extra.status === "paid" ? "tick" : "cross"), el("span", {}, m.text));
   else if (m.role === "agent") {
     if (m.extra.steps?.length) node.append(...stepRow(m.extra.steps));

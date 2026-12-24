@@ -32,6 +32,7 @@ const SHAPES = {
   cross: '<circle cx="12" cy="12" r="11" fill="#cf2a20"/><path d="M8 8l8 8M16 8l-8 8" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/>',
   pass: line("M4 12.500l5 5L20 6.500", 3),
   send: line("M5 12h13M12 5l7 7-7 7", 2.4),
+  camera: line("M4 8h3.500l1.700-2.500h5.600L16.500 8H20v11H4zM12 16.500a3.300 3.300 0 1 0 0-6.600a3.300 3.300 0 0 0 0 6.600z"),
   search: line("M10.500 4a6.500 6.500 0 1 1 0 13a6.500 6.500 0 0 1 0-13zM15.500 15.500L20.500 20.500", 2.6),
   menu: line("M4 6.500h16M4 12h16M4 17.500h16", 2.4),
   close: line("M6 6l12 12M18 6L6 18", 2.4),
@@ -65,7 +66,7 @@ export function icon(name) {
 // ---------- talking to the server
 
 export async function api(path, body, method = "POST") {
-  const options = body === undefined ? {} : { method, headers: { "content-type": "application/json" }, body: JSON.stringify(body) };
+  const options = body === undefined ? {} : body instanceof Blob ? { method, headers: { "content-type": body.type }, body } : { method, headers: { "content-type": "application/json" }, body: JSON.stringify(body) };
   const reply = await fetch(path, options).catch(() => { throw new Error("No connection. Try again."); });
   if (reply.ok) return reply.status === 204 ? null : reply.json();
   if (reply.status === 401 && /^\/api\/(desk|demo)\//.test(path)) location.replace(`/desk/sign-in?next=${location.pathname}${location.hash}`); // and back to the same request
@@ -118,6 +119,24 @@ export function toast(text, action) { // action = [words, what it does]
   box.classList.add("on");
   clearTimeout(timer);
   timer = setTimeout(() => box.classList.remove("on"), action ? 6000 : 3600);
+}
+
+// ---------- photos
+
+// Small enough to send quickly, also from a phone on a slow line.
+export async function shrink(file, side = 1280) {
+  const photo = await createImageBitmap(file).catch(() => null);
+  if (!photo) return file; // the server says what is wrong with it
+  const scale = Math.min(1, side / Math.max(photo.width, photo.height));
+  const canvas = el("canvas", { width: Math.round(photo.width * scale), height: Math.round(photo.height * scale) });
+  canvas.getContext("2d").drawImage(photo, 0, 0, canvas.width, canvas.height);
+  return new Promise((done) => canvas.toBlob((small) => done(small ?? file), "image/jpeg", 0.85));
+}
+
+// Opens in full size in a new tab. Staff and customers each have their own address for it.
+export function photo(id, alt) {
+  const from = /^\/(desk|demo)/.test(location.pathname) ? "/api/desk/photos/" : "/api/photos/";
+  return el("a", { className: "photo", href: from + id, target: "_blank", rel: "noopener", title: "See it in full size" }, el("img", { src: from + id, alt }));
 }
 
 // ---------- signing in

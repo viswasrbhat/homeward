@@ -11,4 +11,5 @@ fastembed==0.10.0
 python-dotenv>=1.2,<2
 itsdangerous>=2.2,<3
 httpx>=0.29,<1
+pillow>=12,<14
 pytest>=9.2,<10

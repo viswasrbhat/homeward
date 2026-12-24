@@ -1,12 +1,13 @@
 // What waits for a person, and the tools to decide. Used by the Requests page and the demo.
 
 import { picture } from "./art.js";
-import { $, ago, api, el, glide, icon, setClock, toast, wait } from "./ui.js";
+import { $, ago, api, el, glide, icon, photo, setClock, toast, wait } from "./ui.js";
 
 const HOLD_MS = 800;
+const LINES = { delivered: "marked as delivered", limit: "Two people", final_sale: "arrives damaged" }; // the sentence of the policy behind a check
 const CONTACT = ["Contact them", "We will contact you about it."];
 const REASONS = {
-  refund: [["Ask for a photo", "Please send a photo of the item first."], ["Item was used", "The item shows signs of use."], CONTACT],
+  refund: [["Photo shows no fault", "We could not see a fault on your photo."], ["Item was used", "The item shows signs of use."], CONTACT],
   cancel: [["Already packed", "It is already packed. You can return it once it arrives."], CONTACT],
 };
 
@@ -41,10 +42,13 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
 
   // ---------- the list
 
+  // Nothing this person can do yet: the customer still has to send a photo, or someone else has to approve.
+  const later = (q) => Boolean(q.request && (q.request.photo_asked || q.request.first_by === s.name));
+
   const waiting = () => [
     ...[...s.requests.values()].filter((r) => r.status === "pending").map((r) => ({ key: `r${r.id}`, at: r.created_at, request: r })),
     ...[...s.cases.values()].filter((c) => both && c.status === "open").map((c) => ({ key: `c${c.id}`, at: c.created_at, case: c })),
-  ].sort((a, b) => a.at.localeCompare(b.at)); // oldest first
+  ].sort((a, b) => later(a) - later(b) || a.at.localeCompare(b.at)); // oldest first
 
   function draw(instant = false) {
     if (s.moving.size) return; // drawn again when the ticket has gone
@@ -59,13 +63,17 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
       : { key: q.key, label: q.case.customer.split(" ")[0], tone: "person" }), instant);
 
     // Rebuild the open item only when it changed, so a half-typed reply is never lost.
-    const stamp = active ? JSON.stringify([active.key, active.case?.summary, active.case?.replied, active.case?.since]) : "none";
+    const stamp = active ? JSON.stringify([active.key, active.case?.summary, active.case?.replied, active.case?.since, active.case?.may_send,
+      active.request?.first_by, active.request?.photo_asked, active.request?.photos]) : "none";
     if (stamp !== shown) {
       shown = stamp;
-      const typed = $(".answer input", work)?.value, old = $(".open, .clear", work);
+      const typed = $(".answer input, .why input", work)?.value, why = $(".why", work)?.hidden === false, old = $(".open, .clear", work);
       const node = !active ? empty?.() ?? el("p", { className: "clear" }, "Nothing needs a person") : active.request ? ticket(active.request) : handover(active.case);
       old ? old.replaceWith(node) : work.prepend(node);
-      if (typed && active?.case && opened === active.key) $(".answer input", node).value = typed;
+      if (opened === active?.key) {
+        if (typed) $(".answer input, .why input", node).value = typed;
+        if (why && active.request) $(".reject", node).click();
+      }
     }
     drawList(both ? queue.slice(1) : all);
     done.replaceChildren(...finished());
@@ -90,7 +98,7 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
       const node = slips.get(q.key);
       q.key === s.active ? node.setAttribute("aria-current", "true") : node.removeAttribute("aria-current");
       node.replaceChildren(el("b", {}, r ? r.money : c.customer.split(" ")[0]), el("span", {}, r ? r.item : c.summary.wants),
-        el("small", {}, r ? r.customer : "Reply"), el("small", {}, ago(q.at)));
+        el("small", {}, !r ? "Reply" : r.photo_asked ? "Photo asked" : r.first_by ? "Needs 1 more" : r.customer), el("small", {}, ago(q.at)));
       return node;
     });
     if (nodes.length !== list.children.length || nodes.some((n, i) => n !== list.children[i])) list.replaceChildren(...nodes);
@@ -126,8 +134,8 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
         node.querySelectorAll(".checks button").forEach((b) => b.setAttribute("aria-expanded", "false"));
         button.setAttribute("aria-expanded", String(!wasOpen));
         rule.hidden = wasOpen;
-        const lines = s.policy[c.section].text.split(/(?<=\.)\s+/);
-        rule.textContent = (c.key === "delivered" && lines.find((x) => x.includes("marked as delivered"))) || lines[0];
+        const lines = s.policy[c.section].text.split(/(?<=\.)\s+/), special = c.key === "delivered" || (c.key === "limit" ? r.two : r.raised_by);
+        rule.textContent = (special && lines.find((x) => x.includes(LINES[c.key]))) || lines[0];
       } }, icon("pass"), c.label);
       return el("li", {}, button);
     });
@@ -145,14 +153,37 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
             el("p", { className: "what" }, el("b", {}, r.kind === "refund" ? "Refund" : "Cancel"), r.item, r.size && `, ${r.size}`, r.qty > 1 && ` x ${r.qty}`, el("br"), person(r)),
             r.picture && el("div", { className: "shot" }, picture(r.picture))),
           el("p", { className: "quote" }, r.said.split("\n").map((x) => `“${x}”`).join(" ")),
-          el("ul", { className: "checks" }, checks), rule),
+          r.photos.length > 0 && el("div", { className: "photos" }, r.photos.map((id) => photo(id, "Photo from the customer"))),
+          el("ul", { className: "checks" }, checks), rule, r.two && twoPeople(r)),
         el("span", { className: "serial", "aria-hidden": "true" }, r.order_id))),
-      el("div", { className: "act" }, holdButton(r), el("button", { className: "big reject", "aria-expanded": "false", onclick: (e) => {
+      el("div", { className: "act" }, r.first_by === s.name ? el("p", { className: "half" }, "You approved it. Someone else has to approve it too.") : holdButton(r), el("button", { className: "big reject", "aria-expanded": "false", onclick: (e) => {
         why.hidden = !why.hidden;
         e.currentTarget.setAttribute("aria-expanded", String(!why.hidden));
-        if (!why.hidden) $("button", why).focus();
-      } }, "Reject")), why);
+        if (!why.hidden && e.isTrusted) $("button", why).focus();
+      } }, "Reject"), r.kind === "refund" && !r.photos.length && (r.photo_asked ? el("p", { className: "asked-photo", role: "status" }, "Waiting for their photo")
+        : el("button", { className: "quiet ask-photo", onclick: (e) => askPhoto(r, e.currentTarget) }, icon("camera"), "Ask for a photo first"))), why);
     return node;
+  }
+
+  // A large amount needs two names. A lamp turns green for each person who has approved.
+  const twoPeople = (r) => el("p", { className: "two" }, el("span", { className: r.first_by ? "yes" : "" }, el("i"), r.first_by ? `${r.first_by} approved` : "First person"),
+    el("span", {}, el("i"), r.first_by ? "One more person" : "Second person"));
+
+  async function askPhoto(r, button) {
+    button.disabled = true;
+    try { request(await api(`/api/desk/requests/${r.id}/photo`, {})); toast("They have been asked in the chat"); }
+    catch (error) { button.disabled = false; toast(error.message); }
+  }
+
+  // What the agent may not ask for by itself. It becomes a request like any other, and opens here.
+  async function sendForApproval(c, button) {
+    button.disabled = true;
+    try {
+      const r = await api(`/api/desk/cases/${c.id}/request`, {});
+      s.cases.set(c.id, { ...c, status: "closed", closed_by: s.name, closed_at: r.created_at });
+      s.requests.set(r.id, r);
+      open(`r${r.id}`);
+    } catch (error) { button.disabled = false; toast(error.message); }
   }
 
   // Approving takes a deliberate hold, and the signal arm follows your finger.
@@ -160,6 +191,7 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
     let start = 0, frame = 0, armed = 0;
     const label = el("span", {}, `Hold to approve ${r.money}`);
     const step = (now) => {
+      if (!button.isConnected) { start = 0; scene.hold(false); scene.pull(0); return; } // the ticket changed under the finger, so this approves nothing
       const p = Math.min((now - start) / HOLD_MS, 1);
       button.style.setProperty("--hold", p);
       scene.pull(p);
@@ -200,6 +232,12 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
     try {
       const result = await api(`/api/desk/requests/${r.id}/decision`, { approve, digest: r.digest, note }), paid = result.status === "paid";
       s.requests.set(r.id, result);
+      if (result.status === "pending") { // the first of two
+        s.moving.delete(key);
+        scene.pull(0);
+        toast("Approved. Now someone else has to approve it too.");
+        return draw();
+      }
       if (navigator.userActivation?.hasBeenActive) navigator.vibrate?.(approve ? 25 : 10);
       if (result.status === "blocked") toast(result.note);
       node.classList.add("punched");
@@ -237,6 +275,7 @@ export function mountApprovals({ list, done, work, scene, both = false, empty, o
     return el("article", { className: "open letter daylight", "aria-label": `Handover from ${c.customer}` },
       el("div", { className: "head" }, el("h3", {}, person(c)), c.order_id && el("span", {}, `Order ${c.order_id}`)),
       el("dl", {}, [["Wants", c.summary.wants], ["Found", c.summary.found], ["Next", c.summary.next]].flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
+      c.may_send && el("button", { className: "big send-up", onclick: (e) => sendForApproval(c, e.currentTarget) }, `${c.may_send.kind === "refund" ? "Refund" : "Cancel"} this order, ${c.may_send.money}`),
       c.since.length > 0 && el("p", { className: "quote" }, c.since.map((x) => `“${x}”`).join(" ")),
       el("form", { className: "answer", onsubmit: reply },
         el("label", { className: "hidden", htmlFor: name }, `Reply to ${c.customer}`),

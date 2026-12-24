@@ -22,13 +22,14 @@ from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, FastAPI, HTTPException, Query, Request, Response
 from fastapi.exception_handlers import http_exception_handler
+from fastapi.concurrency import run_in_threadpool
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.sse import EventSourceResponse, ServerSentEvent
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StringConstraints
 
-from . import accounts, catalogue, config, handover, mail, shop
+from . import accounts, catalogue, config, handover, insights, mail, photos, shop
 from .access import Codes, Limit, Resets, Sessions
 from .agent import ModelPlanner, load_model
 from .catalogue import ITEMS
@@ -60,6 +61,7 @@ class Service:
         self.resets = Resets()
         self.id = hashlib.sha256(f"id:{VERSION}:{secret}".encode()).hexdigest()[:12]  # how a second start knows this one
         self.sign_ins, self.messages, self.buys, self.mails = Limit(10), Limit(20), Limit(20), Limit(3)  # for one person
+        self.pictures = Limit(6)
         self.doors, self.new_people, self.searches = Limit(60), Limit(60), Limit(300)  # for one address, which a whole campus can share
         self.closing = threading.Event()
 
@@ -664,6 +666,43 @@ def customer_chat(body: Say, request: Request, response: Response, desk: DeskDep
     return public("message", _answer(desk, cid, body.text))
 
 
+async def _photo(request: Request) -> bytes:
+    """The photo in a request, made safe to keep. The page sends the bytes and nothing else."""
+    data = bytearray()
+    async for part in request.stream():
+        data += part
+        if len(data) > photos.MOST_BYTES:
+            raise HTTPException(413, "That photo is too large. Send one under 8 MB.")
+    try:
+        return await run_in_threadpool(photos.clean, bytes(data))
+    except ValueError as error:
+        raise HTTPException(422, "That is not a photo we can open. Send a JPEG or PNG.") from error
+
+
+def _may_send_photo(cid: str) -> None:
+    if not service.pictures.ok(cid):
+        raise HTTPException(429, "That's a lot of photos. Wait a minute.")
+
+
+def _picture(photo: dict | None) -> Response:
+    if not photo:
+        _missing()
+    return Response(photo["jpeg"], media_type="image/jpeg", headers={"Cache-Control": "private, max-age=3600"})
+
+
+@app.post("/api/chat/photo")
+async def customer_photo(request: Request, cid: Customer, desk: DeskDep) -> list[dict]:
+    """Only for someone who is signed in, because a photo is always about an order."""
+    _may_send_photo(cid)
+    return [public("message", m) for m in await run_in_threadpool(desk.photo, cid, await _photo(request))]
+
+
+@app.get("/api/photos/{photo_id}")
+def my_photo(photo_id: str, cid: Customer, desk: DeskDep) -> Response:
+    photo = desk.store.photo(photo_id)
+    return _picture(photo if photo and photo["customer_id"] == cid else None)
+
+
 @app.post("/api/chat/new", status_code=204)
 def customer_new_chat(cid: Asking, desk: DeskDep) -> None:
     desk.store.new_conversation(cid)
@@ -701,7 +740,7 @@ def desk_page(request: Request, code: str = ""):
     return _staff_page(request, "desk.html", code)
 
 
-for _path in ("/desk", "/desk/chats", "/desk/customers", "/desk/history"):
+for _path in ("/desk", "/desk/chats", "/desk/customers", "/desk/insights", "/desk/history"):
     app.get(_path)(desk_page)
 
 
@@ -843,6 +882,23 @@ def decide(request_id: int, body: Decision, name: Approver, desk: DeskDep) -> di
     return desk.decide(request_id, body.approve, name, body.digest, body.note)
 
 
+@staff.post("/requests/{request_id}/photo")
+def ask_for_photo(request_id: int, name: Approver, desk: DeskDep) -> dict:
+    _ = desk.store.request(request_id) or _missing()
+    return desk.ask_photo(request_id, name)
+
+
+@staff.get("/photos/{photo_id}")
+def any_photo(photo_id: str, desk: DeskDep) -> Response:
+    return _picture(desk.store.photo(photo_id))
+
+
+@staff.post("/cases/{case_id}/request")
+def send_for_approval(case_id: int, name: Approver, desk: DeskDep) -> dict:
+    _ = desk.store.case(case_id) or _missing()
+    return desk.raise_request(case_id, name)
+
+
 @staff.post("/cases/{case_id}/reply")
 def reply(case_id: int, body: Say, name: Approver, desk: DeskDep) -> dict:
     _ = desk.store.case(case_id) or _missing()
@@ -880,6 +936,11 @@ def write_to_customer(cid: Anybody, body: Say, name: Approver, desk: DeskDep) ->
 @staff.post("/customers/{cid}/hand-back", status_code=204)
 def hand_back(cid: Anybody, name: Approver, desk: DeskDep) -> None:
     desk.hand_back(cid, name)
+
+
+@staff.get("/insights")
+def how_it_goes(desk: DeskDep, days: Annotated[int, Query(ge=1, le=90)] = 7) -> dict:
+    return insights.report(desk.store, days)
 
 
 @staff.get("/history")
@@ -961,6 +1022,12 @@ async def demo_events(cid: Anyone, request: Request) -> AsyncIterable[ServerSent
 @demo.post("/as/{cid}/chat")
 def demo_chat(cid: Anyone, body: Say, desk: DeskDep) -> dict:
     return _answer(desk, cid, body.text)
+
+
+@demo.post("/as/{cid}/chat/photo")
+async def demo_photo(cid: Anyone, request: Request, desk: DeskDep) -> list[dict]:
+    _may_send_photo(cid)
+    return await run_in_threadpool(desk.photo, cid, await _photo(request))
 
 
 @demo.post("/as/{cid}/chat/new", status_code=204)

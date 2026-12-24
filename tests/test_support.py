@@ -29,10 +29,11 @@ def who(client) -> str:
 STAFF_ONLY = [
     ("GET", "/api/desk/state"), ("GET", "/api/desk/events"), ("POST", "/api/desk/looking"), ("POST", "/api/desk/login"),
     ("POST", "/api/desk/requests/1/decision"), ("POST", "/api/desk/cases/1/reply"), ("POST", "/api/desk/cases/1/close"),
+    ("POST", "/api/desk/requests/1/photo"), ("GET", "/api/desk/photos/1"), ("POST", "/api/desk/cases/1/request"), ("GET", "/api/desk/insights"),
     ("GET", "/api/desk/customers"), ("GET", "/api/desk/customers/asha"), ("POST", "/api/desk/customers/asha/reply"),
     ("POST", "/api/desk/customers/asha/hand-back"), ("GET", "/api/desk/history"), ("GET", "/api/desk/history.csv"),
     ("GET", "/api/demo/people"), ("GET", "/api/demo/as/asha/state"), ("GET", "/api/demo/as/asha/events"),
-    ("POST", "/api/demo/as/asha/chat"), ("POST", "/api/demo/as/asha/chat/new"), ("POST", "/api/demo/reset"),
+    ("POST", "/api/demo/as/asha/chat"), ("POST", "/api/demo/as/asha/chat/photo"), ("POST", "/api/demo/as/asha/chat/new"), ("POST", "/api/demo/reset"),
 ]
 
 
@@ -45,11 +46,11 @@ def test_a_customer_cannot_reach_the_staff_side(web):
 def test_the_list_above_is_complete(web):
     open_to_all = {"/api/desk/door", "/api/desk/code", "/api/desk/sign-in", "/api/desk/google", "/api/desk/sign-out"}
     paths = {r.path for r in web.app.routes if getattr(r, "path", "").startswith(("/api/desk", "/api/demo"))} - open_to_all
-    listed = {p.replace("/requests/1", "/requests/{request_id}").replace("/cases/1", "/cases/{case_id}").replace("/asha", "/{cid}") for _, p in STAFF_ONLY}
+    listed = {p.replace("/requests/1", "/requests/{request_id}").replace("/cases/1", "/cases/{case_id}").replace("/photos/1", "/photos/{photo_id}").replace("/asha", "/{cid}") for _, p in STAFF_ONLY}
     assert paths <= listed
 
 
-@pytest.mark.parametrize("page", ["/desk", "/desk/chats", "/desk/customers", "/desk/history", "/demo"])
+@pytest.mark.parametrize("page", ["/desk", "/desk/chats", "/desk/customers", "/desk/insights", "/desk/history", "/demo"])
 def test_staff_pages_ask_for_a_sign_in(web, page):
     client = browser(web, follow_redirects=False)
     assert client.get(page).headers["location"] == f"/desk/sign-in?next={page}"

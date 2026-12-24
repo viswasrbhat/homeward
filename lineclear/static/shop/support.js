@@ -79,7 +79,7 @@ export function openSupport(text = "") {
     const box = el("div", { className: "chat" });
     fill(body, box);
     fresh.hidden = true;
-    chat = mountChat(box, session.me ? { base: "/api", promise: "Answers are automated. A person approves every refund." } : {
+    chat = mountChat(box, session.me ? { base: "/api", photos: true, promise: "Answers are automated. A person approves every refund." } : {
       base: "/api", promise: "Answers are automated.", hint: "Ask a question…", signIn,
       door: () => el("div", { className: "stub help-door" }, el("p", {}, "Need help with an order?"), signIn()),
       sent: () => { if (!stream) load(); }, // the first question has started a chat, so replies can come in from now on

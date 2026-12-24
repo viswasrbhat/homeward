@@ -28,7 +28,7 @@ Every refund and every cancellation is checked by a person before any money move
 
 ## 7. Large amounts
 
-Refunds and cancellations above ₹10,000 are not handled in chat. The case is passed to a person, who contacts the customer within one working day.
+Refunds and cancellations above ₹10,000 are not handled in chat. The case is passed to a person, who contacts the customer within one working day. Two people have to approve the payment.
 
 ## 8. How refunds are paid
 

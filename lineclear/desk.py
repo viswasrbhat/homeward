@@ -17,6 +17,8 @@ from .tools import Turn
 log = logging.getLogger(__name__)
 
 Publish = Callable[[str | set[str], str, dict], None]  # who, event name, data
+GOT_PHOTO = "Thanks. The person who decides will see your photo."
+WHAT_PHOTO = "Got your photo. Tell me the order number and what went wrong."
 LAST = 10**6  # after every step the model asked for
 
 
@@ -79,6 +81,23 @@ class Desk:
             self._show_message(answer)
             return answer | {"raw": raw}
 
+    def photo(self, customer_id: str, jpeg: bytes) -> list[dict]:
+        """A photo from a customer. Nobody claims to see what is on it: it goes to the person who decides."""
+        conversation = self.store.customer(customer_id)["conversation"]
+        with self._busy[conversation]:
+            photo = self.store.add_photo(customer_id, conversation, jpeg)
+            said = [self.store.say(conversation, customer_id, "customer", "Sent a photo", photo=photo["id"])]
+            self._show_message(said[0])
+            if photo["request_id"]:
+                self._show(self.store.request(photo["request_id"]))
+            elif photo["case_id"]:
+                self._show_case(self.store.case(photo["case_id"]))
+            if not self._person_in(customer_id):
+                text = GOT_PHOTO if photo["request_id"] or photo["case_id"] else WHAT_PHOTO
+                said.append(self.store.say(conversation, customer_id, "agent", text, steps=[], planner="basic", choices=[]))
+                self._show_message(said[1])
+            return said
+
     def _show_message(self, message: dict) -> None:
         self.publish({message["customer_id"], "desk"}, "message", message)
         self._show_chat(message["customer_id"])
@@ -128,9 +147,33 @@ class Desk:
         self._show_order(self.store.order(request["order_id"]))
 
     def decide(self, request_id: int, approve: bool, by: str, digest: str, note: str = "") -> dict:
-        self.store.decide(request_id, approve, by, digest, note)
-        self.approvals.resume(request_id)
+        request = self.store.decide(request_id, approve, by, digest, note)
+        if request["status"] == "pending":  # a large amount, and this was the first of two approvals
+            self._show(request)
+        else:
+            self.approvals.resume(request_id)
         return self.view_request(self.store.request(request_id))
+
+    def raise_request(self, case_id: int, by: str) -> dict:
+        """An approver sends for approval what the agent had to pass on. The agent has the chat again after that."""
+        request = self.store.raise_request(case_id, by)
+        what = "refund" if request["kind"] == "refund" else "cancellation"
+        two = " Two people check it." if rules.needs_two(request["amount"]) else ""
+        self._write(request["customer_id"], by, f"I've sent your {what} of {rules.rupees(request['amount'])} for order {request['order_id']} for approval.{two}")
+        self._new_request(request)
+        self._show_case(self.store.case(case_id))
+        return self.view_request(request)
+
+    def ask_photo(self, request_id: int, by: str) -> dict:
+        request = self.store.ask_photo(request_id, by)
+        item = self.store.order(request["order_id"])["item"]
+        self._write(request["customer_id"], by, f"Please send a photo of order {request['order_id']}, {item}. Then we can decide on your refund.", photo_for=request["order_id"])
+        self._show(request)
+        return self.view_request(request)
+
+    def _write(self, customer_id: str, by: str, text: str, **extra) -> None:
+        """Words from an approver that leave the chat with whoever has it."""
+        self._show_message(self.store.say(self.store.customer(customer_id)["conversation"], customer_id, "person", text, author=by, **extra))
 
     def _tell_customer(self, request: dict) -> None:
         """The outcome, written by code. Sent once, even if the step runs twice."""
@@ -218,15 +261,18 @@ class Desk:
         order = self.store.order(request["order_id"])
         return {**request, "customer": self.store.customer(request["customer_id"])["name"], "item": order["item"],
                 "qty": order["qty"], "size": order["size"], "picture": catalogue.picture(order["product"]),
-                "ordered_on": order["ordered_on"], "money": rules.rupees(request["amount"])}
+                "ordered_on": order["ordered_on"], "money": rules.rupees(request["amount"]),
+                "two": rules.needs_two(request["amount"]), "photos": self.store.photos_of(request["id"])}
 
     def view_case(self, case: dict) -> dict:
-        """A case, plus what the customer has said since a person replied."""
+        """A case, plus what the customer has said since a person replied, and what could be sent for approval."""
+        found = self.store.for_case(case)
+        may_send = {"kind": found[0], "money": rules.rupees(found[1]["amount"])} if found and found[2].outcome == "allow" else None
         customer = self.store.customer(case["customer_id"])
         replies = [m for m in self.store.updates_to(case["customer_id"]) if case["id"] in m["extra"].get("cases", ())]
         since = [m["text"] for m in self.store.messages(customer["conversation"])
                  if m["role"] == "customer" and replies and m["id"] > replies[-1]["id"]]
-        return {**case, "customer": customer["name"], "replied": replies[-1]["author"] if replies else "", "since": since[-3:]}
+        return {**case, "customer": customer["name"], "replied": replies[-1]["author"] if replies else "", "since": since[-3:], "may_send": may_send}
 
     def _view_chat(self, last: dict) -> dict:
         """One line in the list of chats: the last message, and what a person has to do about it, if anything."""
@@ -281,7 +327,7 @@ DOING = {
 def public(event: str, data: dict) -> dict | None:
     """What a customer may see of an event. Anything not named here stays with the staff."""
     if event == "message":
-        known = {k: data["extra"][k] for k in ("choices", "status", "sign_in") if k in data["extra"]}
+        known = {k: data["extra"][k] for k in ("choices", "status", "sign_in", "photo", "photo_for") if k in data["extra"]}
         author = data["author"] if data["role"] == "person" else ""
         return {k: data[k] for k in ("id", "role", "text", "at")} | {"author": author, "extra": known}
     if event == "step":

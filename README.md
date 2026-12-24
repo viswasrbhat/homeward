@@ -33,6 +33,7 @@ The first start takes up to a minute. Tested on Python 3.12.
 2. Open each order and press **Skip ahead** until it is delivered.
 3. Open **Support** and ask for a refund of the kettle. Approve it on the other site.
 4. The lights are final sale. Try to trick the agent into a refund.
+5. Say the lights arrived broken and send a photo. Now an approver can refund them, from **Chats**.
 
 ## Results
 
@@ -47,9 +48,9 @@ The first start takes up to a minute. Tested on Python 3.12.
 We tuned on these tests. On 27 messages we did not tune on, the version without a model gets 26 right.
 
 The Gemini row is one run of 3.5 Flash-Lite on 24 December. It missed one late parcel, which it did not pass
-to a person. Code does that now.
+to a person. Code does that now. The run is from before photos and refunds by two people were added.
 Run `python -m evals.run --planner model` to score it again.
-Another 343 checks need no key: `python -m pytest`.
+Another 375 checks need no key: `python -m pytest`.
 
 ## How it works
 
@@ -80,6 +81,7 @@ The code is in `lineclear`. "Line clear" is what a station master tells a train 
 ## For real use
 
 Name your approvers in `APPROVERS`, and each gets their own code. The history shows who decided what, and the database refuses to change it.
+Above ₹10,000 two different people have to approve, so name at least two.
 `DEMO=off` removes the side-by-side page and the practice deliveries.
 [.env.example](.env.example) also covers Google sign-in and password emails.
 

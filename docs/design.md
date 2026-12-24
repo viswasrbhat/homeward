@@ -26,6 +26,8 @@ sequenceDiagram
 | Rules in code, checked twice | Once on request, once on approval. An order can change while it waits. |
 | The database refuses too | A trigger blocks any payment without an approved request, even if the app has a bug. |
 | Customer comes from the sign-in | The model never supplies it, so it cannot be talked into another account. |
+| Large amounts need two people | Above ₹10,000 the agent passes the request on. An approver sends it for approval, and two different people have to say yes. The database checks both names. |
+| Photos go to the person, not the model | The agent never claims to see what is on one. Each photo is redrawn as a plain JPEG, which drops the location a phone writes into it. |
 | Two sites, two sign-ins | A customer sees their own orders. An approver sees every request. Neither session opens the other site. |
 | A guest gets general answers only | Code turns every order tool away until someone signs in, whatever the model asks for. |
 | Passwords cannot be read back | The database keeps a scrypt hash. A new password ends every other session. |

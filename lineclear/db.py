@@ -6,6 +6,7 @@ them is wrong, SQLite will not record a payment without a named approver.
 
 import hashlib
 import json
+import re
 import secrets
 import sqlite3
 import time
@@ -80,7 +81,10 @@ CREATE TABLE requests(
   status TEXT NOT NULL DEFAULT 'pending'
     CHECK(status IN ('pending','approved','rejected','paid','blocked')),
   note TEXT NOT NULL DEFAULT '',
-  created_at TEXT NOT NULL, decided_by TEXT, decided_at TEXT, settled_at TEXT);
+  created_at TEXT NOT NULL, decided_by TEXT, decided_at TEXT, settled_at TEXT,
+  raised_by TEXT, case_id INTEGER REFERENCES cases(id),  -- set when an approver sent it, from a case the agent passed on
+  first_by TEXT, first_at TEXT,  -- the first of two approvals, for a large amount
+  photo_asked TEXT);  -- since when we wait for a photo
 CREATE UNIQUE INDEX one_open_request ON requests(order_id) WHERE status IN ('pending','approved');
 
 CREATE TABLE payments(
@@ -100,6 +104,12 @@ CREATE TABLE cases(
   status TEXT NOT NULL DEFAULT 'open' CHECK(status IN ('open','closed')),
   created_at TEXT NOT NULL, closed_by TEXT, closed_at TEXT);
 
+CREATE TABLE photos(
+  id TEXT PRIMARY KEY, customer_id TEXT NOT NULL, conversation TEXT NOT NULL,
+  request_id INTEGER REFERENCES requests(id), case_id INTEGER REFERENCES cases(id),  -- what it belongs to, once that is known
+  jpeg BLOB NOT NULL, at TEXT NOT NULL);
+CREATE INDEX photos_by_customer ON photos(customer_id);
+
 CREATE TABLE messages(
   id INTEGER PRIMARY KEY, conversation TEXT NOT NULL, customer_id TEXT NOT NULL,
   role TEXT NOT NULL CHECK(role IN ('customer','agent','person','update')),
@@ -115,7 +125,8 @@ CREATE TRIGGER payment_needs_approval BEFORE INSERT ON payments
 WHEN NOT EXISTS (
   SELECT 1 FROM requests r WHERE r.id = NEW.request_id AND r.order_id = NEW.order_id
     AND r.kind = NEW.kind AND r.amount = NEW.amount
-    AND r.status = 'approved' AND r.decided_by IS NOT NULL)
+    AND r.status = 'approved' AND r.decided_by IS NOT NULL
+    AND (r.amount <= CHAT_LIMIT OR (r.first_by IS NOT NULL AND r.first_by != r.decided_by)))
 BEGIN SELECT RAISE(ABORT, 'no approval on record'); END;
 
 CREATE TRIGGER payments_never_change BEFORE UPDATE ON payments
@@ -128,27 +139,33 @@ CREATE TRIGGER log_never_goes BEFORE DELETE ON log
 BEGIN SELECT RAISE(ABORT, 'the log is append-only'); END;
 
 CREATE TRIGGER request_is_fixed
-BEFORE UPDATE OF kind, order_id, customer_id, amount, digest, said ON requests
+BEFORE UPDATE OF kind, order_id, customer_id, amount, digest, said, raised_by, case_id ON requests
 BEGIN SELECT RAISE(ABORT, 'a request cannot be edited'); END;
 
 CREATE TRIGGER decided_once BEFORE UPDATE OF decided_by ON requests
 WHEN OLD.decided_by IS NOT NULL
 BEGIN SELECT RAISE(ABORT, 'already decided'); END;
 
+CREATE TRIGGER first_approval_stays BEFORE UPDATE OF first_by ON requests
+WHEN OLD.first_by IS NOT NULL
+BEGIN SELECT RAISE(ABORT, 'already approved once'); END;
+
 CREATE TRIGGER paid_back_needs_payment BEFORE UPDATE OF status ON orders
 WHEN NEW.status = 'refunded' AND NOT EXISTS (SELECT 1 FROM payments p WHERE p.order_id = NEW.id)
 BEGIN SELECT RAISE(ABORT, 'no payment on record'); END;
-"""
+""".replace("CHAT_LIMIT", str(rules.CHAT_LIMIT))
+LATER = ("raised_by TEXT", "case_id INTEGER REFERENCES cases(id)", "first_by TEXT", "first_at TEXT", "photo_asked TEXT")  # columns requests got later
 
 # How the log reads to a person, where the stored words are for code.
 PLAIN = {
     "asked for refund": "asked for a refund", "asked for cancel": "asked to cancel",
     "refuse refund": "refused a refund", "refuse cancel": "refused to cancel",
     "not_found refund": "refused a refund", "not_found cancel": "refused to cancel",
-    "escalate refund": "needs a person", "escalate cancel": "needs a person", "blocked": "stopped the payment", "closed": "finished the chat",
+    "escalate refund": "needs a person", "escalate cancel": "needs a person",
+    "sent refund": "sent a refund for approval", "sent cancel": "sent a cancellation for approval", "blocked": "stopped the payment", "closed": "finished the chat",
 }
 
-TABLES = ("log", "messages", "cases", "payments", "requests", "reviews", "stops", "orders", "purchases",
+TABLES = ("log", "messages", "photos", "cases", "payments", "requests", "reviews", "stops", "orders", "purchases",
           "ended", "staff", "customers", "meta")
 LOGINS = {"customer": ("customers", "id"), "approver": ("staff", "name")}  # who can sign in, and what they are known by
 KEPT = {  # what a demo reset puts back: the people who can sign in, and the sessions that must stay closed
@@ -183,6 +200,7 @@ PEOPLE = {
 }
 
 
+MOST_PHOTOS = 40  # for one customer
 FIRST_ORDER = 2001  # the sample customers have the numbers below it
 SEEN = ("id", "item", "product", "size", "qty", "amount", "delivery", "ordered_on", "status", "expected_on",
         "final_sale", "stop", "purchase_id")  # what a customer sees of an order
@@ -200,7 +218,9 @@ class Store:
         Path(self.path).parent.mkdir(parents=True, exist_ok=True)
         with self._connect() as c:
             ready = c.execute("SELECT 1 FROM sqlite_master WHERE name='meta'").fetchone()
-        if not ready:
+        if ready:
+            self._upgrade()
+        else:
             self.reset()
 
     # ---------- connections
@@ -259,6 +279,22 @@ class Store:
                 for row in rows:
                     c.execute(f"INSERT INTO {table}({','.join(row)}) VALUES({','.join('?' * len(row))})", tuple(row.values()))
             c.execute("COMMIT")
+
+    def _upgrade(self) -> None:
+        """Bring a database from an earlier version up to date. Everything in it stays."""
+        with self.write() as c:
+            has = {r["name"] for r in c.execute("PRAGMA table_info(requests)")}
+            if has >= {column.split()[0] for column in LATER}:
+                return
+            for column in LATER:
+                c.execute(f"ALTER TABLE requests ADD COLUMN {column}")
+            there = {r["name"] for r in c.execute("SELECT name FROM sqlite_master")}
+            for statement in _statements(SCHEMA):
+                kind, name = re.search(r"CREATE (?:UNIQUE )?(TABLE|INDEX|TRIGGER) (\w+)", statement).groups()
+                if kind == "TRIGGER":
+                    c.execute(f"DROP TRIGGER IF EXISTS {name}")
+                if kind == "TRIGGER" or name not in there:
+                    c.execute(statement)
 
     def _add_orders(self, c: sqlite3.Connection, cid: str, orders: list[tuple]) -> None:
         today = self.today()
@@ -338,6 +374,7 @@ class Store:
             c.execute("UPDATE customers SET name='Closed account', email=NULL, password=NULL, google=NULL, addresses='[]', key=?"
                       " WHERE id=?", (secrets.token_hex(8), cid))
             c.execute("DELETE FROM messages WHERE customer_id=?", (cid,))
+            c.execute("DELETE FROM photos WHERE customer_id=?", (cid,))
             c.execute("DELETE FROM reviews WHERE customer_id=?", (cid,))
             c.execute("UPDATE purchases SET address='{}' WHERE customer_id=?", (cid,))
             c.execute("UPDATE cases SET said='' WHERE customer_id=?", (cid,))
@@ -583,32 +620,72 @@ class Store:
             if verdict.outcome != "allow":
                 self._log(c, "rules", f"{verdict.outcome} {kind}", str(oid), verdict.failed.label, cid)
                 return verdict, None
-            at = self.now()
-            digest = hashlib.sha256(f"{kind}|{oid}|{cid}|{order['amount']}|{at}".encode()).hexdigest()[:16]
-            cur = c.execute(
-                "INSERT INTO requests(kind,order_id,customer_id,conversation,amount,reason,said,checks,digest,created_at)"
-                " VALUES(?,?,?,?,?,?,?,?,?,?)",
-                (kind, oid, cid, conversation, order["amount"], reason, said,
-                 json.dumps(verdict.as_list(), ensure_ascii=False), digest, at),
-            )
-            self._log(c, "agent", f"asked for {kind}", f"R-{cur.lastrowid}", f"order {oid}")
-            row = dict(c.execute("SELECT * FROM requests WHERE id=?", (cur.lastrowid,)).fetchone())
-        return verdict, _load(row, "checks")
+            rid = self._add_request(c, kind, order, conversation, reason, said, verdict)
+            if kind == "refund":  # a photo they sent before they said which order it is about
+                c.execute("UPDATE photos SET request_id=? WHERE conversation=? AND request_id IS NULL AND case_id IS NULL", (rid, conversation))
+            self._log(c, "agent", f"asked for {kind}", f"R-{rid}", f"order {oid}")
+        return verdict, self.request(rid)
+
+    def _add_request(self, c, kind, order, conversation, reason, said, verdict, by=None, case_id=None) -> int:
+        at = self.now()
+        digest = hashlib.sha256(f"{kind}|{order['id']}|{order['customer_id']}|{order['amount']}|{at}".encode()).hexdigest()[:16]
+        return c.execute(
+            "INSERT INTO requests(kind,order_id,customer_id,conversation,amount,reason,said,checks,digest,created_at,raised_by,case_id)"
+            " VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+            (kind, order["id"], order["customer_id"], conversation, order["amount"], reason, said,
+             json.dumps(verdict.as_list(), ensure_ascii=False), digest, at, by, case_id),
+        ).lastrowid
+
+    def for_case(self, case: dict, c: sqlite3.Connection | None = None) -> tuple[rules.Kind, dict, rules.Verdict] | None:
+        """What an approver could send for approval from this case, and what the rules say to it. None if it is not about that."""
+        if case["status"] != "open" or case["order_id"] is None or case["reason"] not in rules.FOR_PEOPLE:
+            return None
+        if c is None:
+            with self._connect() as c:
+                return self.for_case(case, c)
+        order, waiting = _order_and_open_request(c, case["order_id"])
+        kind = "cancel" if order["status"] == "processing" else "refund"
+        asked = date.fromisoformat(case["created_at"][:10])  # the customer asked then, so a slow answer costs them nothing
+        return kind, order, rules.check(kind, order, case["customer_id"], asked, waiting, rules.FOR_PEOPLE[case["reason"]], by_person=True)
+
+    def raise_request(self, case_id: int, by: str) -> dict:
+        """An approver sends what the agent may not. It waits for approval like any other, and the case is done."""
+        with self.write() as c:
+            case = dict(c.execute("SELECT * FROM cases WHERE id=?", (case_id,)).fetchone())
+            if case["status"] != "open":
+                raise Conflict(f"Already closed by {case['closed_by']}.")
+            found = self.for_case(case, c)
+            if found is None:
+                raise Conflict("There is nothing to pay back in this chat.")
+            kind, order, verdict = found
+            if verdict.outcome != "allow":
+                raise Conflict(verdict.failed.why)
+            rid = self._add_request(c, kind, order, case["conversation"], rules.FOR_PEOPLE[case["reason"]], case["said"], verdict, by, case_id)
+            c.execute("UPDATE photos SET request_id=? WHERE case_id=?", (rid, case_id))
+            c.execute("UPDATE cases SET status='closed', closed_by=?, closed_at=? WHERE id=?", (by, self.now(), case_id))
+            self._log(c, by, f"sent {kind}", f"R-{rid}", f"order {order['id']}")
+        return self.request(rid)
 
     def decide(self, rid: int, approve: bool, by: str, digest: str, note: str = "") -> dict:
-        """Record a person's decision. The first decision wins."""
+        """Record a person's decision. The first decision wins. A large amount stays pending until a second person approves."""
         with self.write() as c:
             row = c.execute("SELECT * FROM requests WHERE id=?", (rid,)).fetchone()
             if row is None or row["digest"] != digest:
                 raise Conflict("This request has changed. Reload and check it again.")
             if row["status"] != "pending":
                 raise Conflict(f"Already {row['status']} by {row['decided_by']}.")
-            status = "approved" if approve else "rejected"
-            c.execute(
-                "UPDATE requests SET status=?, decided_by=?, decided_at=?, note=? WHERE id=?",
-                (status, by, self.now(), note, rid),
-            )
-            self._log(c, by, status, f"R-{rid}", note)
+            if approve and rules.needs_two(row["amount"]) and row["first_by"] is None:
+                c.execute("UPDATE requests SET first_by=?, first_at=? WHERE id=?", (by, self.now(), rid))
+                self._log(c, by, "approved, one more needed", f"R-{rid}")
+            elif approve and row["first_by"] == by:
+                raise Conflict("You have approved this. Someone else has to approve it too.")
+            else:
+                status = "approved" if approve else "rejected"
+                c.execute(
+                    "UPDATE requests SET status=?, decided_by=?, decided_at=?, note=? WHERE id=?",
+                    (status, by, self.now(), note, rid),
+                )
+                self._log(c, by, status, f"R-{rid}", note)
         return self.request(rid)
 
     def settle(self, rid: int) -> dict:
@@ -620,8 +697,9 @@ class Store:
             order, _ = _order_and_open_request(c, req["order_id"])
             # Things may have changed while the request waited. The window is
             # judged on the day the customer asked, so a slow review costs them nothing.
-            asked = date.fromisoformat(req["created_at"][:10])
-            verdict = rules.check(req["kind"], order, req["customer_id"], asked)
+            case = c.execute("SELECT created_at FROM cases WHERE id=?", (req["case_id"],)).fetchone()
+            asked = date.fromisoformat((case or req)["created_at"][:10])
+            verdict = rules.check(req["kind"], order, req["customer_id"], asked, reason=req["reason"], by_person=bool(req["raised_by"]))
             if verdict.outcome != "allow":
                 why = verdict.failed.why
                 c.execute("UPDATE requests SET status='blocked', note=?, settled_at=? WHERE id=?", (why, self.now(), rid))
@@ -636,6 +714,42 @@ class Store:
                 c.execute("UPDATE requests SET status='paid', settled_at=? WHERE id=?", (self.now(), rid))
                 self._log(c, "system", "paid back", f"R-{rid}", rules.rupees(req["amount"]))
         return self.request(rid)
+
+    # ---------- photos
+
+    def ask_photo(self, rid: int, by: str) -> dict:
+        """The request goes on waiting, now for the customer."""
+        with self.write() as c:
+            row = c.execute("SELECT * FROM requests WHERE id=?", (rid,)).fetchone()
+            if row["status"] != "pending" or row["kind"] != "refund":
+                raise Conflict("This request does not wait for a decision any more.")
+            if row["photo_asked"]:
+                raise Conflict("They have been asked for a photo already.")
+            c.execute("UPDATE requests SET photo_asked=? WHERE id=?", (self.now(), rid))
+            self._log(c, by, "asked for a photo", f"R-{rid}")
+        return self.request(rid)
+
+    def add_photo(self, cid: str, conversation: str, jpeg: bytes) -> dict:
+        """Keep a photo with whatever it is about: the refund we asked a photo for, another open one, or a case.
+        If nothing is open yet, it waits for the request the customer makes next in this chat."""
+        with self.write() as c:
+            if c.execute("SELECT COUNT(*) FROM photos WHERE customer_id=?", (cid,)).fetchone()[0] >= MOST_PHOTOS:
+                raise Conflict("You have sent as many photos as we can keep. Describe it in words instead.")
+            request = c.execute("SELECT id FROM requests WHERE customer_id=? AND status='pending' AND kind='refund'"
+                                " ORDER BY photo_asked IS NULL, id DESC", (cid,)).fetchone()
+            case = None if request else c.execute("SELECT id FROM cases WHERE customer_id=? AND status='open' ORDER BY id DESC", (cid,)).fetchone()
+            photo = {"id": secrets.token_urlsafe(12), "request_id": request and request["id"], "case_id": case and case["id"]}
+            c.execute("INSERT INTO photos(id,customer_id,conversation,request_id,case_id,jpeg,at) VALUES(?,?,?,?,?,?,?)",
+                      (photo["id"], cid, conversation, photo["request_id"], photo["case_id"], jpeg, self.now()))
+            if request:
+                c.execute("UPDATE requests SET photo_asked=NULL WHERE id=?", (request["id"],))
+        return photo
+
+    def photo(self, photo_id: str) -> dict | None:
+        return self.one("SELECT customer_id, jpeg FROM photos WHERE id=?", photo_id)
+
+    def photos_of(self, rid: int) -> list[str]:
+        return [r["id"] for r in self.all("SELECT id FROM photos WHERE request_id=? ORDER BY rowid", rid)]
 
     # ---------- cases handed to a person
 
@@ -654,6 +768,7 @@ class Store:
                     " VALUES(?,?,?,?,?,?,?,?)",
                     (cid, conversation, oid, reason, said, json.dumps(summary, ensure_ascii=False), "code", self.now()),
                 )
+                c.execute("UPDATE photos SET case_id=? WHERE conversation=? AND request_id IS NULL AND case_id IS NULL", (cur.lastrowid, conversation))
                 self._log(c, by, "passed to a person" if by == "agent" else "joined the chat", f"C-{cur.lastrowid}", reason if by == "agent" else "")
             case_id = cur.lastrowid if new else row["id"]
         return self.case(case_id), new

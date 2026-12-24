@@ -49,7 +49,7 @@ REASONS = {
     "late_or_missing": ("Their parcel", "Check with the courier"),
     "payment_problem": ("Help with a payment", "Check whether the money was taken"),
     "damaged_final_sale": ("Money back for a damaged final sale item", "Ask for a photo, then decide"),
-    "over_limit": ("Money back above the chat limit", "Contact them within one working day"),
+    "over_limit": ("Money back above the chat limit", "Send it for approval. Two people decide"),
     "unclear": ("Not clear yet", "Ask what they need"),
     "other": ("Something the agent cannot do", "Read the chat"),
     "joined": ("Nothing they asked a person for", "Finish the chat when you are done"),  # a person stepped in by themselves

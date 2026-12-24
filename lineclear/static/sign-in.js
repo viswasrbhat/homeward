@@ -5,7 +5,7 @@ import { $, api, el, googleButton } from "./ui.js";
 
 const scene = mountScene($("#scene")), form = $("#form"), face = $("#face"), query = new URL(location).searchParams;
 const choosing = location.hash === "#login"; // already signed in, and wants a login of their own
-const next = (/^\/(desk(\/(chats|customers|history))?|demo)$/.test(query.get("next")) ? query.get("next") : "/desk") + (choosing ? "" : location.hash); // never off this site
+const next = (/^\/(desk(\/(chats|customers|insights|history))?|demo)$/.test(query.get("next")) ? query.get("next") : "/desk") + (choosing ? "" : location.hash); // never off this site
 const door = await api("/api/desk/door").catch(() => ({}));
 $("#to-shop").href = door.shop ?? "/";
 

@@ -1,0 +1,1620 @@
+{"q": "i no longer want purchase  {{Order Number}}", "intent": "cancel_order"}
+{"q": "have problems with cancelling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "I bought some product, I want to cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "need assistance with canceling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "i have problems with  cancelling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "I don't know how I can camcel purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "i dont want ordr {{Order Number}} could uhelp me cancel it", "intent": "cancel_order"}
+{"q": "i dont wat order {{Order Number}} cancel it", "intent": "cancel_order"}
+{"q": "i need assistance canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "have problems wth canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "can you help me cancelling oredr {{Order Number}}?", "intent": "cancel_order"}
+{"q": "how to cancel purchase {{Order Number}}?", "intent": "cancel_order"}
+{"q": "I need help cancelling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "i wan help to cancel purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "I have a proble with canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "where to cancel purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "have problems wth cancelling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "i can no longer pay fororder {{Order Number}} cancel it", "intent": "cancel_order"}
+{"q": "questionn about canceling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I have a problem witrh cancelling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "can you help me canceling order {{Order Number}}?", "intent": "cancel_order"}
+{"q": "I have to cancel purchase {{Order Number}}, can I get some help?", "intent": "cancel_order"}
+{"q": "how to cancel the purchase i made", "intent": "cancel_order"}
+{"q": "i dont want oredr {{Order Number}}", "intent": "cancel_order"}
+{"q": "want assistance canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "i do not know what to do to cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "i do not know how i can canmcel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I need help cancelnig purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "I do not want this article, cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I can't afford order {{Order Number}}, how can I cancel it?", "intent": "cancel_order"}
+{"q": "canceling purechase {{Order Number}}", "intent": "cancel_order"}
+{"q": "help  me cancelling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "help me cancel purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "need help cancelling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "i want help canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "I have a question about canceling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I need assistance cancelling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I would like to cancel purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "problem with cancelling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "i need assistance with canceling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I can't afford order {{Order Number}}, could I cancel it?", "intent": "cancel_order"}
+{"q": "i bought some product help me canceling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I bought some items, cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "need help with cancelling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "i need help canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "i dont want order {{Order Number}} could i cancel it", "intent": "cancel_order"}
+{"q": "I have bought some item, I have to cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "what do I ned to do to cancel order {{Order Number}}?", "intent": "cancel_order"}
+{"q": "I purchased some product, cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "help me cancel ordere {{Order Number}}", "intent": "cancel_order"}
+{"q": "I don't want this article, cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "assistance to cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I can't afford this item, I try to cancel order {{Order Number}}", "intent": "cancel_order"}
+{"q": "want asistance canceling order {{Order Number}}", "intent": "cancel_order"}
+{"q": "I can no longer pay for order {{Order Number}}", "intent": "cancel_order"}
+{"q": "can you help me to cancel purchase {{Order Number}}?", "intent": "cancel_order"}
+{"q": "I no longer want order {{Order Number}}, how do I cancel it?", "intent": "cancel_order"}
+{"q": "can you help me  cancelling purchase {{Order Number}}?", "intent": "cancel_order"}
+{"q": "help  me canceling purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "I try to cancel purchase {{Order Number}}", "intent": "cancel_order"}
+{"q": "need to eddit order {{Order Number}}", "intent": "change_order"}
+{"q": "assistance to update purchase {{Order Number}}", "intent": "change_order"}
+{"q": "wanna add an article to order 370795561790will uhelp me", "intent": "change_order"}
+{"q": "i need help to switch a product of purchase {{Order Number}}", "intent": "change_order"}
+{"q": "change  order {{Order Number}}", "intent": "change_order"}
+{"q": "need help t add an item to order {{Order Number}}", "intent": "change_order"}
+{"q": "problem with swapping something of order {{Order Number}}", "intent": "change_order"}
+{"q": "add an item to order {{Order Number}}", "intent": "change_order"}
+{"q": "I can't swap some products of order {{Order Number}}", "intent": "change_order"}
+{"q": "problem with correcting purchase {{Order Number}}", "intent": "change_order"}
+{"q": "I have got to change an article of purchase {{Order Number}}", "intent": "change_order"}
+{"q": "wanna add several products to order {{Order Number}} how can i do it", "intent": "change_order"}
+{"q": "help switching some products oforder {{Order Number}}", "intent": "change_order"}
+{"q": "help removing several products from purchase {{Order Number}}", "intent": "change_order"}
+{"q": "I'm trying to swap a  product of order {{Order Number}}", "intent": "change_order"}
+{"q": "how to add an article to purchase {{Order Number}}?", "intent": "change_order"}
+{"q": "help adding an item to purchase {{Order Number}}", "intent": "change_order"}
+{"q": "problem with adding a product to order {{Order Number}}", "intent": "change_order"}
+{"q": "help swapping an article of purchase113542617735902", "intent": "change_order"}
+{"q": "can uhelp me correct purchase {{Order Number}}", "intent": "change_order"}
+{"q": "updating purchase {{Order Number}}", "intent": "change_order"}
+{"q": "I try to edit order {{Order Number}}", "intent": "change_order"}
+{"q": "I have to add some articles to order {{Order Number}}", "intent": "change_order"}
+{"q": "help me removing a product from order {{Order Number}}", "intent": "change_order"}
+{"q": "I have got to add a product to order {{Order Number}}", "intent": "change_order"}
+{"q": "problems wiuth changing order {{Order Number}}", "intent": "change_order"}
+{"q": "help me deleting an item from purchase {{Order Number}}", "intent": "change_order"}
+{"q": "changing order {{Order Number}}", "intent": "change_order"}
+{"q": "could i modify oredr {{Order Number}}", "intent": "change_order"}
+{"q": "need to change something of purchase {{Order Number}}", "intent": "change_order"}
+{"q": "hep changing some products of an order", "intent": "change_order"}
+{"q": "could i delete a item from purchase {{Order Number}}", "intent": "change_order"}
+{"q": "I want information about correcting order {{Order Number}}", "intent": "change_order"}
+{"q": "I made a mistake, help me to modify order {{Order Number}}", "intent": "change_order"}
+{"q": "want assistance deleting some items from order {{Order Number}}", "intent": "change_order"}
+{"q": "I don't know how I can change something of purchase {{Order Number}}", "intent": "change_order"}
+{"q": "I need assistance to modify purchase {{Order Number}}", "intent": "change_order"}
+{"q": "swap several articles of purchase {{Order Number}}", "intent": "change_order"}
+{"q": "how can I erdit purchase {{Order Number}}?", "intent": "change_order"}
+{"q": "need help to edit order {{Order Number}}", "intent": "change_order"}
+{"q": "problem with adding some articles to order {{Order Number}}", "intent": "change_order"}
+{"q": "how to swap an article of purchase {{Order Number}}?", "intent": "change_order"}
+{"q": "can you help me to update order {{Order Number}}?", "intent": "change_order"}
+{"q": "remove a damn product from order {{Order Number}}", "intent": "change_order"}
+{"q": "how to edit order {{Order Number}}?", "intent": "change_order"}
+{"q": "i have made a mistake i wanna edit order {{Order Number}}", "intent": "change_order"}
+{"q": "i need help to add several product to order {{Order Number}}", "intent": "change_order"}
+{"q": "i have to remove a item from order {{Order Number}} help me", "intent": "change_order"}
+{"q": "wanna change some items of order {{Order Number}}", "intent": "change_order"}
+{"q": "i cant add some items to order370795561790", "intent": "change_order"}
+{"q": "would it be possible to swap an article of order {{Order Number}}?", "intent": "change_order"}
+{"q": "i have to add some items to purchase {{Order Number}} help me", "intent": "change_order"}
+{"q": "help correcting order {{Order Number}}", "intent": "change_order"}
+{"q": "I can't correct purchase {{Order Number}}", "intent": "change_order"}
+{"q": "delete an article from purchase {{Order Number}}", "intent": "change_order"}
+{"q": "can i modify order {{Order Number}}", "intent": "change_order"}
+{"q": "i have got to correct purcgase {{Order Number}}", "intent": "change_order"}
+{"q": "wanna edit ordr {{Order Number}} i need help", "intent": "change_order"}
+{"q": "i need help changing an iten of purchase {{Order Number}}", "intent": "change_order"}
+{"q": "i need help to delete an article from order {{Order Number}}", "intent": "change_order"}
+{"q": "I need assistance to omdify my address", "intent": "change_shipping_address"}
+{"q": "wanna know more about correcting my shipping address", "intent": "change_shipping_address"}
+{"q": "i dont know what to do to correct the delivery address", "intent": "change_shipping_address"}
+{"q": "i need help trying to change the address", "intent": "change_shipping_address"}
+{"q": "i do not know what i need to do to correct my address", "intent": "change_shipping_address"}
+{"q": "there is an error modifying my address", "intent": "change_shipping_address"}
+{"q": "I need help trying to update my deliery address", "intent": "change_shipping_address"}
+{"q": "error editing shipping address", "intent": "change_shipping_address"}
+{"q": "give me information about updating my delivery address", "intent": "change_shipping_address"}
+{"q": "I want to modify my delivery address", "intent": "change_shipping_address"}
+{"q": "will you give me information about correcting the address?", "intent": "change_shipping_address"}
+{"q": "I want to edit the shipping address", "intent": "change_shipping_address"}
+{"q": "I have problems correcting my address", "intent": "change_shipping_address"}
+{"q": "I need help modifying the delivery address", "intent": "change_shipping_address"}
+{"q": "trouble correcting address", "intent": "change_shipping_address"}
+{"q": "can you help me modifying my delivery address?", "intent": "change_shipping_address"}
+{"q": "where do I update the delivery address?", "intent": "change_shipping_address"}
+{"q": "i have an error trying to correct my address", "intent": "change_shipping_address"}
+{"q": "I want to know more about correcting my delivery address", "intent": "change_shipping_address"}
+{"q": "information about a delivery address modification", "intent": "change_shipping_address"}
+{"q": "I want to know more about correcting the delivery address", "intent": "change_shipping_address"}
+{"q": "I want assistance trying to correct my address", "intent": "change_shipping_address"}
+{"q": "i need assistance trying to update the shipping address", "intent": "change_shipping_address"}
+{"q": "i want help trying  to correct my delivery address", "intent": "change_shipping_address"}
+{"q": "I have to correct my delivery address", "intent": "change_shipping_address"}
+{"q": "I want to modify the delivery address", "intent": "change_shipping_address"}
+{"q": "I want to modify the address, how can I do it?", "intent": "change_shipping_address"}
+{"q": "I want assistance to correct my address", "intent": "change_shipping_address"}
+{"q": "what do i have to do to update my deliverey address", "intent": "change_shipping_address"}
+{"q": "the  address changed, modify it", "intent": "change_shipping_address"}
+{"q": "give me information about modifying the address", "intent": "change_shipping_address"}
+{"q": "i want information about correcting the shiping address", "intent": "change_shipping_address"}
+{"q": "i have put the old address by mistkae help me modifying it", "intent": "change_shipping_address"}
+{"q": "help changing my delivery address", "intent": "change_shipping_address"}
+{"q": "I have entered a wrong address by mistake, how do I edit it?", "intent": "change_shipping_address"}
+{"q": "i have problems trying to edit the delivery address", "intent": "change_shipping_address"}
+{"q": "my address has changed, I want to edit it", "intent": "change_shipping_address"}
+{"q": "I want assistance trying to correct the address", "intent": "change_shipping_address"}
+{"q": "I want assistance trying to change my delivery address", "intent": "change_shipping_address"}
+{"q": "I have got to modify my delivery address, how can I do it?", "intent": "change_shipping_address"}
+{"q": "I need information about a delivery address change", "intent": "change_shipping_address"}
+{"q": "I have problems trying to update my address", "intent": "change_shipping_address"}
+{"q": "wat support trying to update my address", "intent": "change_shipping_address"}
+{"q": "I don't know how I could modify my shipping address", "intent": "change_shipping_address"}
+{"q": "tell me about correcting the shipping address", "intent": "change_shipping_address"}
+{"q": "I don't know how I could modify my address", "intent": "change_shipping_address"}
+{"q": "assistance editing my  delivery address", "intent": "change_shipping_address"}
+{"q": "I want to know more about editng my address", "intent": "change_shipping_address"}
+{"q": "I want help to change the delivery address", "intent": "change_shipping_address"}
+{"q": "I submitted a wrong delivery address, can I modify it?", "intent": "change_shipping_address"}
+{"q": "assistance trying to change the shipping address", "intent": "change_shipping_address"}
+{"q": "I want help changing my address", "intent": "change_shipping_address"}
+{"q": "I need assistance to change the delivery address", "intent": "change_shipping_address"}
+{"q": "wanna knowabout updating the address", "intent": "change_shipping_address"}
+{"q": "I cannot edit the shipping address", "intent": "change_shipping_address"}
+{"q": "i have errors modifying my shipping address", "intent": "change_shipping_address"}
+{"q": "how do I change my address?", "intent": "change_shipping_address"}
+{"q": "I cannot edit ym address", "intent": "change_shipping_address"}
+{"q": "wanna know more about modifying my delivery address", "intent": "change_shipping_address"}
+{"q": "i need support trying to chane my delivery address", "intent": "change_shipping_address"}
+{"q": "help checking the termmination fees", "intent": "check_cancellation_fee"}
+{"q": "help me check the cancellation charge", "intent": "check_cancellation_fee"}
+{"q": "where can I see the cancellation charge?", "intent": "check_cancellation_fee"}
+{"q": "I need to check the termination charge", "intent": "check_cancellation_fee"}
+{"q": "I don't know how I can check the cancellation fee", "intent": "check_cancellation_fee"}
+{"q": "I want to see the withdrawal penalties, I need assistance", "intent": "check_cancellation_fee"}
+{"q": "I want to see the early exit penalty, how can I do it?", "intent": "check_cancellation_fee"}
+{"q": "where do I see the cancellation charges?", "intent": "check_cancellation_fee"}
+{"q": "I have got to see the cancellation charge, can you help me?", "intent": "check_cancellation_fee"}
+{"q": "I can't find the early exit penalty", "intent": "check_cancellation_fee"}
+{"q": "I am trying to check the withdrawal charge", "intent": "check_cancellation_fee"}
+{"q": "i want assistance to chexk the early exit penalties", "intent": "check_cancellation_fee"}
+{"q": "i dont know how i can check the termination penalties", "intent": "check_cancellation_fee"}
+{"q": "can I see the early termination fee?", "intent": "check_cancellation_fee"}
+{"q": "checking termination charge", "intent": "check_cancellation_fee"}
+{"q": "what do i need to do to see the early terminaion charges", "intent": "check_cancellation_fee"}
+{"q": "I cannot find the bloody early termination penalty, help me", "intent": "check_cancellation_fee"}
+{"q": "I need help to check the early termination penalty", "intent": "check_cancellation_fee"}
+{"q": "are there early exit fees?", "intent": "check_cancellation_fee"}
+{"q": "how to see the early exit charge?", "intent": "check_cancellation_fee"}
+{"q": "I don't know how to see the bloody withdrawal penalty", "intent": "check_cancellation_fee"}
+{"q": "help me checking the withdrawal fee", "intent": "check_cancellation_fee"}
+{"q": "need assistance seeing the withdrawal charge", "intent": "check_cancellation_fee"}
+{"q": "i need help to see the early termination charge", "intent": "check_cancellation_fee"}
+{"q": "I want assistance to check the termination fees", "intent": "check_cancellation_fee"}
+{"q": "I have to see the withdrawal penalties, help me", "intent": "check_cancellation_fee"}
+{"q": "I need to see the withdrawal fees", "intent": "check_cancellation_fee"}
+{"q": "is it possible to see the early termination charge?", "intent": "check_cancellation_fee"}
+{"q": "where can i check the early exit charges", "intent": "check_cancellation_fee"}
+{"q": "ned help to see the early termination penalties", "intent": "check_cancellation_fee"}
+{"q": "where to check te termination charges", "intent": "check_cancellation_fee"}
+{"q": "I want assistance seeing the cancellation charge", "intent": "check_cancellation_fee"}
+{"q": "how to check the early termination fee ?", "intent": "check_cancellation_fee"}
+{"q": "I have to see the early termination charge", "intent": "check_cancellation_fee"}
+{"q": "i do not know what i have to do to check the withdrawal fee", "intent": "check_cancellation_fee"}
+{"q": "how much will you charge me for canceling the contract?", "intent": "check_cancellation_fee"}
+{"q": "help to check the early exit fee", "intent": "check_cancellation_fee"}
+{"q": "I want help to see the termination penalty", "intent": "check_cancellation_fee"}
+{"q": "where to see the damn termination charges?", "intent": "check_cancellation_fee"}
+{"q": "I want assidtance to check the early exit penalty", "intent": "check_cancellation_fee"}
+{"q": "I need assistance to see the early termination fees", "intent": "check_cancellation_fee"}
+{"q": "I have to check the early exit fees, help me", "intent": "check_cancellation_fee"}
+{"q": "how do i check the early exit charge", "intent": "check_cancellation_fee"}
+{"q": "i cannot find anything about the early termination charges", "intent": "check_cancellation_fee"}
+{"q": "what do I need to do to see the terminbation fee?", "intent": "check_cancellation_fee"}
+{"q": "I need help to see the termination fees", "intent": "check_cancellation_fee"}
+{"q": "help me to check the withdrawal fees", "intent": "check_cancellation_fee"}
+{"q": "i have got to check the early exit pnalty", "intent": "check_cancellation_fee"}
+{"q": "help me seeing the early exit fee", "intent": "check_cancellation_fee"}
+{"q": "want assistance seeing the withdrawal charge", "intent": "check_cancellation_fee"}
+{"q": "I cannot find the early termination charges", "intent": "check_cancellation_fee"}
+{"q": "I need to see the cancellation fee, can you help me?", "intent": "check_cancellation_fee"}
+{"q": "I try to check the early termination fees", "intent": "check_cancellation_fee"}
+{"q": "i want assistance to check the termination penalty", "intent": "check_cancellation_fee"}
+{"q": "canuhelp me to see the cancellation penalty", "intent": "check_cancellation_fee"}
+{"q": "I need help to see the cancellation fee", "intent": "check_cancellation_fee"}
+{"q": "I have got to see the early exit fee", "intent": "check_cancellation_fee"}
+{"q": "i have to check the termination charges how to do it", "intent": "check_cancellation_fee"}
+{"q": "is  it possible to see the early termination penalty", "intent": "check_cancellation_fee"}
+{"q": "help me to see the cancellation fee", "intent": "check_cancellation_fee"}
+{"q": "I do not know how to take a qauick look at my invoice #00108", "intent": "check_invoice"}
+{"q": "I'd like to check my fucking invoices from {{Person Name}} help me", "intent": "check_invoice"}
+{"q": "i wany assistance to give a quick look at invoice #12588", "intent": "check_invoice"}
+{"q": "need to chek my bill #85632 how to do it", "intent": "check_invoice"}
+{"q": "where do I find the bill from {{Person Name}}?", "intent": "check_invoice"}
+{"q": "I don't know what I ahve to do to see my bill from {{Person Name}}", "intent": "check_invoice"}
+{"q": "how can i locate invoice #12588", "intent": "check_invoice"}
+{"q": "I don't know what to do to find the invoice #37777", "intent": "check_invoice"}
+{"q": "I don't know how I can see the damn invoices from {{Person Name}}", "intent": "check_invoice"}
+{"q": "i have to check the invoice #37777", "intent": "check_invoice"}
+{"q": "I am trying to locate my invoice #85632", "intent": "check_invoice"}
+{"q": "i do not know what i need to do to check invoice #12588", "intent": "check_invoice"}
+{"q": "I have got to look for my invoice #12588, I need assistance", "intent": "check_invoice"}
+{"q": "I do not know how I could locate my bill from {{Person Name}}", "intent": "check_invoice"}
+{"q": "I'd like to look for my bill #37777 could uhelp me", "intent": "check_invoice"}
+{"q": "I want assistance locating my invoices from {{Person Name}}", "intent": "check_invoice"}
+{"q": "how to seethe bill from {{Person Name}}", "intent": "check_invoice"}
+{"q": "I need assistance giving a quick look at bill #37777", "intent": "check_invoice"}
+{"q": "help me find bill #12588", "intent": "check_invoice"}
+{"q": "where to find bill #12588?", "intent": "check_invoice"}
+{"q": "can I see the bills from {{Person Name}}?", "intent": "check_invoice"}
+{"q": "i have to check bill #37777 can i get some help", "intent": "check_invoice"}
+{"q": "see my invoices from {{Person Name}}", "intent": "check_invoice"}
+{"q": "I need help giving an quick look at my bill #85632", "intent": "check_invoice"}
+{"q": "help me take a quick look at my bills from {{Person Name}}", "intent": "check_invoice"}
+{"q": "want help giving a quick look at my invoice from {{Person Name}}", "intent": "check_invoice"}
+{"q": "I have got to take a quick look at my invoice #37777", "intent": "check_invoice"}
+{"q": "where can i look for the inovice #12588", "intent": "check_invoice"}
+{"q": "I need help locating my bill #85632", "intent": "check_invoice"}
+{"q": "where can I find the invoice #85632?", "intent": "check_invoice"}
+{"q": "see bills from {{Person Name}}", "intent": "check_invoice"}
+{"q": "checking invoice from last month", "intent": "check_invoice"}
+{"q": "I'd likke to locate the bill #85632", "intent": "check_invoice"}
+{"q": "where to locaet my invoice #00108", "intent": "check_invoice"}
+{"q": "i have to find the biol #12588 how to do it", "intent": "check_invoice"}
+{"q": "I want assistance to see my invoices from {{Person Name}}", "intent": "check_invoice"}
+{"q": "I do not know what to do to look for the bill #00108", "intent": "check_invoice"}
+{"q": "how to locate bill #00108?", "intent": "check_invoice"}
+{"q": "I don't know what to do to see my invoice #00108", "intent": "check_invoice"}
+{"q": "i have got to check my bills from {{Person Name}} how to do it", "intent": "check_invoice"}
+{"q": "assistance to take a quick  look at the bill #12588", "intent": "check_invoice"}
+{"q": "find bil #12588", "intent": "check_invoice"}
+{"q": "I do not know how to locate the bills from my last purchase", "intent": "check_invoice"}
+{"q": "checking bill from {{Person Name}}", "intent": "check_invoice"}
+{"q": "find the bill #37777", "intent": "check_invoice"}
+{"q": "where to look for my bloody invoicce from {{Person Name}}?", "intent": "check_invoice"}
+{"q": "where do I see my invoices from {{Person Name}}?", "intent": "check_invoice"}
+{"q": "seeing bills from {{Person Name}}", "intent": "check_invoice"}
+{"q": "would it be possible to lolok for my bill #12588", "intent": "check_invoice"}
+{"q": "can i take a quick look at the invoice #12588", "intent": "check_invoice"}
+{"q": "need to locate the invoices from {{Person Name}} how do i do it", "intent": "check_invoice"}
+{"q": "I want help checking my fucking bill from {{Person Name}}", "intent": "check_invoice"}
+{"q": "how can I locate the invoice #37777?", "intent": "check_invoice"}
+{"q": "I want to give a quick look at my invoice #12588", "intent": "check_invoice"}
+{"q": "checking bill #37777", "intent": "check_invoice"}
+{"q": "I do not know what I have to do to look for my bill #00108", "intent": "check_invoice"}
+{"q": "i do not know what i need to do to find the invoice #37777", "intent": "check_invoice"}
+{"q": "see bill from {{Person Name}}", "intent": "check_invoice"}
+{"q": "can isee bill #00108", "intent": "check_invoice"}
+{"q": "see my bills from {{Person Name}}", "intent": "check_invoice"}
+{"q": "I want to check your payment modalities", "intent": "check_payment_methods"}
+{"q": "I do not know how to check your payment methods", "intent": "check_payment_methods"}
+{"q": "can ya show me what payment payment modalities are allowed", "intent": "check_payment_methods"}
+{"q": "I need to list your allowed payment options, how do I do it?", "intent": "check_payment_methods"}
+{"q": "i have to list the available  payment options", "intent": "check_payment_methods"}
+{"q": "help me checking ur accepted payment modalities", "intent": "check_payment_methods"}
+{"q": "I need help checking the allowed payment options", "intent": "check_payment_methods"}
+{"q": "seeing available payment methods", "intent": "check_payment_methods"}
+{"q": "I need help to list your payment methods", "intent": "check_payment_methods"}
+{"q": "where to see what payment options are available?", "intent": "check_payment_methods"}
+{"q": "want help to list ur allowed payment modalties", "intent": "check_payment_methods"}
+{"q": "help me seeing your allowed payment modalities", "intent": "check_payment_methods"}
+{"q": "I want to list your allowed payment options, I need help", "intent": "check_payment_methods"}
+{"q": "what payment methods are accepted?", "intent": "check_payment_methods"}
+{"q": "I try to see your accepted payment methods", "intent": "check_payment_methods"}
+{"q": "i dont know how to see ur accepted payment modalities", "intent": "check_payment_methods"}
+{"q": "I want assistance to check your allowed payment options", "intent": "check_payment_methods"}
+{"q": "help me to list ur fucking payment modalities", "intent": "check_payment_methods"}
+{"q": "i do not kow what to do to check the allowed payment methods", "intent": "check_payment_methods"}
+{"q": "I have to check the payment methods, how can I do it?", "intent": "check_payment_methods"}
+{"q": "wanna check what payment methods uaccept", "intent": "check_payment_methods"}
+{"q": "I try to see your payment options", "intent": "check_payment_methods"}
+{"q": "I'm trying to check ur payment modalitise", "intent": "check_payment_methods"}
+{"q": "can you tell me your damn payment methods?", "intent": "check_payment_methods"}
+{"q": "i need help to see ur available payment methods", "intent": "check_payment_methods"}
+{"q": "i dont know how to hceck the payment options", "intent": "check_payment_methods"}
+{"q": "where do i see ur accepted payment options", "intent": "check_payment_methods"}
+{"q": "help me to list the allowed payment modalities", "intent": "check_payment_methods"}
+{"q": "I have to check the accepted payment modalities", "intent": "check_payment_methods"}
+{"q": "can uhelp mne list the payment options", "intent": "check_payment_methods"}
+{"q": "i need help checking what payment options are accepted", "intent": "check_payment_methods"}
+{"q": "I try to list the payment modalities", "intent": "check_payment_methods"}
+{"q": "wanna list the bloody accepted payment options how to do it", "intent": "check_payment_methods"}
+{"q": "is it possible to list the allowed payment mthods?", "intent": "check_payment_methods"}
+{"q": "I need assistance to check your available payment methods", "intent": "check_payment_methods"}
+{"q": "need assistance seeing your accepted payment modalities", "intent": "check_payment_methods"}
+{"q": "assistance listing the payment options", "intent": "check_payment_methods"}
+{"q": "need help to see ur available payment methods", "intent": "check_payment_methods"}
+{"q": "I try to see th accepted payment options", "intent": "check_payment_methods"}
+{"q": "need to see the accepted payment options how do i do it", "intent": "check_payment_methods"}
+{"q": "want help to see ur allowedpayment modalities", "intent": "check_payment_methods"}
+{"q": "how do I list the allowed payment methods?", "intent": "check_payment_methods"}
+{"q": "help me list your available payment methods", "intent": "check_payment_methods"}
+{"q": "i want assistance checking what paytment methods ya accept", "intent": "check_payment_methods"}
+{"q": "can you help me to see your accepted payment modalities ?", "intent": "check_payment_methods"}
+{"q": "need assistance tosee your available payment methods", "intent": "check_payment_methods"}
+{"q": "I have to list your accepted payment methods", "intent": "check_payment_methods"}
+{"q": "check what payment  methods ya accept", "intent": "check_payment_methods"}
+{"q": "need assikstance checking your allowed payment modalities", "intent": "check_payment_methods"}
+{"q": "I want help checking the accepted payment modalities", "intent": "check_payment_methods"}
+{"q": "want help listing ur allowed payment methods", "intent": "check_payment_methods"}
+{"q": "I need to check the available payment methods, help me", "intent": "check_payment_methods"}
+{"q": "i need assistance seeing ur allowed payment options", "intent": "check_payment_methods"}
+{"q": "where do I check the accepted payment methods?", "intent": "check_payment_methods"}
+{"q": "i d not know how i can check the payment methods", "intent": "check_payment_methods"}
+{"q": "how to see what payment options you accept?", "intent": "check_payment_methods"}
+{"q": "I have to see your allowed payment methods", "intent": "check_payment_methods"}
+{"q": "what do i have to do to list ur allowed payment options", "intent": "check_payment_methods"}
+{"q": "assistance to see what payment methods are accepted", "intent": "check_payment_methods"}
+{"q": "can you help me seeing the payment medthods?", "intent": "check_payment_methods"}
+{"q": "need help to see in which cases can I request my money bac", "intent": "check_refund_policy"}
+{"q": "help me check in which cases can I request refunds", "intent": "check_refund_policy"}
+{"q": "help me see in what cases can i request to be  reimbursed", "intent": "check_refund_policy"}
+{"q": "I need to check your refund policy , how to do it?", "intent": "check_refund_policy"}
+{"q": "I need help seeing how long reimbursements take", "intent": "check_refund_policy"}
+{"q": "want help seeing in which cases can I requesr a refund", "intent": "check_refund_policy"}
+{"q": "I cannot see your reimbursement policy", "intent": "check_refund_policy"}
+{"q": "help me seeing in what cases can I request reimbursements", "intent": "check_refund_policy"}
+{"q": "help me seeing ur refund policy", "intent": "check_refund_policy"}
+{"q": "in what cases can i request to be refunded", "intent": "check_refund_policy"}
+{"q": "want help checking in wht situations can i request refunds", "intent": "check_refund_policy"}
+{"q": "help me check in what cases can I request my money back", "intent": "check_refund_policy"}
+{"q": "I need to check how long reimbursements take, help me", "intent": "check_refund_policy"}
+{"q": "I need to see in which cases can I request refunds, help me", "intent": "check_refund_policy"}
+{"q": "wanna see ni which situations can i ask for a refund", "intent": "check_refund_policy"}
+{"q": "I have to check in what cases can I request my money back", "intent": "check_refund_policy"}
+{"q": "show me ur reimbursement policy", "intent": "check_refund_policy"}
+{"q": "assistance to see in which cases can I ask to be reimbursed", "intent": "check_refund_policy"}
+{"q": "I am trying to see in what cases can I request a refund", "intent": "check_refund_policy"}
+{"q": "help me see in what situations can i request my money back", "intent": "check_refund_policy"}
+{"q": "need to check in which cases can i request an reimbursement", "intent": "check_refund_policy"}
+{"q": "i have to check in which cases can i ask for a refund", "intent": "check_refund_policy"}
+{"q": "in what cases can I request the bloody reimbursements?", "intent": "check_refund_policy"}
+{"q": "I want help seeing in what cases can I ask to be refunded", "intent": "check_refund_policy"}
+{"q": "I have to see your refund policy, can you help me?", "intent": "check_refund_policy"}
+{"q": "I want help seeing in what situations can I request refunds", "intent": "check_refund_policy"}
+{"q": "I don't know what I have to do to see your money back policy", "intent": "check_refund_policy"}
+{"q": "I try to see under which circumstances can I ask for refunds", "intent": "check_refund_policy"}
+{"q": "help seeing in what cases can i request to be reimbursed", "intent": "check_refund_policy"}
+{"q": "i dont know what i need to do to see ur reimbursement policy", "intent": "check_refund_policy"}
+{"q": "in which situations can I ask for refunds?", "intent": "check_refund_policy"}
+{"q": "help checkig in what situations can i ask for a refund", "intent": "check_refund_policy"}
+{"q": "help to ssee in what situations can i ask for reimbursements", "intent": "check_refund_policy"}
+{"q": "help me seeing how long the damn reimbursements take", "intent": "check_refund_policy"}
+{"q": "I have to check in which cases can I request a refund", "intent": "check_refund_policy"}
+{"q": "i have to see in what situations can i ask for refunds", "intent": "check_refund_policy"}
+{"q": "help me see in which cases can i ask to be refunded", "intent": "check_refund_policy"}
+{"q": "I have got to see how long refunds usually take, I need help", "intent": "check_refund_policy"}
+{"q": "see in what situations can I ask for refunds", "intent": "check_refund_policy"}
+{"q": "i need assistance to check ur refund policy", "intent": "check_refund_policy"}
+{"q": "can i see in what situations can i ask for reimbursements", "intent": "check_refund_policy"}
+{"q": "I have got to see your money back policy, help me", "intent": "check_refund_policy"}
+{"q": "I need to see in which cases can I ask for reimbursements", "intent": "check_refund_policy"}
+{"q": "need assistance seeing in which cases can i request a refund", "intent": "check_refund_policy"}
+{"q": "assistance checking your reimbursement policy", "intent": "check_refund_policy"}
+{"q": "can I see in which cases can I ask to be refunded?", "intent": "check_refund_policy"}
+{"q": "check in which cases can I ask for a refund", "intent": "check_refund_policy"}
+{"q": "need help to see in what cases can I ask for reimbursements", "intent": "check_refund_policy"}
+{"q": "help me see how long the bloody reimbursements usually take", "intent": "check_refund_policy"}
+{"q": "help checking in what situations can I ask to be refunded", "intent": "check_refund_policy"}
+{"q": "check how long reinbursements usually take", "intent": "check_refund_policy"}
+{"q": "help to see in which cases can i request my money back", "intent": "check_refund_policy"}
+{"q": "I have to check in what situations can I request a refund", "intent": "check_refund_policy"}
+{"q": "I try to see in what situations can I ask for reimbursements", "intent": "check_refund_policy"}
+{"q": "in which situationscan i ask to be refunded", "intent": "check_refund_policy"}
+{"q": "in which situations can I ask for reimbursements?", "intent": "check_refund_policy"}
+{"q": "i dont know what to do to check ur refund policy", "intent": "check_refund_policy"}
+{"q": "help me check in which cvases can i ask for my money back", "intent": "check_refund_policy"}
+{"q": "I need to see in what situations can I ask to be reimbursed", "intent": "check_refund_policy"}
+{"q": "see in which cases can I request to be refunded", "intent": "check_refund_policy"}
+{"q": "I want assistance to lodge a customer reclamation", "intent": "complaint"}
+{"q": "is it possible to make an complaint against ur company", "intent": "complaint"}
+{"q": "I need help lodging a complaint against your company", "intent": "complaint"}
+{"q": "can I make a consumer reclamation against your company?", "intent": "complaint"}
+{"q": "want help filing a customer claim against ur organization", "intent": "complaint"}
+{"q": "assistance to make a caim against ur business", "intent": "complaint"}
+{"q": "can you help me make a claim against your organization?", "intent": "complaint"}
+{"q": "I don't know how to lodge a customer complaint", "intent": "complaint"}
+{"q": "I have to file a reclamation, I need assistance", "intent": "complaint"}
+{"q": "I would like to file a reclamation against your business", "intent": "complaint"}
+{"q": "I have got to make a customer reclamation", "intent": "complaint"}
+{"q": "where do I make a customer reclamation against your company?", "intent": "complaint"}
+{"q": "i have to lodge a complaint against ur business", "intent": "complaint"}
+{"q": "assistance filing a customer claim against ur business", "intent": "complaint"}
+{"q": "can uhelp me to make a complaint againsy ur business", "intent": "complaint"}
+{"q": "I need help filing a claim", "intent": "complaint"}
+{"q": "I want to lodge a consumer reclamation against your business", "intent": "complaint"}
+{"q": "i have got to file a customer reclamation againstur company", "intent": "complaint"}
+{"q": "can you help me making a complaint?", "intent": "complaint"}
+{"q": "I try to file a consumer complaint against your company", "intent": "complaint"}
+{"q": "I would like to make a customer reclamation, help me", "intent": "complaint"}
+{"q": "help me lodge a consumer claim against ur organization", "intent": "complaint"}
+{"q": "can ya help me to lodge a consumer claim", "intent": "complaint"}
+{"q": "where can i file a customer complaint agaist ur company", "intent": "complaint"}
+{"q": "where could I file a damn claim against your business?", "intent": "complaint"}
+{"q": "I want help to file a complaint against your organization", "intent": "complaint"}
+{"q": "help me filing a reclamation against ur business", "intent": "complaint"}
+{"q": "help filing a cosnumer reclamation against ur company", "intent": "complaint"}
+{"q": "lodging reclamation against ur business", "intent": "complaint"}
+{"q": "need help to make a complaint against ur company", "intent": "complaint"}
+{"q": "filing consumer claim against ur organizzation", "intent": "complaint"}
+{"q": "help me make a complaint against ur business", "intent": "complaint"}
+{"q": "want help to make a complaint", "intent": "complaint"}
+{"q": "want help to file a consumer claim against your organization", "intent": "complaint"}
+{"q": "I do not know how I can make a customerr claim", "intent": "complaint"}
+{"q": "I want help filing a reclamation", "intent": "complaint"}
+{"q": "I want help to file a consumer reclamation", "intent": "complaint"}
+{"q": "I habe got to file a complaint", "intent": "complaint"}
+{"q": "assistance filing a consumer claim against your organization", "intent": "complaint"}
+{"q": "where can i lodge a claim against ur company", "intent": "complaint"}
+{"q": "need to file a consumer reclamation help  me", "intent": "complaint"}
+{"q": "I want help to make a customer complaint", "intent": "complaint"}
+{"q": "customer complaint against your business", "intent": "complaint"}
+{"q": "I have got to file a bloody reclamation, will you help me?", "intent": "complaint"}
+{"q": "I ain't happy with your work, file a consumer claim", "intent": "complaint"}
+{"q": "I am calling to file a complaint against your organization", "intent": "complaint"}
+{"q": "need assistance to file a consumer cclaim", "intent": "complaint"}
+{"q": "I'm extremely unsatisfied with ur wor i wanna lodge a claim", "intent": "complaint"}
+{"q": "want help to make an claim against ur organization", "intent": "complaint"}
+{"q": "assistance to file a reclamation", "intent": "complaint"}
+{"q": "where can I make a consumer claim?", "intent": "complaint"}
+{"q": "the eperience with ya was bad help me to lodge a reclamation", "intent": "complaint"}
+{"q": "help me to file a customer claim gaainst your organization", "intent": "complaint"}
+{"q": "I don't know what to do to file a consumer claim", "intent": "complaint"}
+{"q": "where to lodge a complaint?", "intent": "complaint"}
+{"q": "where do I lodge a damn claim against your business?", "intent": "complaint"}
+{"q": "I want assistance to lodge a claim", "intent": "complaint"}
+{"q": "how to lodge a complaint against your organization?", "intent": "complaint"}
+{"q": "help to make a customer complaint against your business", "intent": "complaint"}
+{"q": "where can ilodge a customer reclamation against ur company", "intent": "complaint"}
+{"q": "can i get in touch with customer support", "intent": "contact_customer_service"}
+{"q": "need assistance to speak with customer support", "intent": "contact_customer_service"}
+{"q": "I need to call goddamn customer support, help me", "intent": "contact_customer_service"}
+{"q": "want help speaking with custgomer service", "intent": "contact_customer_service"}
+{"q": "how to see ta what time I can call customer support?", "intent": "contact_customer_service"}
+{"q": "want help talking to customer service", "intent": "contact_customer_service"}
+{"q": "show me at what time I can call customer service", "intent": "contact_customer_service"}
+{"q": "want helpo talking to customer assistance", "intent": "contact_customer_service"}
+{"q": "how can I see what hours I can reach customer service?", "intent": "contact_customer_service"}
+{"q": "i have to speak ot customer support how could i do it", "intent": "contact_customer_service"}
+{"q": "help to call customer service", "intent": "contact_customer_service"}
+{"q": "help checking at what time I can call customer support", "intent": "contact_customer_service"}
+{"q": "I need assistance to talk to customer service", "intent": "contact_customer_service"}
+{"q": "what do I have to do to talk with cusromer support?", "intent": "contact_customer_service"}
+{"q": "I try to call goddamn customer service", "intent": "contact_customer_service"}
+{"q": "I'm trying to check what hours i can reach customer suport", "intent": "contact_customer_service"}
+{"q": "uhave a free number to talk to customer support", "intent": "contact_customer_service"}
+{"q": "i do not know what i need to do to speak to customer service", "intent": "contact_customer_service"}
+{"q": "I want to contact customer support, could you help me?", "intent": "contact_customer_service"}
+{"q": "do you have a toll-free customer service number?", "intent": "contact_customer_service"}
+{"q": "can i speak to customer service", "intent": "contact_customer_service"}
+{"q": "anyone available at customer assistance", "intent": "contact_customer_service"}
+{"q": "do you have a toll-free number to reach customer support?", "intent": "contact_customer_service"}
+{"q": "I want help to see what hours I can call customer assistance", "intent": "contact_customer_service"}
+{"q": "can I talk to customer uspport?", "intent": "contact_customer_service"}
+{"q": "I do not know what to do to speak to customer support", "intent": "contact_customer_service"}
+{"q": "I need help to see what hours I can reach customer service", "intent": "contact_customer_service"}
+{"q": "I would like to call customer assistance, how could I do it?", "intent": "contact_customer_service"}
+{"q": "I have got to talk with customer support, I need assistance", "intent": "contact_customer_service"}
+{"q": "I don't know what I need to do to speak to customer support", "intent": "contact_customer_service"}
+{"q": "i need help to see what hours customer support azvailable is", "intent": "contact_customer_service"}
+{"q": "do you have a number to contact goddamn customer assistance?", "intent": "contact_customer_service"}
+{"q": "need help to check what hours customer service available is", "intent": "contact_customer_service"}
+{"q": "want help to see what hours I can call customer assistance", "intent": "contact_customer_service"}
+{"q": "i dont know what i need to do to call customer assistance", "intent": "contact_customer_service"}
+{"q": "I want help to check what hours I can call customer service", "intent": "contact_customer_service"}
+{"q": "I have to talk with customer service, how can I do it?", "intent": "contact_customer_service"}
+{"q": "what is your damn customer assistance number?", "intent": "contact_customer_service"}
+{"q": "want assistance contacting customer support", "intent": "contact_customer_service"}
+{"q": "uhave a free number to talk to customer service", "intent": "contact_customer_service"}
+{"q": "I try to see what hours I can reach customer assistance", "intent": "contact_customer_service"}
+{"q": "help me see what hhours I can call customer assistance", "intent": "contact_customer_service"}
+{"q": "how to speak to customer support ?", "intent": "contact_customer_service"}
+{"q": "help seeing what hours customer assistance available is", "intent": "contact_customer_service"}
+{"q": "help me speaking to customer support", "intent": "contact_customer_service"}
+{"q": "could you show me what hours I can contact customer support?", "intent": "contact_customer_service"}
+{"q": "help me seeing what hours I can contact customer assistance", "intent": "contact_customer_service"}
+{"q": "I want to see at what time I can call customer support", "intent": "contact_customer_service"}
+{"q": "tell me at what time customer service available is", "intent": "contact_customer_service"}
+{"q": "how to get in touch with goddamn customer service", "intent": "contact_customer_service"}
+{"q": "I have to contact customer assistance, how can I do it?", "intent": "contact_customer_service"}
+{"q": "assistance to contact goddamn customer support", "intent": "contact_customer_service"}
+{"q": "do you have a free customer assistance phone number?", "intent": "contact_customer_service"}
+{"q": "I need assistance getting in touch with customer support", "intent": "contact_customer_service"}
+{"q": "help me talking to customer service", "intent": "contact_customer_service"}
+{"q": "I want to see at what time I can contact customer assistance", "intent": "contact_customer_service"}
+{"q": "I want help to see what hours I can call customer support", "intent": "contact_customer_service"}
+{"q": "I don't know how to call bloody customer support", "intent": "contact_customer_service"}
+{"q": "how do i see at what time customer support availabl is", "intent": "contact_customer_service"}
+{"q": "need help seeing at what time I can call customer assistance", "intent": "contact_customer_service"}
+{"q": "I don't know what to do to speak with an operator", "intent": "contact_human_agent"}
+{"q": "I need assistance to speak to a live agent", "intent": "contact_human_agent"}
+{"q": "can ya help me talk with a human agent", "intent": "contact_human_agent"}
+{"q": "contactingassistant", "intent": "contact_human_agent"}
+{"q": "I try to contact a live agent", "intent": "contact_human_agent"}
+{"q": "I do not understand you, help me speaking with an agent", "intent": "contact_human_agent"}
+{"q": "I don't know what I need to do to talk with an operator", "intent": "contact_human_agent"}
+{"q": "can you help me contact somebody?", "intent": "contact_human_agent"}
+{"q": "speak  to person", "intent": "contact_human_agent"}
+{"q": "I want help to contact an assistant", "intent": "contact_human_agent"}
+{"q": "wanna chat with a goddamn assistant i ened help", "intent": "contact_human_agent"}
+{"q": "how can i speak with an assistznt", "intent": "contact_human_agent"}
+{"q": "I do not understand you, I need help to speak with a person", "intent": "contact_human_agent"}
+{"q": "direct to me an assisrant", "intent": "contact_human_agent"}
+{"q": "can you help me to speak with a bloody operator?", "intent": "contact_human_agent"}
+{"q": "you aren't helpful at all, can I contact somebody?", "intent": "contact_human_agent"}
+{"q": "you are not helpful, how to chat with an agent?", "intent": "contact_human_agent"}
+{"q": "I cannot contact a human agent", "intent": "contact_human_agent"}
+{"q": "i want assistance talking with an assistant", "intent": "contact_human_agent"}
+{"q": "I want assistance to speak to a fucking live agent", "intent": "contact_human_agent"}
+{"q": "i do not know what i need to do to talk with a human agent", "intent": "contact_human_agent"}
+{"q": "I need assistance to talk tl an agent", "intent": "contact_human_agent"}
+{"q": "need assistance contacting an operator", "intent": "contact_human_agent"}
+{"q": "I don't know what I have to do to contact someone", "intent": "contact_human_agent"}
+{"q": "transfer to me an agent", "intent": "contact_human_agent"}
+{"q": "is it possible to speak to a human agent", "intent": "contact_human_agent"}
+{"q": "I have got to talk with a live agent", "intent": "contact_human_agent"}
+{"q": "I would like to talk with a person, how do I do it?", "intent": "contact_human_agent"}
+{"q": "can you help me speaking to an assistant?", "intent": "contact_human_agent"}
+{"q": "I do not understand you, I awnt to talk with someone", "intent": "contact_human_agent"}
+{"q": "contact somebodh", "intent": "contact_human_agent"}
+{"q": "I want to speak to an operator, can you help me?", "intent": "contact_human_agent"}
+{"q": "need to speak with somebody", "intent": "contact_human_agent"}
+{"q": "i do not know what i need to do to speak with somebody", "intent": "contact_human_agent"}
+{"q": "assistance speaking with somebody", "intent": "contact_human_agent"}
+{"q": "I need assistance to contact somebody", "intent": "contact_human_agent"}
+{"q": "i want help talking with an assistat", "intent": "contact_human_agent"}
+{"q": "I want to talk to a goddamn human agent", "intent": "contact_human_agent"}
+{"q": "you are not helpful, help talking to an operator", "intent": "contact_human_agent"}
+{"q": "want help to speak with an person", "intent": "contact_human_agent"}
+{"q": "I want assistance to speak to somebody", "intent": "contact_human_agent"}
+{"q": "I cannot understand you, I want to speak to a person", "intent": "contact_human_agent"}
+{"q": "want assistance speajing to a person", "intent": "contact_human_agent"}
+{"q": "i try to talk to an agent", "intent": "contact_human_agent"}
+{"q": "I need help speaking to an agent", "intent": "contact_human_agent"}
+{"q": "i canttalk to a human agent", "intent": "contact_human_agent"}
+{"q": "I don't know how to chat with an operator", "intent": "contact_human_agent"}
+{"q": "talking to agent", "intent": "contact_human_agent"}
+{"q": "contact person", "intent": "contact_human_agent"}
+{"q": "i need assistance to speak to an operator", "intent": "contact_human_agent"}
+{"q": "i have to speak to an assistant", "intent": "contact_human_agent"}
+{"q": "want assistance to chat with a person", "intent": "contact_human_agent"}
+{"q": "I need help to talk with a human agent", "intent": "contact_human_agent"}
+{"q": "I am trying to talk with an agent", "intent": "contact_human_agent"}
+{"q": "i want help chatting with a human gaent", "intent": "contact_human_agent"}
+{"q": "helo to contact an assistant", "intent": "contact_human_agent"}
+{"q": "contact a human agent", "intent": "contact_human_agent"}
+{"q": "i do not understand ya is it possible to speak to osmebody", "intent": "contact_human_agent"}
+{"q": "is it possible to talk to a damn assistant?", "intent": "contact_human_agent"}
+{"q": "i cannot speak with an  agent", "intent": "contact_human_agent"}
+{"q": "new platinum account", "intent": "create_account"}
+{"q": "could you help me to open a {{Account Type}} account?", "intent": "create_account"}
+{"q": "assistance to create another fucking freemium account", "intent": "create_account"}
+{"q": "I want help creating a new damn standard account", "intent": "create_account"}
+{"q": "I am trying to find information about opening a {{Account Type}} account", "intent": "create_account"}
+{"q": "open a freemium account for my dad", "intent": "create_account"}
+{"q": "open platinum account", "intent": "create_account"}
+{"q": "I want a {{Account Type}} account, help me create it", "intent": "create_account"}
+{"q": "need assistance opening a pro account for my daughter", "intent": "create_account"}
+{"q": "need to create an {{Account Category}} account", "intent": "create_account"}
+{"q": "can you help me create a different bloody platinum account?", "intent": "create_account"}
+{"q": "I haven't registered, can I open a standard account?", "intent": "create_account"}
+{"q": "I have problems with opening a {{Account Category}} account", "intent": "create_account"}
+{"q": "can I open a gold account for my daughter?", "intent": "create_account"}
+{"q": "I want to know more about opening {{Account Category}} accounts", "intent": "create_account"}
+{"q": "open another pro account", "intent": "create_account"}
+{"q": "I have to open a premium account", "intent": "create_account"}
+{"q": "create premium account for wife", "intent": "create_account"}
+{"q": "how do I create a freemium account for my daughter?", "intent": "create_account"}
+{"q": "opdn platinum account", "intent": "create_account"}
+{"q": "I need a user", "intent": "create_account"}
+{"q": "need to create a standard account", "intent": "create_account"}
+{"q": "what do I hqve to do to create a platinum account?", "intent": "create_account"}
+{"q": "I have a question about opening {{Account Category}} accounts", "intent": "create_account"}
+{"q": "how to create a platinum account for my fiance?", "intent": "create_account"}
+{"q": "can i open a pro account for my dad", "intent": "create_account"}
+{"q": "want assistance opening a premium account", "intent": "create_account"}
+{"q": "how can I find information about openinga pro account?", "intent": "create_account"}
+{"q": "how do i create a pro account", "intent": "create_account"}
+{"q": "I need assistance with opening a {{Account Category}} account", "intent": "create_account"}
+{"q": "open {{Account Category}} account", "intent": "create_account"}
+{"q": "another freemium account for father", "intent": "create_account"}
+{"q": "i do not know what to do to open a {{Account Category}} account", "intent": "create_account"}
+{"q": "open a freemium acocunt", "intent": "create_account"}
+{"q": "I want information about opening platinum accounts", "intent": "create_account"}
+{"q": "new {{Account Type}} account", "intent": "create_account"}
+{"q": "open a premium acount for my dad", "intent": "create_account"}
+{"q": "I am looking for information about opening a {{Account Type}} account", "intent": "create_account"}
+{"q": "I need to open a {{Account Type}} account", "intent": "create_account"}
+{"q": "new {{Account Type}} acount", "intent": "create_account"}
+{"q": "i have a question about creating a {{Account Type}} account", "intent": "create_account"}
+{"q": "can I create a gold account?", "intent": "create_account"}
+{"q": "i do not know how to open a standard account", "intent": "create_account"}
+{"q": "find inormation about creating standard accounts", "intent": "create_account"}
+{"q": "I have got to create a pro account", "intent": "create_account"}
+{"q": "create standard account for wife", "intent": "create_account"}
+{"q": "I have to create a {{Account Category}} account, I need assistance", "intent": "create_account"}
+{"q": "what do i need to do to create a {{Account Category}} account", "intent": "create_account"}
+{"q": "open pro account", "intent": "create_account"}
+{"q": "problem with opening a freemium account", "intent": "create_account"}
+{"q": "have a problem with creating a Premiumaccount", "intent": "create_account"}
+{"q": "I have a question about opening freemium accounts", "intent": "create_account"}
+{"q": "I have a problem with opening a premium account", "intent": "create_account"}
+{"q": "I don't have a premium account, how do I sign up?", "intent": "create_account"}
+{"q": "i havent signed up yet help me creatin a customer profile", "intent": "create_account"}
+{"q": "can ya help me to open a gold account for my dad", "intent": "create_account"}
+{"q": "I don't know how I can create a pro account for my dad", "intent": "create_account"}
+{"q": "I cannot create a {{Account Category}} account", "intent": "create_account"}
+{"q": "open another premium account", "intent": "create_account"}
+{"q": "open a {{Account Category}} account for my dad", "intent": "create_account"}
+{"q": "I am trying to find information about {{Account Type}} account removals", "intent": "delete_account"}
+{"q": "cancelling pro account", "intent": "delete_account"}
+{"q": "I do not need my damn {{Account Category}} account, help to close it", "intent": "delete_account"}
+{"q": "I do not know what to do to delete a {{Account Type}} account", "intent": "delete_account"}
+{"q": "question about the deletion of a fucking {{Account Type}} account", "intent": "delete_account"}
+{"q": "can you help me to cancel the {{Account Type}} account?", "intent": "delete_account"}
+{"q": "problems with premium account deletions", "intent": "delete_account"}
+{"q": "i want help  to close the {{Account Category}} account", "intent": "delete_account"}
+{"q": "cancel {{Account Category}} acount", "intent": "delete_account"}
+{"q": "clsoe {{Account Type}} account", "intent": "delete_account"}
+{"q": "i have to close my pro account", "intent": "delete_account"}
+{"q": "I need assistance to remove my standard account", "intent": "delete_account"}
+{"q": "i want assistance to delete the {{Account Type}} account", "intent": "delete_account"}
+{"q": "can you help me deleting my {{Account Type}} account?", "intent": "delete_account"}
+{"q": "i dont know what to do to remove the {{Account Type}} account", "intent": "delete_account"}
+{"q": "i dont know how i can close the platinum account", "intent": "delete_account"}
+{"q": "problem with gold account terminations", "intent": "delete_account"}
+{"q": "information about the termination of my pro account", "intent": "delete_account"}
+{"q": "I do not know what I have to do to remove ym pro account", "intent": "delete_account"}
+{"q": "can you help me to close my {{Account Category}} account?", "intent": "delete_account"}
+{"q": "I want help to close a standard account", "intent": "delete_account"}
+{"q": "I want information about the deletion of a gold account", "intent": "delete_account"}
+{"q": "how could i find infrmation about pro account removals", "intent": "delete_account"}
+{"q": "I would like to delete my premium account", "intent": "delete_account"}
+{"q": "I don't know what I have to do to delete my {{Account Category}} acount", "intent": "delete_account"}
+{"q": "I do not know what to do to cancel the {{Account Type}} account", "intent": "delete_account"}
+{"q": "problem with premium account terminations", "intent": "delete_account"}
+{"q": "deleting premium account", "intent": "delete_account"}
+{"q": "removing premium account", "intent": "delete_account"}
+{"q": "i dont know what i need to do to cancel my {{Account Type}} account", "intent": "delete_account"}
+{"q": "cancel pro acount", "intent": "delete_account"}
+{"q": "I don't know what I have to do to remove a {{Account Type}} account", "intent": "delete_account"}
+{"q": "problems with freemium account removals", "intent": "delete_account"}
+{"q": "help me to close the platinum account", "intent": "delete_account"}
+{"q": "I do not know what I have to do to delete a standard account", "intent": "delete_account"}
+{"q": "i want assistance removing my {{Account Type}} account", "intent": "delete_account"}
+{"q": "give me information about the removal of a premium account", "intent": "delete_account"}
+{"q": "I have problems with {{Account Type}} account removal", "intent": "delete_account"}
+{"q": "I would like information about {{Account Category}} account deletions", "intent": "delete_account"}
+{"q": "i do not know what to do to close my {{Account Category}} account", "intent": "delete_account"}
+{"q": "where can i get information about a {{Account Type}} account removal", "intent": "delete_account"}
+{"q": "want assistance to delete a gold account", "intent": "delete_account"}
+{"q": "what do i need to do to remove the {{Account Type}} account", "intent": "delete_account"}
+{"q": "what do i have to do to cancel the {{Account Type}} account", "intent": "delete_account"}
+{"q": "i do not know what i need to do to remove a {{Account Type}} account", "intent": "delete_account"}
+{"q": "give me information about my freemium account termination", "intent": "delete_account"}
+{"q": "cancelling standard account", "intent": "delete_account"}
+{"q": "question about the termination of my premium account", "intent": "delete_account"}
+{"q": "I don't know what I have to do to remove my {{Account Category}} account", "intent": "delete_account"}
+{"q": "i dont know what i need to do to close the {{Account Category}} account", "intent": "delete_account"}
+{"q": "closing standard account", "intent": "delete_account"}
+{"q": "help to close my {{Account Category}} acount", "intent": "delete_account"}
+{"q": "would it be possible to cancel a {{Account Category}} account?", "intent": "delete_account"}
+{"q": "find information about the termination of my {{Account Type}} account", "intent": "delete_account"}
+{"q": "i do not kno what i need to do to remove a {{Account Type}} account", "intent": "delete_account"}
+{"q": "delete user", "intent": "delete_account"}
+{"q": "can I close a platinum account?", "intent": "delete_account"}
+{"q": "I have problems with the removal of a standard account", "intent": "delete_account"}
+{"q": "I am looking for information about a pro account removal", "intent": "delete_account"}
+{"q": "i no longer want the premium account help to cancel it", "intent": "delete_account"}
+{"q": "I need to check what damn delivery methods are available", "intent": "delivery_options"}
+{"q": "is it possible to see what delivery options I have?", "intent": "delivery_options"}
+{"q": "I am trying to check what delivery methods you offer", "intent": "delivery_options"}
+{"q": "I have to check the shipment options, help me", "intent": "delivery_options"}
+{"q": "I have got to see the delivery methods, how to do it?", "intent": "delivery_options"}
+{"q": "I want assistance to check the methods for delivery", "intent": "delivery_options"}
+{"q": "I want to check the methods for delivery, help me", "intent": "delivery_options"}
+{"q": "I don't know what to do to see the methods for shipping", "intent": "delivery_options"}
+{"q": "want help checking what shipping methods I can choose", "intent": "delivery_options"}
+{"q": "how to see what options for delivery are there?", "intent": "delivery_options"}
+{"q": "I try to check what shipment methods I have", "intent": "delivery_options"}
+{"q": "what do i have to do to check the shipping options", "intent": "delivery_options"}
+{"q": "shipnents to {{Delivery Country}}", "intent": "delivery_options"}
+{"q": "is it possible to see what shipping methods you offer?", "intent": "delivery_options"}
+{"q": "how to see the shipping methods", "intent": "delivery_options"}
+{"q": "would it be possible toplace a fucking order from {{Delivery City}}", "intent": "delivery_options"}
+{"q": "could you tell me about the options for shipping?", "intent": "delivery_options"}
+{"q": "could you show me what shipping options are there?", "intent": "delivery_options"}
+{"q": "can I see what delivery options are there?", "intent": "delivery_options"}
+{"q": "how can I see what shipping methods are there?", "intent": "delivery_options"}
+{"q": "I want to see the shipping methods, how do I do it?", "intent": "delivery_options"}
+{"q": "I have problems with the options for shipment", "intent": "delivery_options"}
+{"q": "have a question about the methods for shipment", "intent": "delivery_options"}
+{"q": "can you help me to see the shipping options?", "intent": "delivery_options"}
+{"q": "I am trying to find the methods for shipment, I need help", "intent": "delivery_options"}
+{"q": "find information about the methods for shipment", "intent": "delivery_options"}
+{"q": "how do I check the methods for shipping?", "intent": "delivery_options"}
+{"q": "i want help to see what methods for delivery are there", "intent": "delivery_options"}
+{"q": "I have to check the shipping options, will you help me?", "intent": "delivery_options"}
+{"q": "want assistance checking what shipment methods i have", "intent": "delivery_options"}
+{"q": "where do I see what shipping options I can choose?", "intent": "delivery_options"}
+{"q": "I have got to see the delivery methods, can I get some help?", "intent": "delivery_options"}
+{"q": "do ya ship toHungary", "intent": "delivery_options"}
+{"q": "I want help to see the shipment options", "intent": "delivery_options"}
+{"q": "need help checking what shipping options are available", "intent": "delivery_options"}
+{"q": "can you help me to check what shipment methods I have?", "intent": "delivery_options"}
+{"q": "would it be possible to place a fucking order from {{Delivery City}}", "intent": "delivery_options"}
+{"q": "how to see the shipment options", "intent": "delivery_options"}
+{"q": "I do not know how I can see what shipping methods I have", "intent": "delivery_options"}
+{"q": "i need help seeing what shipping methods i can choose", "intent": "delivery_options"}
+{"q": "i do not know what to do to check the shipping options", "intent": "delivery_options"}
+{"q": "I want assistance to see what shipping options I have", "intent": "delivery_options"}
+{"q": "I would like to see the delivery options, could you help me?", "intent": "delivery_options"}
+{"q": "I need information about the methods for shipment", "intent": "delivery_options"}
+{"q": "what do I need to do to check the shipment options?", "intent": "delivery_options"}
+{"q": "can you show me what shipping options I have?", "intent": "delivery_options"}
+{"q": "can you help me check what options for delivery you offer?", "intent": "delivery_options"}
+{"q": "I want assistance to check what shipping options are there", "intent": "delivery_options"}
+{"q": "I do not know how I can see what shipment methods you offer", "intent": "delivery_options"}
+{"q": "I have got to check the methods for shipment, I need help", "intent": "delivery_options"}
+{"q": "I want help to check the bloody shipment methods", "intent": "delivery_options"}
+{"q": "show the available shipment methods", "intent": "delivery_options"}
+{"q": "I don't know how to check what shipment methods you offer", "intent": "delivery_options"}
+{"q": "I want help to check what delivery methods you offer", "intent": "delivery_options"}
+{"q": "help me to see what shipment methods you offer", "intent": "delivery_options"}
+{"q": "I want help to check what shipping options I have", "intent": "delivery_options"}
+{"q": "can you help me to check what methods for delivery I have?", "intent": "delivery_options"}
+{"q": "help seeing the methods for delivery", "intent": "delivery_options"}
+{"q": "I need help checking what delivery methods I can choose", "intent": "delivery_options"}
+{"q": "how can I check the shipping methods?", "intent": "delivery_options"}
+{"q": "can I see how soon can I expect my shipment?", "intent": "delivery_period"}
+{"q": "I want to see how long it takes for the dewlivery to arrive", "intent": "delivery_period"}
+{"q": "I want to see how long it tyakes for my package to arrive", "intent": "delivery_period"}
+{"q": "were can I see how long it takes for my package to arrive?", "intent": "delivery_period"}
+{"q": "need assistance to see how soon can i expect my parcel", "intent": "delivery_period"}
+{"q": "I have got to see when will my aprcel arrive", "intent": "delivery_period"}
+{"q": "help seeing how long it takes for my shipment to arrive", "intent": "delivery_period"}
+{"q": "wanna check when will my parcel arrive can i get some help", "intent": "delivery_period"}
+{"q": "how can I check how soon can I expect the parcel?", "intent": "delivery_period"}
+{"q": "I want help checking how long the shipment takes", "intent": "delivery_period"}
+{"q": "I want assitsance to see when my package is going to arrive", "intent": "delivery_period"}
+{"q": "can i check how long it takes for my delivery to arrive", "intent": "delivery_period"}
+{"q": "need help to see how soon can I expect the delivery", "intent": "delivery_period"}
+{"q": "I'm calling ot check when my parcel is gonna arrive", "intent": "delivery_period"}
+{"q": "I want to see when will my item arrive, how do I do it?", "intent": "delivery_period"}
+{"q": "I am calling to see how soon can I expect the shipment", "intent": "delivery_period"}
+{"q": "help checking when my article is gonna arrive", "intent": "delivery_period"}
+{"q": "I am trying to find the shipping periods, can you help me?", "intent": "delivery_period"}
+{"q": "I want help checking how soon can I expect the delivery", "intent": "delivery_period"}
+{"q": "can i see when my package is gonna arirve", "intent": "delivery_period"}
+{"q": "i dont know how i can see how soon can i expect my order", "intent": "delivery_period"}
+{"q": "could you show me how soon can I expect my delivery?", "intent": "delivery_period"}
+{"q": "I call to check how soon can I expect my product", "intent": "delivery_period"}
+{"q": "can you help me checking when my order is going to arrive?", "intent": "delivery_period"}
+{"q": "could you help me seeing when my parcel is going to arrive?", "intent": "delivery_period"}
+{"q": "i need assistance checking when my parcel is gonna arrive", "intent": "delivery_period"}
+{"q": "I am calling to check when my order is going to arrive", "intent": "delivery_period"}
+{"q": "I have got to check how soon can I expect my package", "intent": "delivery_period"}
+{"q": "I want to check when will my product arrive, how do I do it?", "intent": "delivery_period"}
+{"q": "is it possible to chck when will my purchase arrive", "intent": "delivery_period"}
+{"q": "show me how long it takes for my parcel to arrive", "intent": "delivery_period"}
+{"q": "i need assistance to see how soon can i expect the order", "intent": "delivery_period"}
+{"q": "assistance to check hw soon can i expect the order", "intent": "delivery_period"}
+{"q": "i try to see how soon can i expect my shipment", "intent": "delivery_period"}
+{"q": "I want help checking when my article is going to arrive", "intent": "delivery_period"}
+{"q": "help me to check how long it takes for my delivery to arrive", "intent": "delivery_period"}
+{"q": "I want to see how long it takes for my order to arrive", "intent": "delivery_period"}
+{"q": "I want to know more about shipping periods", "intent": "delivery_period"}
+{"q": "I am trying to check how soon can I expect my parcel", "intent": "delivery_period"}
+{"q": "I am trying to find the shipping perod", "intent": "delivery_period"}
+{"q": "I have to check how long it takes for my delivery to arrive", "intent": "delivery_period"}
+{"q": "how do I see how soon can I expect my package?", "intent": "delivery_period"}
+{"q": "show me how long it takes for the product to arrive", "intent": "delivery_period"}
+{"q": "I'm calling to see when my delivery is gonna arrive", "intent": "delivery_period"}
+{"q": "I want assistance seeing when my item is going to arrive", "intent": "delivery_period"}
+{"q": "I have got to see when will my package arrive, I need help", "intent": "delivery_period"}
+{"q": "i have to see how long i takes for my article to arrive", "intent": "delivery_period"}
+{"q": "I do not know how to see when will my product arrive", "intent": "delivery_period"}
+{"q": "where can I check how soon can I expect the goddamn article?", "intent": "delivery_period"}
+{"q": "can you show me when will myparcel arrive?", "intent": "delivery_period"}
+{"q": "can you help me to see how soon can I expect the delivery?", "intent": "delivery_period"}
+{"q": "help me check how soon can I expect my fucking product", "intent": "delivery_period"}
+{"q": "could oyu tell me about fucking shipping periods?", "intent": "delivery_period"}
+{"q": "where to see how soon can I expect my product?", "intent": "delivery_period"}
+{"q": "I need help to see how long the delivery takes", "intent": "delivery_period"}
+{"q": "where to see hwen my delivery is going to arrive?", "intent": "delivery_period"}
+{"q": "I want information about the fucking delivey period", "intent": "delivery_period"}
+{"q": "can ya help me see how soon can i expect my item", "intent": "delivery_period"}
+{"q": "I need assistance to check when will my package arrive", "intent": "delivery_period"}
+{"q": "I have to see how long it takes for the product to arrive", "intent": "delivery_period"}
+{"q": "correct data on {{Account Type}} account", "intent": "edit_account"}
+{"q": "modifying platinum account", "intent": "edit_account"}
+{"q": "editting details on platinum account", "intent": "edit_account"}
+{"q": "updaing info on platinum account", "intent": "edit_account"}
+{"q": "modifying data on platinum account", "intent": "edit_account"}
+{"q": "help to correct the information included on my user", "intent": "edit_account"}
+{"q": "update information on premium account", "intent": "edit_account"}
+{"q": "need to correct the damn data on my user how do i do it", "intent": "edit_account"}
+{"q": "edit data on pro account", "intent": "edit_account"}
+{"q": "I would like to edit my personal information, I need help", "intent": "edit_account"}
+{"q": "modifying data on standard account", "intent": "edit_account"}
+{"q": "edit info on {{Account Category}} accunt", "intent": "edit_account"}
+{"q": "mldifying {{Account Category}} account", "intent": "edit_account"}
+{"q": "updating premium account", "intent": "edit_account"}
+{"q": "modifying standard account", "intent": "edit_account"}
+{"q": "changing info on freeaccount", "intent": "edit_account"}
+{"q": "correcting info on standard account", "intent": "edit_account"}
+{"q": "edit info on standard accunt", "intent": "edit_account"}
+{"q": "correcting infornation on gold account", "intent": "edit_account"}
+{"q": "modify info on freemium account", "intent": "edit_account"}
+{"q": "edit info on platinum accunt", "intent": "edit_account"}
+{"q": "modify information on platinum account", "intent": "edit_account"}
+{"q": "correct details on platinum account", "intent": "edit_account"}
+{"q": "modify data on platinum account", "intent": "edit_account"}
+{"q": "edit information on account", "intent": "edit_account"}
+{"q": "correct information on pro account", "intent": "edit_account"}
+{"q": "edit gold account", "intent": "edit_account"}
+{"q": "pudate pro account", "intent": "edit_account"}
+{"q": "correct data on pro account", "intent": "edit_account"}
+{"q": "modify information on gold acfount", "intent": "edit_account"}
+{"q": "modifying information on standard account", "intent": "edit_account"}
+{"q": "modifying info on standard account", "intent": "edit_account"}
+{"q": "editing informaqtion on pro account", "intent": "edit_account"}
+{"q": "editing data on premium account", "intent": "edit_account"}
+{"q": "update data on {{Account Category}} cacount", "intent": "edit_account"}
+{"q": "changing data on gold account", "intent": "edit_account"}
+{"q": "change details on {{Account Type}} account", "intent": "edit_account"}
+{"q": "modify information on standard account", "intent": "edit_account"}
+{"q": "modify platinum account", "intent": "edit_account"}
+{"q": "update data on freemium account", "intent": "edit_account"}
+{"q": "update data on standard account", "intent": "edit_account"}
+{"q": "i try to change the info included on my profile", "intent": "edit_account"}
+{"q": "modifying ingormation on {{Account Category}} account", "intent": "edit_account"}
+{"q": "change information on premium account", "intent": "edit_account"}
+{"q": "correcting details on premium account", "intent": "edit_account"}
+{"q": "correcting info on {{Account Type}} account", "intent": "edit_account"}
+{"q": "edit information on platinum account", "intent": "edit_account"}
+{"q": "edit freemium accont", "intent": "edit_account"}
+{"q": "changing info on {{Account Category}} account", "intent": "edit_account"}
+{"q": "I need to modify the data on my profile, could you help me?", "intent": "edit_account"}
+{"q": "modifying freemium account", "intent": "edit_account"}
+{"q": "i do not know what to do to modify the user data", "intent": "edit_account"}
+{"q": "updating detais on standard account", "intent": "edit_account"}
+{"q": "editing {{Account Category}} account", "intent": "edit_account"}
+{"q": "changing details on platinum account", "intent": "edit_account"}
+{"q": "modify information on pro account", "intent": "edit_account"}
+{"q": "correcting info on platinum account", "intent": "edit_account"}
+{"q": "i have got to correct the user data can i get some help", "intent": "edit_account"}
+{"q": "editing informaqtion on platinum account", "intent": "edit_account"}
+{"q": "modify info on standard account", "intent": "edit_account"}
+{"q": "i have to get the damn invoice from {{Person Name}} i need help", "intent": "get_invoice"}
+{"q": "can uhelp me getting the bill from four last years", "intent": "get_invoice"}
+{"q": "assistance getting my invoice #37777", "intent": "get_invoice"}
+{"q": "I want assistance downloading invoice #00108", "intent": "get_invoice"}
+{"q": "what do I have to do to get the invoice from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "can you help me getting invoice #37777?", "intent": "get_invoice"}
+{"q": "I need to get my bill from {{Person Name}}, could you help me?", "intent": "get_invoice"}
+{"q": "where do I download my invoice from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "i call to downbload my invoices from {{Person Name}}", "intent": "get_invoice"}
+{"q": "I want assistance downloading bill #37777", "intent": "get_invoice"}
+{"q": "can I get the bill from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "I am trying to get my invoice from {{Person Name}}", "intent": "get_invoice"}
+{"q": "I have to download bill #12588, I need help", "intent": "get_invoice"}
+{"q": "how do I get invoice #37777?", "intent": "get_invoice"}
+{"q": "I can't find bill #00108, send it to me", "intent": "get_invoice"}
+{"q": "I'm trying to get my damn bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "need help to download my invoice #37777", "intent": "get_invoice"}
+{"q": "i need assistance to download the bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "i call to get my bill #12588", "intent": "get_invoice"}
+{"q": "i need help downloading the invoice #00108", "intent": "get_invoice"}
+{"q": "i do not know how to download the bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "i try to get the inovice #00108", "intent": "get_invoice"}
+{"q": "how to get my goddamn invoices from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "how can I get my invoices from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "what do i need to do to get my iinvoices from {{Person Name}}", "intent": "get_invoice"}
+{"q": "I don't know how I can download bill #37777", "intent": "get_invoice"}
+{"q": "I have lost bill #85632, could you mail it to me?", "intent": "get_invoice"}
+{"q": "I do not know what to do to get my invoices from {{Person Name}}", "intent": "get_invoice"}
+{"q": "download bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "want assistance to get the bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "i do not know what i have to do to  get invoice #85632", "intent": "get_invoice"}
+{"q": "i dont know what i have to do to get invoice #85632", "intent": "get_invoice"}
+{"q": "I do not know what I need to do to egt the bill #85632", "intent": "get_invoice"}
+{"q": "what do I have to do to get the bill from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "can you help me to get the bills from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "what do I have to do to download invoice #85632?", "intent": "get_invoice"}
+{"q": "what do Ihave to do to download my invoice #85632?", "intent": "get_invoice"}
+{"q": "I don't know what I need to do to get my invoice #37777", "intent": "get_invoice"}
+{"q": "I want assistance downloading the invoice from {{Person Name}}", "intent": "get_invoice"}
+{"q": "how to download the bill from {{Person Name}}?", "intent": "get_invoice"}
+{"q": "help downloading the invoice #85632", "intent": "get_invoice"}
+{"q": "i do not know what i need to do to get invoice #37777", "intent": "get_invoice"}
+{"q": "can i get the bill #12588", "intent": "get_invoice"}
+{"q": "I have got to download bill #85632, help me", "intent": "get_invoice"}
+{"q": "I need assistance downloading the invoice #00108", "intent": "get_invoice"}
+{"q": "I don't know what I have to do to download bill #12588", "intent": "get_invoice"}
+{"q": "how to get bill #37777", "intent": "get_invoice"}
+{"q": "i want assistance getting my invoice #00108", "intent": "get_invoice"}
+{"q": "i need help to get my invoice #00108", "intent": "get_invoice"}
+{"q": "i want assistance downloading tge bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "need to download bill #12588 how do i do it", "intent": "get_invoice"}
+{"q": "i do not know what i have to do to get bill #00108", "intent": "get_invoice"}
+{"q": "i dont know what i have to do to get the invoice #00108", "intent": "get_invoice"}
+{"q": "send me bill #00108", "intent": "get_invoice"}
+{"q": "I call to get the bills from {{Person Name}}", "intent": "get_invoice"}
+{"q": "getting invoice from last month", "intent": "get_invoice"}
+{"q": "I want to download the nivoice from {{Person Name}}", "intent": "get_invoice"}
+{"q": "I have got to get the bill from {{Person Name}}, will you help me?", "intent": "get_invoice"}
+{"q": "could you mail me my goddamn invoices rfom {{Person Name}}?", "intent": "get_invoice"}
+{"q": "i have got to get my invoice #12588 can i get some help", "intent": "get_invoice"}
+{"q": "need help requesting restitutions of my money", "intent": "get_refund"}
+{"q": "I want assistance receiving a refund of my money", "intent": "get_refund"}
+{"q": "help to demand a goddamn compensation", "intent": "get_refund"}
+{"q": "I have got to request my damn money back", "intent": "get_refund"}
+{"q": "I do not know how to reauest reimbursements", "intent": "get_refund"}
+{"q": "how long until I get a compensation of money?", "intent": "get_refund"}
+{"q": "could you help me asking for a refund of my money?", "intent": "get_refund"}
+{"q": "i have paid {{Currency Symbol}}{{Refund Amount}} for this order i ened to get a refund", "intent": "get_refund"}
+{"q": "how to request rebates of my money", "intent": "get_refund"}
+{"q": "I do notknow how to get refunds of my money", "intent": "get_refund"}
+{"q": "i want help demanding rebates of my money", "intent": "get_refund"}
+{"q": "where can I request refunds?", "intent": "get_refund"}
+{"q": "help me request compensations", "intent": "get_refund"}
+{"q": "help me obtaining a rebate of money", "intent": "get_refund"}
+{"q": "I paid {{Currency Symbol}}{{Refund Amount}} for a product, where can I get a fucking rebate?", "intent": "get_refund"}
+{"q": "want assistance to obtain a restitution of money", "intent": "get_refund"}
+{"q": "assistance to demand reimbursements", "intent": "get_refund"}
+{"q": "want help receiving a restitution of my money", "intent": "get_refund"}
+{"q": "i do not know how i can ask for rebates", "intent": "get_refund"}
+{"q": "I have paid {{Currency Symbol}}{{Refund Amount}} for an order, how oculd I receive a refund?", "intent": "get_refund"}
+{"q": "I want assistance to ask for rebates", "intent": "get_refund"}
+{"q": "what do i have to do to request restitutions of money", "intent": "get_refund"}
+{"q": "I do not know how I could receive a reimbursement of money", "intent": "get_refund"}
+{"q": "i dont know what i need to do to obtain compensations", "intent": "get_refund"}
+{"q": "what do I need to do to demand my money back?", "intent": "get_refund"}
+{"q": "can you help me to obtain a refund of money?", "intent": "get_refund"}
+{"q": "get reimbursement of money", "intent": "get_refund"}
+{"q": "i want help requesting refunds", "intent": "get_refund"}
+{"q": "I need help to obtain refunds of money", "intent": "get_refund"}
+{"q": "help me ask for reimbursements of my money", "intent": "get_refund"}
+{"q": "when will I obtain a rebate of money?", "intent": "get_refund"}
+{"q": "can you help me demand a reimbursement of money?", "intent": "get_refund"}
+{"q": "can you help me receive refunds of money?", "intent": "get_refund"}
+{"q": "I paid {{Currency Symbol}}{{Refund Amount}} for this order, could you help me get a rebate?", "intent": "get_refund"}
+{"q": "I need assistance requesting a restitution of money", "intent": "get_refund"}
+{"q": "assistance to ask for a reimbursement", "intent": "get_refund"}
+{"q": "how long till I receive a refund of money?", "intent": "get_refund"}
+{"q": "is it possible to receive fucking refunds of my money?", "intent": "get_refund"}
+{"q": "i do not know what i need to do to request a compensation", "intent": "get_refund"}
+{"q": "I have paid {{Currency Symbol}}{{Refund Amount}} for this order, where to get a rebate?", "intent": "get_refund"}
+{"q": "where to ask for a rebate of my money", "intent": "get_refund"}
+{"q": "what do I need to do to request my money baqck?", "intent": "get_refund"}
+{"q": "would it be possible to obtain compensations of money?", "intent": "get_refund"}
+{"q": "I don't know what to do to get a reimbursement", "intent": "get_refund"}
+{"q": "were can I demand compensations of money?", "intent": "get_refund"}
+{"q": "I need help requeting a refund of money", "intent": "get_refund"}
+{"q": "i have paid {{Currency Symbol}}{{Refund Amount}} for a product where to get my money back", "intent": "get_refund"}
+{"q": "need help obtaining rebates", "intent": "get_refund"}
+{"q": "I have to get a compensation of money", "intent": "get_refund"}
+{"q": "can you help me receiving a compensation?", "intent": "get_refund"}
+{"q": "I need help to receive a compensation of money", "intent": "get_refund"}
+{"q": "where can I obtain restitutions of money?", "intent": "get_refund"}
+{"q": "i dont know how i can ask for compensations of money", "intent": "get_refund"}
+{"q": "where can i get compensations of my money", "intent": "get_refund"}
+{"q": "i paid {{Currency Symbol}}{{Refund Amount}} for this order want help getting an rebate", "intent": "get_refund"}
+{"q": "assistance to request a reimbursement of my money", "intent": "get_refund"}
+{"q": "want assistance obtaining reimbursements", "intent": "get_refund"}
+{"q": "assistance demanding restitutions of money", "intent": "get_refund"}
+{"q": "I want help to ask for my money back", "intent": "get_refund"}
+{"q": "I don't know how I can obtain a refund", "intent": "get_refund"}
+{"q": "I want help receiving the newsletter", "intent": "newsletter_subscription"}
+{"q": "can you tell me about my newsletter subscription?", "intent": "newsletter_subscription"}
+{"q": "would it be possible to sign up to the newsletter?", "intent": "newsletter_subscription"}
+{"q": "I have got to cancel the subscription to the newsletter", "intent": "newsletter_subscription"}
+{"q": "i want assistance cancelling the newsletter subscription", "intent": "newsletter_subscription"}
+{"q": "help me canceling my subscription to the newsletter", "intent": "newsletter_subscription"}
+{"q": "help me cancel the subscription to your company newsletter", "intent": "newsletter_subscription"}
+{"q": "I want help canceling the subscription to your newslettedr", "intent": "newsletter_subscription"}
+{"q": "i want assistznce signing up to ur company newsletter", "intent": "newsletter_subscription"}
+{"q": "where can i receive the company newsletter", "intent": "newsletter_subscription"}
+{"q": "I want assistance to receive the newsletter", "intent": "newsletter_subscription"}
+{"q": "tell me about subscribing to your corporate newsletter", "intent": "newsletter_subscription"}
+{"q": "how to unsubsribe to the corporate newsletter", "intent": "newsletter_subscription"}
+{"q": "could you help me to sign up to the corporate newsletter?", "intent": "newsletter_subscription"}
+{"q": "I want help to cancel my company newsletter subscription", "intent": "newsletter_subscription"}
+{"q": "where can i cancel my subscription to the newsletter", "intent": "newsletter_subscription"}
+{"q": "I have to receive the newsletter, how could I do it?", "intent": "newsletter_subscription"}
+{"q": "I need help to cancel my newsletter subscription", "intent": "newsletter_subscription"}
+{"q": "I have got to unsubscribe to the newsletter", "intent": "newsletter_subscription"}
+{"q": "i want help to subscribe to the goddamn corporate newsletter", "intent": "newsletter_subscription"}
+{"q": "where to receive your company newsletter?", "intent": "newsletter_subscription"}
+{"q": "can utell me more about unsubscribing to ur newsletter", "intent": "newsletter_subscription"}
+{"q": "information about cancel my subscription to your newsletter", "intent": "newsletter_subscription"}
+{"q": "I need assistance to subscribe to your company newsletter", "intent": "newsletter_subscription"}
+{"q": "I have to receive your newsleter", "intent": "newsletter_subscription"}
+{"q": "can I receive your newsletter?", "intent": "newsletter_subscription"}
+{"q": "I have to receive your corporate newsletter, help me", "intent": "newsletter_subscription"}
+{"q": "where could I receive the fucking company newsletter?", "intent": "newsletter_subscription"}
+{"q": "I would like to cancel the subscription to your newsletter", "intent": "newsletter_subscription"}
+{"q": "how can I cancel my subscription to your neswletter?", "intent": "newsletter_subscription"}
+{"q": "can uhelp me to unsubscribe from ur corporate newsletter", "intent": "newsletter_subscription"}
+{"q": "I need assistance unsubscribing to the company newsletter", "intent": "newsletter_subscription"}
+{"q": "I have to subscribe to the newsletter, how do I do it?", "intent": "newsletter_subscription"}
+{"q": "i need help to cancel the newsletter subscription", "intent": "newsletter_subscription"}
+{"q": "I do not know how I can receive the newsletter", "intent": "newsletter_subscription"}
+{"q": "i want information about my fucking newsletter subscriptino", "intent": "newsletter_subscription"}
+{"q": "can you help me subscribing to the corporate newsletter?", "intent": "newsletter_subscription"}
+{"q": "I need information about subscribing to your newsletter", "intent": "newsletter_subscription"}
+{"q": "I can't unsubscribe to your newsletter", "intent": "newsletter_subscription"}
+{"q": "where could I sign up to the damn corporate newsletter?", "intent": "newsletter_subscription"}
+{"q": "help me to unsubscribe to ur newsletter", "intent": "newsletter_subscription"}
+{"q": "I don't know how to receive the company newsletter", "intent": "newsletter_subscription"}
+{"q": "help me sign up to ur newsleter", "intent": "newsletter_subscription"}
+{"q": "I  need to unsubscribe from the newsletter", "intent": "newsletter_subscription"}
+{"q": "I need to subscribe to the company newsletter, how to do it?", "intent": "newsletter_subscription"}
+{"q": "can I cancel my corporate newsletter subscription?", "intent": "newsletter_subscription"}
+{"q": "I have to unsubscribe to the company newsletter, I need help", "intent": "newsletter_subscription"}
+{"q": "I cannot subscribeto the corporate newsletter", "intent": "newsletter_subscription"}
+{"q": "i need help cancelling the company newsletter subsrciption", "intent": "newsletter_subscription"}
+{"q": "I need to receive your newsletter, help me", "intent": "newsletter_subscription"}
+{"q": "can you help me to unsubscribe from the newsletter?", "intent": "newsletter_subscription"}
+{"q": "help to see the status of my subscription to your newsletter", "intent": "newsletter_subscription"}
+{"q": "information about receiving your company newsletter", "intent": "newsletter_subscription"}
+{"q": "sign up to your company newsletter", "intent": "newsletter_subscription"}
+{"q": "I have to unsubscribe to your newsletter, I need help", "intent": "newsletter_subscription"}
+{"q": "how to unsubscribe to the newsletter?", "intent": "newsletter_subscription"}
+{"q": "want help receiving your company newsletter", "intent": "newsletter_subscription"}
+{"q": "I cannot cancel my subscription ti your newsletter", "intent": "newsletter_subscription"}
+{"q": "I don'tknow how to cancel my newsletter subscription", "intent": "newsletter_subscription"}
+{"q": "information about canceling my subscription to ur newsletter", "intent": "newsletter_subscription"}
+{"q": "want assistance notifying of problems with online payment", "intent": "payment_issue"}
+{"q": "help me to report errors with payment", "intent": "payment_issue"}
+{"q": "i want help solving errors with online payments", "intent": "payment_issue"}
+{"q": "want help informing of a problem with online payments", "intent": "payment_issue"}
+{"q": "how to report problems with payment?", "intent": "payment_issue"}
+{"q": "I don't know what to do to notify of  a payment problem", "intent": "payment_issue"}
+{"q": "want help to report an issue with online payments", "intent": "payment_issue"}
+{"q": "help me solving troubles with payment", "intent": "payment_issue"}
+{"q": "I need help to report a bloody error with payment", "intent": "payment_issue"}
+{"q": "where do i inform of a trouble with payments", "intent": "payment_issue"}
+{"q": "could ya help  me to report a payment problem", "intent": "payment_issue"}
+{"q": "report payment problems", "intent": "payment_issue"}
+{"q": "how can i notify of issues with online payment", "intent": "payment_issue"}
+{"q": "my card was declined i wanna inform of troubles with payment", "intent": "payment_issue"}
+{"q": "solve issue with payment", "intent": "payment_issue"}
+{"q": "i want help to solve an issue with payments", "intent": "payment_issue"}
+{"q": "I am trying to inform of an error with paymenys", "intent": "payment_issue"}
+{"q": "i dont know how i can report a trouble with payments", "intent": "payment_issue"}
+{"q": "can ya help me to inform of a problem with payment", "intent": "payment_issue"}
+{"q": "i get an error when i try to make a transfer report it", "intent": "payment_issue"}
+{"q": "solve a trouble with payment", "intent": "payment_issue"}
+{"q": "errors with online payments", "intent": "payment_issue"}
+{"q": "where do i notify of a trouble with payments", "intent": "payment_issue"}
+{"q": "how do I notify of an issue with payment?", "intent": "payment_issue"}
+{"q": "report problems with online payments", "intent": "payment_issue"}
+{"q": "I need help to solve a problem with payments", "intent": "payment_issue"}
+{"q": "were do i report damn troubles with payment", "intent": "payment_issue"}
+{"q": "report issue with payment", "intent": "payment_issue"}
+{"q": "could ya help me inform of troubles with payments", "intent": "payment_issue"}
+{"q": "i try to inform of issues with payment", "intent": "payment_issue"}
+{"q": "can ya help em inform of a trouble with online payments", "intent": "payment_issue"}
+{"q": "need to report a troubled with payments", "intent": "payment_issue"}
+{"q": "I need to report payment issues", "intent": "payment_issue"}
+{"q": "need help to notify of problems with payment", "intent": "payment_issue"}
+{"q": "informing of issues with payments", "intent": "payment_issue"}
+{"q": "what do i have to do to inform of problems with payments", "intent": "payment_issue"}
+{"q": "i dont know what to do to report troubles with payments", "intent": "payment_issue"}
+{"q": "how could i notify of an error with online payment", "intent": "payment_issue"}
+{"q": "I do not know how to notify of a trouble with payment", "intent": "payment_issue"}
+{"q": "I have got to inform of damn errors with online payment", "intent": "payment_issue"}
+{"q": "I cannot pay, I have to inform of a problem with payments", "intent": "payment_issue"}
+{"q": "i have got to inform of issues with payments", "intent": "payment_issue"}
+{"q": "help me inform of an error with online payment", "intent": "payment_issue"}
+{"q": "my card was declined, inform of an error with payments", "intent": "payment_issue"}
+{"q": "i  need assistance reporting troubles with online payments", "intent": "payment_issue"}
+{"q": "i do not know how to report a trouble with online payments", "intent": "payment_issue"}
+{"q": "I want help notifying of problems with online payment", "intent": "payment_issue"}
+{"q": "I try to inform of an issue with online payments", "intent": "payment_issue"}
+{"q": "I try to inform of a payment issue", "intent": "payment_issue"}
+{"q": "I do not know how to notify of a problem with payment", "intent": "payment_issue"}
+{"q": "help me to notify of a trouble with payments", "intent": "payment_issue"}
+{"q": "I want assistance informing of an error with payments", "intent": "payment_issue"}
+{"q": "I have got to report a trouble with online payment", "intent": "payment_issue"}
+{"q": "i need assistance to solve na issue with payment", "intent": "payment_issue"}
+{"q": "can you help me notifying of troubles with online payments?", "intent": "payment_issue"}
+{"q": "how can I report payment errors?", "intent": "payment_issue"}
+{"q": "is it possible to notify of an error with payments", "intent": "payment_issue"}
+{"q": "can you help me reporting problems with online payment?", "intent": "payment_issue"}
+{"q": "I do not know how to inform of errors with online payments", "intent": "payment_issue"}
+{"q": "how can i inform of a payment problem", "intent": "payment_issue"}
+{"q": "I want to acquire an item, can I get some help ?", "intent": "place_order"}
+{"q": "I don't know how I can purchase something", "intent": "place_order"}
+{"q": "I want to acquire several of your product", "intent": "place_order"}
+{"q": "need assistance to earn several of u article", "intent": "place_order"}
+{"q": "can you help me order several articles?", "intent": "place_order"}
+{"q": "what do I need to do to purchase a product?", "intent": "place_order"}
+{"q": "i do not know what to do to acquire some of ur article", "intent": "place_order"}
+{"q": "I don't know how I could acquire some of your product", "intent": "place_order"}
+{"q": "I have to purchase several of your product, I need help", "intent": "place_order"}
+{"q": "i want help ordering several of ur article", "intent": "place_order"}
+{"q": "is it possible to earn an article?", "intent": "place_order"}
+{"q": "need assistance to acquire a product", "intent": "place_order"}
+{"q": "I have got to purchase several of your item", "intent": "place_order"}
+{"q": "help buying some products", "intent": "place_order"}
+{"q": "I want help to acquire some of your rpoduct", "intent": "place_order"}
+{"q": "help me acquire some of ur item", "intent": "place_order"}
+{"q": "help me earning several of ur item", "intent": "place_order"}
+{"q": "what do i have to do to earn several of ur item", "intent": "place_order"}
+{"q": "what do I need to do to order a few of your product?", "intent": "place_order"}
+{"q": "where can I buy a product?", "intent": "place_order"}
+{"q": "I do not know how I can shop a product", "intent": "place_order"}
+{"q": "I want to acquire a few of your article", "intent": "place_order"}
+{"q": "i want assistance earning several products", "intent": "place_order"}
+{"q": "can you help me ordering several items?", "intent": "place_order"}
+{"q": "I need assistance shopping a few of your item", "intent": "place_order"}
+{"q": "whereto acquire something", "intent": "place_order"}
+{"q": "I'd like to shop some goddamn products can i get some hel", "intent": "place_order"}
+{"q": "i have to purchasea damn item how do i do it", "intent": "place_order"}
+{"q": "I want help to acquire several  of your product", "intent": "place_order"}
+{"q": "i do not know what i need to do to earn some of ur article", "intent": "place_order"}
+{"q": "i dont know how i can buy an item", "intent": "place_order"}
+{"q": "where do I shop several products?", "intent": "place_order"}
+{"q": "can you help me shopping some items?", "intent": "place_order"}
+{"q": "where to buy some of your article?", "intent": "place_order"}
+{"q": "how do I earn several of your article?", "intent": "place_order"}
+{"q": "want help purchasing several producgs", "intent": "place_order"}
+{"q": "what do I have to do to purchase seevral articles?", "intent": "place_order"}
+{"q": "i dont know how i can shop several of ur article", "intent": "place_order"}
+{"q": "I don't know how I can shop some items", "intent": "place_order"}
+{"q": "I need to shop some fucking articles, could I get some help?", "intent": "place_order"}
+{"q": "i need help earning several articles", "intent": "place_order"}
+{"q": "I do not know how to earn a few of your item", "intent": "place_order"}
+{"q": "I don't know hwat to do to earn several items", "intent": "place_order"}
+{"q": "i try to acquire some items", "intent": "place_order"}
+{"q": "help buying some of your product", "intent": "place_order"}
+{"q": "can you help me purchaqse some of your item?", "intent": "place_order"}
+{"q": "could you help me shop a few of your article?", "intent": "place_order"}
+{"q": "I need to shop several of your item, help me", "intent": "place_order"}
+{"q": "i do not know what i need to do to buy several items", "intent": "place_order"}
+{"q": "I'm trying to order several articles", "intent": "place_order"}
+{"q": "I have got to buy some fucking products", "intent": "place_order"}
+{"q": "can you help me buying a fucking article?", "intent": "place_order"}
+{"q": "I am trying to purchase several of your article", "intent": "place_order"}
+{"q": "I need to shop several of your article", "intent": "place_order"}
+{"q": "I don't know how I can order some of your product", "intent": "place_order"}
+{"q": "I don't know how I can earn several products", "intent": "place_order"}
+{"q": "I do not know how I can acquire several of yoru article", "intent": "place_order"}
+{"q": "I want to order a few of your item, can I get some help?", "intent": "place_order"}
+{"q": "I have to acquire a bloody item, I need assistance", "intent": "place_order"}
+{"q": "need to buy a few of ur item", "intent": "place_order"}
+{"q": "assistance to retrieve the key of my account", "intent": "recover_password"}
+{"q": "restore the key of my profile", "intent": "recover_password"}
+{"q": "I can't remember the PIN of my account, how do I reset it?", "intent": "recover_password"}
+{"q": "I want help resetting the pwd of my account", "intent": "recover_password"}
+{"q": "can you help me restore my profile pass ?", "intent": "recover_password"}
+{"q": "question about the lost password", "intent": "recover_password"}
+{"q": "I lost the password of my user, assistance resetting it", "intent": "recover_password"}
+{"q": "I need assistance recovering the PIN code of my account", "intent": "recover_password"}
+{"q": "I want help to recover my user profile access key", "intent": "recover_password"}
+{"q": "I am trying to restore my user profile key", "intent": "recover_password"}
+{"q": "I'm trying to recover my account key", "intent": "recover_password"}
+{"q": "I have got to retrieve the PIN of my account", "intent": "recover_password"}
+{"q": "I want assistance to reset my pwd", "intent": "recover_password"}
+{"q": "i need assistance restorng the key of my profile", "intent": "recover_password"}
+{"q": "problem with my PIN reset", "intent": "recover_password"}
+{"q": "want help to retrieve the pwd of my prlfile", "intent": "recover_password"}
+{"q": "can uhelp me to restore the access key ofmy account", "intent": "recover_password"}
+{"q": "I cannot retrieve the password of my user account", "intent": "recover_password"}
+{"q": "I need assistance to recover my user profile PIN code", "intent": "recover_password"}
+{"q": "can you help me retrieving my user password?", "intent": "recover_password"}
+{"q": "could I retrieve my user account password?", "intent": "recover_password"}
+{"q": "where can i gert information about my forgotten password", "intent": "recover_password"}
+{"q": "information aboutforgotten pass", "intent": "recover_password"}
+{"q": "I have got to restore the password of my account", "intent": "recover_password"}
+{"q": "I try to reset my account access key", "intent": "recover_password"}
+{"q": "how do I retrieve the password of my user?", "intent": "recover_password"}
+{"q": "someone stole my password, help retrieving it", "intent": "recover_password"}
+{"q": "i do not know what to do to reset the password of my profile", "intent": "recover_password"}
+{"q": "i dont know what i need to do to restore my profile key", "intent": "recover_password"}
+{"q": "I want to restore the  PIN code of my account", "intent": "recover_password"}
+{"q": "what do I have to do to recover the PIN of my account?", "intent": "recover_password"}
+{"q": "I am looking for information about the access key retrieval", "intent": "recover_password"}
+{"q": "assistance to recover the key of my user profile", "intent": "recover_password"}
+{"q": "I want help to restore my user account access key", "intent": "recover_password"}
+{"q": "where to recover the key of my profile?", "intent": "recover_password"}
+{"q": "i dont know how i can recover my account access key", "intent": "recover_password"}
+{"q": "I have got to restore the access key of my account", "intent": "recover_password"}
+{"q": "i lost the pass of my user how do i recover it", "intent": "recover_password"}
+{"q": "I want to retrieve my fucking user profile access key", "intent": "recover_password"}
+{"q": "i need help to reset my account password", "intent": "recover_password"}
+{"q": "I have a problem with my PIN ertrieval", "intent": "recover_password"}
+{"q": "need assistance recovering the PIN of my account", "intent": "recover_password"}
+{"q": "someone stole my user profile PIN, how can I reset it?", "intent": "recover_password"}
+{"q": "I am looking for information about my password reset", "intent": "recover_password"}
+{"q": "can I reset the key of my user profile?", "intent": "recover_password"}
+{"q": "restore the password of my user", "intent": "recover_password"}
+{"q": "problem with a forgotten access key", "intent": "recover_password"}
+{"q": "I want help retrieving the password of my account", "intent": "recover_password"}
+{"q": "I do not know what to do to retrieve the PIN of my user", "intent": "recover_password"}
+{"q": "how to recover the key of my user account?", "intent": "recover_password"}
+{"q": "where do I restore my user account pass?", "intent": "recover_password"}
+{"q": "i dont know how i could reset the pin of my profile", "intent": "recover_password"}
+{"q": "I can't recover my user account access key", "intent": "recover_password"}
+{"q": "i have got to reset mny access key", "intent": "recover_password"}
+{"q": "can you help me to restore my damn user account access key?", "intent": "recover_password"}
+{"q": "can uhelp me to recover te pwd of my user", "intent": "recover_password"}
+{"q": "I need assistance to retrieve the password of my account", "intent": "recover_password"}
+{"q": "i do not know what to do to retrieve my profile access key", "intent": "recover_password"}
+{"q": "is it possible to recover my profile pin code", "intent": "recover_password"}
+{"q": "how acn i get information about forgotten access keys", "intent": "recover_password"}
+{"q": "help me reporting an issue with a registration", "intent": "registration_problems"}
+{"q": "where can I inform of errors with a bloody signup?", "intent": "registration_problems"}
+{"q": "where do I inform of problems with registrations?", "intent": "registration_problems"}
+{"q": "i dont kno how to inform of an error with a registration", "intent": "registration_problems"}
+{"q": "I am having an isuse with my signup", "intent": "registration_problems"}
+{"q": "I am experiencing issues trying to sign up, what can I do ?", "intent": "registration_problems"}
+{"q": "i cant sign up I'd ilke to inform of a bloody signup problem", "intent": "registration_problems"}
+{"q": "want assistance to inform of a problem with signup", "intent": "registration_problems"}
+{"q": "i cant open an accojnt help me to notify of a sign-up issue", "intent": "registration_problems"}
+{"q": "inform of error opening profile", "intent": "registration_problems"}
+{"q": "where to inform of issues with a signup?", "intent": "registration_problems"}
+{"q": "can you help me inform of a fucking signup issue?", "intent": "registration_problems"}
+{"q": "i need assistance to inform of signup issues", "intent": "registration_problems"}
+{"q": "could you help me reporting errors with a sign-up?", "intent": "registration_problems"}
+{"q": "I need to notify of a bloody signup problem", "intent": "registration_problems"}
+{"q": "could I report a signup issue?", "intent": "registration_problems"}
+{"q": "i have top inform of goddamn sign-up problems could uhelp me", "intent": "registration_problems"}
+{"q": "i have an issue with my signup", "intent": "registration_problems"}
+{"q": "I can't sign up, I want help to inform of signup issues", "intent": "registration_problems"}
+{"q": "I am having errors registering , what could I do?", "intent": "registration_problems"}
+{"q": "notify of issue with ergistration", "intent": "registration_problems"}
+{"q": "i want assistance to inform of issues with registrations", "intent": "registration_problems"}
+{"q": "I do not know how to report issues with signup", "intent": "registration_problems"}
+{"q": "can uhelp me informing of problems with sign-up", "intent": "registration_problems"}
+{"q": "help me report an issue with registrations", "intent": "registration_problems"}
+{"q": "i od not know how to notify of signup issues", "intent": "registration_problems"}
+{"q": "assistance notifying of issues with a registration", "intent": "registration_problems"}
+{"q": "i need help to report problems with registrations", "intent": "registration_problems"}
+{"q": "I am tryign to inform of an error with a registration", "intent": "registration_problems"}
+{"q": "can ya help me report an issue with signup", "intent": "registration_problems"}
+{"q": "I can't inform of an issue with signup", "intent": "registration_problems"}
+{"q": "what do I need to do to notify of an error with a signup?", "intent": "registration_problems"}
+{"q": "I do not know how to inform of a sign-up problem", "intent": "registration_problems"}
+{"q": "is it possible to notify of problems with sign-up?", "intent": "registration_problems"}
+{"q": "can I report an issue with signup?", "intent": "registration_problems"}
+{"q": "can ya help me notify of problems with sign-up", "intent": "registration_problems"}
+{"q": "help me to report an issue with a sign-up", "intent": "registration_problems"}
+{"q": "i have to notify of errors with signup", "intent": "registration_problems"}
+{"q": "I am  having an error trying to register", "intent": "registration_problems"}
+{"q": "want assistance to notify of problemswith a sign-up", "intent": "registration_problems"}
+{"q": "i want assistance informing of an error with bloody sign-up", "intent": "registration_problems"}
+{"q": "issues creating account", "intent": "registration_problems"}
+{"q": "what do i need to do to report an issue with a signup", "intent": "registration_problems"}
+{"q": "I have an issue with the online registration", "intent": "registration_problems"}
+{"q": "need help notifying of a signup error", "intent": "registration_problems"}
+{"q": "I want assistance to report a problem with signup", "intent": "registration_problems"}
+{"q": "i need help to notify of errors with a signup", "intent": "registration_problems"}
+{"q": "where can i report registration errors", "intent": "registration_problems"}
+{"q": "informing of online registration problem", "intent": "registration_problems"}
+{"q": "I'd like to notify of a problem with a goddamn signup", "intent": "registration_problems"}
+{"q": "i cannot notify of errors with sign-up", "intent": "registration_problems"}
+{"q": "I try to inform of an error with a sign-up", "intent": "registration_problems"}
+{"q": "where can I report a problem with a signup?", "intent": "registration_problems"}
+{"q": "would it be possible to notify of sign-up issues?", "intent": "registration_problems"}
+{"q": "I need assistance reporting a registration issue", "intent": "registration_problems"}
+{"q": "help to report a problem with a registration", "intent": "registration_problems"}
+{"q": "I can't create a profile, I want to inform of signup issues", "intent": "registration_problems"}
+{"q": "need help to notify of problems with signup", "intent": "registration_problems"}
+{"q": "could you help me report an error with signup?", "intent": "registration_problems"}
+{"q": "what do I have to do to notify of registration issues?", "intent": "registration_problems"}
+{"q": "I need assistance to leave a review about your products", "intent": "review"}
+{"q": "is there a section to submit some feedback for ur company", "intent": "review"}
+{"q": "uhave a way to leave an opinion for ur products", "intent": "review"}
+{"q": "I don't know how I can submit feedback for your products", "intent": "review"}
+{"q": "can I leave a review about your products?", "intent": "review"}
+{"q": "can you help me leave a review about your company?", "intent": "review"}
+{"q": "I need help to send my feedback for your company", "intent": "review"}
+{"q": "I want assistance to leave feedback about a service", "intent": "review"}
+{"q": "i want help writing a comment about ur services", "intent": "review"}
+{"q": "need help to submit my feedback for your products", "intent": "review"}
+{"q": "coulduhelp me leave feedback for a product", "intent": "review"}
+{"q": "leaving review for a service", "intent": "review"}
+{"q": "uhave an address to submit an opinion about a product", "intent": "review"}
+{"q": "need to leave a fucking review for ur products", "intent": "review"}
+{"q": "help ot leave my feedback for a service", "intent": "review"}
+{"q": "I need to submit some feedback for a service", "intent": "review"}
+{"q": "I need to leave a comment about your services, help me", "intent": "review"}
+{"q": "wanna send some fedeback for ur services i need help", "intent": "review"}
+{"q": "help me sending my feedback aboutt your services", "intent": "review"}
+{"q": "is it possible to send some feedback about a service", "intent": "review"}
+{"q": "do you have a way to leave a review?", "intent": "review"}
+{"q": "assistance sending some feedback for ur proiducts", "intent": "review"}
+{"q": "would it be possible to leave a comment for a service?", "intent": "review"}
+{"q": "help submitting feedback about your services", "intent": "review"}
+{"q": "uhave an method to leave feedback", "intent": "review"}
+{"q": "I need to leave a comment for your services, how to do it?", "intent": "review"}
+{"q": "I need assistance leaving an opinion for yor services", "intent": "review"}
+{"q": "can you help me to send feedback for your services?", "intent": "review"}
+{"q": "want assistance to send feedback about your company", "intent": "review"}
+{"q": "I'm trying to submit some feedback about a service", "intent": "review"}
+{"q": "I need to leave a review about a product, how to do it?", "intent": "review"}
+{"q": "help to leave my goddamn feedback for your company", "intent": "review"}
+{"q": "is there a e-mail to send some feedback for ur company", "intent": "review"}
+{"q": "where can i leave an opinion for ur services", "intent": "review"}
+{"q": "I do not know what I have to do to submit bloody feedback", "intent": "review"}
+{"q": "do you have an address to submit a comment for a product?", "intent": "review"}
+{"q": "i have to write an opinion for a service", "intent": "review"}
+{"q": "I have to write a fucking review", "intent": "review"}
+{"q": "ned to leave my feedback about a product can i get some help", "intent": "review"}
+{"q": "i need help to subvmit some feedback about ur products", "intent": "review"}
+{"q": "I want help writing a reviw about your products", "intent": "review"}
+{"q": "I want to leave an opinion for a product, help me", "intent": "review"}
+{"q": "assistance writing a comment for your products", "intent": "review"}
+{"q": "want help to send feedback about a product", "intent": "review"}
+{"q": "can I send feedback for a service?", "intent": "review"}
+{"q": "can you help me write an opinion about a product?", "intent": "review"}
+{"q": "I want to send some feedback for a product", "intent": "review"}
+{"q": "can I leave feedback about a servic?", "intent": "review"}
+{"q": "do you have a section to submit some feedback for a service?", "intent": "review"}
+{"q": "I am calling to leave feedabck", "intent": "review"}
+{"q": "I want to send feedback about your company, how to do it?", "intent": "review"}
+{"q": "want assistance to write an opinion", "intent": "review"}
+{"q": "is there a section to submit some feedback for ur products", "intent": "review"}
+{"q": "do you have a way to submit a review for your services ?", "intent": "review"}
+{"q": "do you have a method to send a comment about your products?", "intent": "review"}
+{"q": "I want to leave a comment for your services", "intent": "review"}
+{"q": "how to sedn feedback about a service?", "intent": "review"}
+{"q": "I need assistance to submit my feedback for your products", "intent": "review"}
+{"q": "I don't know how I can write an opinion for a product", "intent": "review"}
+{"q": "need assiwtance leaving some feedback for ur company", "intent": "review"}
+{"q": "how can I submit my delivery address?", "intent": "set_up_shipping_address"}
+{"q": "how can i enter another shipipng address", "intent": "set_up_shipping_address"}
+{"q": "there are issues setting up the delivery address", "intent": "set_up_shipping_address"}
+{"q": "i want help to submit thhe new delivery address", "intent": "set_up_shipping_address"}
+{"q": "could ya help me set a new shipping address up", "intent": "set_up_shipping_address"}
+{"q": "I need help to set up my secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "where could I submit a different delivery address?", "intent": "set_up_shipping_address"}
+{"q": "would it be possible to enter the new delivery address?", "intent": "set_up_shipping_address"}
+{"q": "want help  submitting my delivery address", "intent": "set_up_shipping_address"}
+{"q": "there is an issue setting up a shipping address", "intent": "set_up_shipping_address"}
+{"q": "I have got to enter a delivery address, can you help me?", "intent": "set_up_shipping_address"}
+{"q": "could i submit my secondary shipping address", "intent": "set_up_shipping_address"}
+{"q": "I have a problem submitting the secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "help me entering another delivery address", "intent": "set_up_shipping_address"}
+{"q": "need assistance setting the delivery address up", "intent": "set_up_shipping_address"}
+{"q": "help me to submit my shipping address", "intent": "set_up_shipping_address"}
+{"q": "I want assistnace setting up a secondary shipping address", "intent": "set_up_shipping_address"}
+{"q": "i cannot set up a new shippihg address", "intent": "set_up_shipping_address"}
+{"q": "I need assistance to set the delivery address up", "intent": "set_up_shipping_address"}
+{"q": "there are problems submitting a secondary shipping address", "intent": "set_up_shipping_address"}
+{"q": "I have got to submit the new shipping address, I need help", "intent": "set_up_shipping_address"}
+{"q": "I can't enter my  shipping address", "intent": "set_up_shipping_address"}
+{"q": "I try to submit the secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "I don't know what to do to submit a shipping address", "intent": "set_up_shipping_address"}
+{"q": "I try to set up the ddelivery address", "intent": "set_up_shipping_address"}
+{"q": "y i cannot submit the new shipping address  valid", "intent": "set_up_shipping_address"}
+{"q": "why I cannot enter a new shipping address valid", "intent": "set_up_shipping_address"}
+{"q": "where do i set the shipping address up", "intent": "set_up_shipping_address"}
+{"q": "where to set up my delivery address", "intent": "set_up_shipping_address"}
+{"q": "help me set up the secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "where can I enter my new shipping address?", "intent": "set_up_shipping_address"}
+{"q": "need assitance setting my new delivery address up", "intent": "set_up_shipping_address"}
+{"q": "support setting up my shipoing address", "intent": "set_up_shipping_address"}
+{"q": "help me entering my secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "problems setting a new delivery address up", "intent": "set_up_shipping_address"}
+{"q": "i watn help to set my delivery address up", "intent": "set_up_shipping_address"}
+{"q": "I do not know how to set up the secondary shipping address", "intent": "set_up_shipping_address"}
+{"q": "troubles entering a secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "can uhelp me set up another shipping address", "intent": "set_up_shipping_address"}
+{"q": "I have to submit a different delivery address", "intent": "set_up_shipping_address"}
+{"q": "I do not know what I need to do to set a shipping address up", "intent": "set_up_shipping_address"}
+{"q": "I want to submit a delivery address, I need assistance", "intent": "set_up_shipping_address"}
+{"q": "I cannot submit another shipping address", "intent": "set_up_shipping_address"}
+{"q": "I need help submitting a new delivery address", "intent": "set_up_shipping_address"}
+{"q": "need to submit a secondary shipping address how to do it", "intent": "set_up_shipping_address"}
+{"q": "help to submit a secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "i have got to set u a bloody delivery address i need help", "intent": "set_up_shipping_address"}
+{"q": "i need assistance to enter m secondary delivery address", "intent": "set_up_shipping_address"}
+{"q": "y i cannot enter my secondary shipping address valid", "intent": "set_up_shipping_address"}
+{"q": "what do I have to do to submit thw delivery address?", "intent": "set_up_shipping_address"}
+{"q": "support submitting the delivery address", "intent": "set_up_shipping_address"}
+{"q": "I want assistance entering my delivery address", "intent": "set_up_shipping_address"}
+{"q": "assistance to enter a different delivery address", "intent": "set_up_shipping_address"}
+{"q": "I don't know what to do to submit the new delivery address", "intent": "set_up_shipping_address"}
+{"q": "I have to enter a shipping address", "intent": "set_up_shipping_address"}
+{"q": "errors setting a delivery address up", "intent": "set_up_shipping_address"}
+{"q": "I have a problem setting the secondary delivery address up", "intent": "set_up_shipping_address"}
+{"q": "need help to set my delivery address up", "intent": "set_up_shipping_address"}
+{"q": "issues entering a different delivery address", "intent": "set_up_shipping_address"}
+{"q": "where do I set up the shipping address?", "intent": "set_up_shipping_address"}
+{"q": "change to premium acount", "intent": "switch_account"}
+{"q": "help me to change to the goddamn {{Account Category}} account", "intent": "switch_account"}
+{"q": "i dont know how to switch to the standard account", "intent": "switch_account"}
+{"q": "using freemium account", "intent": "switch_account"}
+{"q": "I want assistance using the {{Account Category}} account", "intent": "switch_account"}
+{"q": "help to switch to the premium account", "intent": "switch_account"}
+{"q": "how can I use the gold account?", "intent": "switch_account"}
+{"q": "can I use the gold profile?", "intent": "switch_account"}
+{"q": "need help using the gold aaccount", "intent": "switch_account"}
+{"q": "I don't know what to do to change to the pro account", "intent": "switch_account"}
+{"q": "change to freemium account", "intent": "switch_account"}
+{"q": "I want help changing to the {{Account Category}} account", "intent": "switch_account"}
+{"q": "i do not know what to do to change to the standard account", "intent": "switch_account"}
+{"q": "wanna  use the {{Account Type}} profile help me", "intent": "switch_account"}
+{"q": "help to use the freemium account", "intent": "switch_account"}
+{"q": "can I change to the freemium account?", "intent": "switch_account"}
+{"q": "i do not know how i could switch tto the standard account", "intent": "switch_account"}
+{"q": "is it possible to change to the {{Account Category}} account", "intent": "switch_account"}
+{"q": "I have got to use the {{Account Type}} profile, help me", "intent": "switch_account"}
+{"q": "i dont know how to change to the platinum account", "intent": "switch_account"}
+{"q": "help to switch to the {{Account Category}} accounty", "intent": "switch_account"}
+{"q": "I need to change to the goddamn {{Account Category}} account", "intent": "switch_account"}
+{"q": "assistance to use the {{Account Category}} profile", "intent": "switch_account"}
+{"q": "i do not know what i need to do to switch to the pro account", "intent": "switch_account"}
+{"q": "can you help me to switch to the freemium account?", "intent": "switch_account"}
+{"q": "wannma change to the {{Account Type}} account i need help", "intent": "switch_account"}
+{"q": "how  can I use the {{Account Category}} account?", "intent": "switch_account"}
+{"q": "I have got to use the gold account, can I get some help?", "intent": "switch_account"}
+{"q": "need to use the freemium profile can ya help me", "intent": "switch_account"}
+{"q": "I want assistance to change to the freemium account", "intent": "switch_account"}
+{"q": "need help using the platinum profile", "intent": "switch_account"}
+{"q": "i cant switch to the premium account", "intent": "switch_account"}
+{"q": "how to use the freemium profile?", "intent": "switch_account"}
+{"q": "hjow to use the gold profile?", "intent": "switch_account"}
+{"q": "I cannot change to the standard account", "intent": "switch_account"}
+{"q": "how do i use the platinum account", "intent": "switch_account"}
+{"q": "changkng to premium account", "intent": "switch_account"}
+{"q": "how can i hcange to the {{Account Type}} account", "intent": "switch_account"}
+{"q": "how can i use the {{Account Category}} proile", "intent": "switch_account"}
+{"q": "I want to change to the premium account", "intent": "switch_account"}
+{"q": "I want assistance using the {{Account Type}} profile", "intent": "switch_account"}
+{"q": "i have got to change to the {{Account Type}} account i need help", "intent": "switch_account"}
+{"q": "what do i have to do to switch to the premium account", "intent": "switch_account"}
+{"q": "assistance changing to the freemium account", "intent": "switch_account"}
+{"q": "help me to use the gold profile", "intent": "switch_account"}
+{"q": "i do not know how i can change to the damn {{Account Type}} account", "intent": "switch_account"}
+{"q": "using premium account", "intent": "switch_account"}
+{"q": "I want assistance to switch to the gold account", "intent": "switch_account"}
+{"q": "could ya help me to use the standard account", "intent": "switch_account"}
+{"q": "i dont know what i have to do to switch to the {{Account Type}} account", "intent": "switch_account"}
+{"q": "where can i switch to  the {{Account Category}} account", "intent": "switch_account"}
+{"q": "can you help me use the pro profile?", "intent": "switch_account"}
+{"q": "I do not know how I could change to the goddamn {{Account Type}} account", "intent": "switch_account"}
+{"q": "help me to use the standard profile", "intent": "switch_account"}
+{"q": "I have to change to the goddamn {{Account Category}} account", "intent": "switch_account"}
+{"q": "need to chnange to the {{Account Type}} account could i get some help", "intent": "switch_account"}
+{"q": "i have to use the gold account help  me", "intent": "switch_account"}
+{"q": "is it possible to use the bloody standard profile?", "intent": "switch_account"}
+{"q": "could you help me changing to the {{Account Type}} account?", "intent": "switch_account"}
+{"q": "I am trying to change to the {{Account Category}} account", "intent": "switch_account"}
+{"q": "assistance to see purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "need help checking the eta of the order {{Order Number}}", "intent": "track_order"}
+{"q": "I have to check the status of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "can uhelp me see the currnt status of order {{Order Number}}", "intent": "track_order"}
+{"q": "i need help trackng order {{Order Number}}", "intent": "track_order"}
+{"q": "where do i see the status of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "purchase {{Order Number}} current status", "intent": "track_order"}
+{"q": "I have to see the status of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "i acnt see purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "I try to see the ETA of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "i try to see the eta of order {{Order Number}}", "intent": "track_order"}
+{"q": "want help to see purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "help to check the ETA of order {{Order Number}}", "intent": "track_order"}
+{"q": "I need to see order {{Order Number}} bloody status, can you help me?", "intent": "track_order"}
+{"q": "help checking the status of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "checking purchase {{Order Number}} current status", "intent": "track_order"}
+{"q": "track purchase {{Order Number}}", "intent": "track_order"}
+{"q": "help me tracking order {{Order Number}}", "intent": "track_order"}
+{"q": "i have to see the eta of order {{Order Number}}", "intent": "track_order"}
+{"q": "help to seee the eta of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "help seeing purchase {{Order Number}} current status", "intent": "track_order"}
+{"q": "i have got to locate order {{Order Number}} how can i do it", "intent": "track_order"}
+{"q": "I can't see the status of order {{Order Number}}", "intent": "track_order"}
+{"q": "i have to see the status of order {{Order Number}}", "intent": "track_order"}
+{"q": "how to see purchase {{Order Number}} current status?", "intent": "track_order"}
+{"q": "help seeing the ETA of order {{Order Number}}", "intent": "track_order"}
+{"q": "I have got to check order {{Order Number}} status, can you help me?", "intent": "track_order"}
+{"q": "is it possible to track purchase {{Order Number}}?", "intent": "track_order"}
+{"q": "I have got to see the ETA of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "I want help seeing purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "help me locating purchase {{Order Number}}", "intent": "track_order"}
+{"q": "how to check the eta of order {{Order Number}}", "intent": "track_order"}
+{"q": "i dont know how to see the eta of order {{Order Number}}", "intent": "track_order"}
+{"q": "wanna locate uprchase {{Order Number}} can i get some help", "intent": "track_order"}
+{"q": "how to check order {{Order Number}} current status?", "intent": "track_order"}
+{"q": "how do I check purchase {{Order Number}} current status?", "intent": "track_order"}
+{"q": "wanna check the eta of order {{Order Number}} how to do it", "intent": "track_order"}
+{"q": "i need assistance to locate purchase {{Order Number}}", "intent": "track_order"}
+{"q": "can ushow me the status of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "how do I see order {{Order Number}} current status?", "intent": "track_order"}
+{"q": "i dont know how to check purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "how do I see the ETA of the order {{Order Number}}?", "intent": "track_order"}
+{"q": "showing me current status of purchase {{Order Number}}", "intent": "track_order"}
+{"q": "want help to see tthe damn ETA of order {{Order Number}}", "intent": "track_order"}
+{"q": "I need assistance to locate order {{Order Number}}", "intent": "track_order"}
+{"q": "show me purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "I'd liketo see the ETA of the purchase {{Order Number}} help me", "intent": "track_order"}
+{"q": "wanna locate order {{Order Number}} how can i do it", "intent": "track_order"}
+{"q": "need help seeing purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "i want help to track purchase00123842", "intent": "track_order"}
+{"q": "how could I check purchase {{Order Number}} status?", "intent": "track_order"}
+{"q": "I have got to locate order {{Order Number}}, can I get some help?", "intent": "track_order"}
+{"q": "i want assistance to see the eta of the ordder {{Order Number}}", "intent": "track_order"}
+{"q": "I am trying to see the ET of the order {{Order Number}}", "intent": "track_order"}
+{"q": "i need help to see purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "what do i have to od to check order {{Order Number}} status", "intent": "track_order"}
+{"q": "i want help to check order {{Order Number}} status", "intent": "track_order"}
+{"q": "need to see purchase {{Order Number}} status", "intent": "track_order"}
+{"q": "wanna see order {{Order Number}} status help me", "intent": "track_order"}
+{"q": "want assistance seeing the status of order {{Order Number}}", "intent": "track_order"}
+{"q": "could you help me see my rebate status?", "intent": "track_refund"}
+{"q": "I need to know if there is anything new on my refund", "intent": "track_refund"}
+{"q": "I cannot see the status of my restitution", "intent": "track_refund"}
+{"q": "I want to see my reimbursement current status, help me", "intent": "track_refund"}
+{"q": "how to see if there is anything new on my compensation", "intent": "track_refund"}
+{"q": "i cant check my restitution current status", "intent": "track_refund"}
+{"q": "I would like to check if there are any news on the refund", "intent": "track_refund"}
+{"q": "need to know if there are any updates on the ocmpensation", "intent": "track_refund"}
+{"q": "I have to see the bloody status of the refund, how to do it?", "intent": "track_refund"}
+{"q": "I'm waiting for a reimbursement ofv {{Currency Symbol}}{{Refund Amount}} was it processed", "intent": "track_refund"}
+{"q": "I want help seeing if there is anything wrong with my refund", "intent": "track_refund"}
+{"q": "see if there are any news on the compensation", "intent": "track_refund"}
+{"q": "what do i need to do to see the status of the rebate", "intent": "track_refund"}
+{"q": "I am waiting for a rebate fo {{Refund Amount}} dollars", "intent": "track_refund"}
+{"q": "could I check the goddamn status of the refund?", "intent": "track_refund"}
+{"q": "assistance seeing the refund current status", "intent": "track_refund"}
+{"q": "help checking if there is anything wrong with the refund", "intent": "track_refund"}
+{"q": "showing refund status", "intent": "track_refund"}
+{"q": "check if there is anything wrong with my damn restitution", "intent": "track_refund"}
+{"q": "I want help to see if there are any news on the compensation", "intent": "track_refund"}
+{"q": "I expect an restitution of {{Currency Symbol}}{{Refund Amount}}", "intent": "track_refund"}
+{"q": "I need to check my reimbursement status, will you help me?", "intent": "track_refund"}
+{"q": "how can I see the current status of my refund?", "intent": "track_refund"}
+{"q": "I do not know how to see the status of my rebate", "intent": "track_refund"}
+{"q": "can you help me to see if there are any news on my refund?", "intent": "track_refund"}
+{"q": "is it possible to check the status of the rebate?", "intent": "track_refund"}
+{"q": "help me checking the goddamn reimbursement current status", "intent": "track_refund"}
+{"q": "I can't check if there is anything wrong with my rebate", "intent": "track_refund"}
+{"q": "how to check if there is anything wrong with my rebate?", "intent": "track_refund"}
+{"q": "how to check the current status of the reimbursement?", "intent": "track_refund"}
+{"q": "I have to check the restitution status, how can I do it?", "intent": "track_refund"}
+{"q": "can you help me to see the compensation current status?", "intent": "track_refund"}
+{"q": "I do not know what to do to track my reimbursement", "intent": "track_refund"}
+{"q": "I expect a fucking compensation of {{Currency Symbol}}{{Refund Amount}}", "intent": "track_refund"}
+{"q": "can I check if there are any news on my reimbursement?", "intent": "track_refund"}
+{"q": "Iexpect a restitution of {{Refund Amount}} dollars", "intent": "track_refund"}
+{"q": "I cannot see the current status of the refund", "intent": "track_refund"}
+{"q": "i have got to track my refund", "intent": "track_refund"}
+{"q": "I try to see my compensation current status", "intent": "track_refund"}
+{"q": "i try to see if there are any updates on my refund", "intent": "track_refund"}
+{"q": "can you help me see the current status of my reimbursement?", "intent": "track_refund"}
+{"q": "I can't check if there is anything new on the compensation", "intent": "track_refund"}
+{"q": "i dont know what i have to do to see the rebate status", "intent": "track_refund"}
+{"q": "help me seeing if there are any updates on the compensation", "intent": "track_refund"}
+{"q": "I don't know what I have to do to see the restitution status", "intent": "track_refund"}
+{"q": "i do not know how to check my compensation status", "intent": "track_refund"}
+{"q": "assistance checking the restitution current status", "intent": "track_refund"}
+{"q": "I want help seeing the restitution status", "intent": "track_refund"}
+{"q": "I need help to check the current status of my refund", "intent": "track_refund"}
+{"q": "I need assistance checking my compensation status", "intent": "track_refund"}
+{"q": "help checking the status of the restitution", "intent": "track_refund"}
+{"q": "I'm waiting for a restitution of {{Refund Amount}} dollras", "intent": "track_refund"}
+{"q": "help to see if there is anything wrong with my restitution", "intent": "track_refund"}
+{"q": "i need assistance seeing my refund current status", "intent": "track_refund"}
+{"q": "want help to check the restitution status", "intent": "track_refund"}
+{"q": "can ya help me seeing the refnd status", "intent": "track_refund"}
+{"q": "I'm waiting for a reimbursement of {{Currency Symbol}}{{Refund Amount}}", "intent": "track_refund"}
+{"q": "I need to see my rebate current status, will you help me?", "intent": "track_refund"}
+{"q": "I am waiting for a refund of {{Currency Symbol}}{{Refund Amount}}", "intent": "track_refund"}
+{"q": "i do not know what to do to check the restitution status", "intent": "track_refund"}

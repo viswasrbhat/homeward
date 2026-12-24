@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1738">
+<title>Test results, Homeward</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400..800&family=Anek+Kannada:wght@400..800&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/results.css">
+<script type="module" src="/static/results.js"></script>
+</head>
+<body class="results">
+<header class="top">
+  <p class="board">
+    <span lang="kn" translate="no">ಮನೆಯತ್ತ</span>
+    <strong translate="no">HOMEWARD</strong>
+    <span lang="hi" translate="no">घर की ओर</span>
+  </p>
+  <nav aria-label="Pages"><a href="/desk">Support</a><a href="/demo">Both sides</a><a href="/results" aria-current="page">Test results</a></nav>
+</header>
+<main id="results">
+  <h1 class="claim" id="claim">Results</h1>
+  <section class="panel" id="panel" aria-label="Every test"></section>
+  <section class="case" id="case" aria-live="polite" aria-label="Selected test"></section>
+  <dl class="facts" id="facts"></dl>
+</main>
+</body>
+</html>

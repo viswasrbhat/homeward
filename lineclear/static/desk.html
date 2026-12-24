@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1738">
+<title>Homeward Support</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400..800&family=Anek+Kannada:wght@400..800&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/desk.css">
+<script type="module" src="/static/desk.js"></script>
+</head>
+<body class="whole office">
+<a class="skip" href="#page">Skip to the page</a>
+<header class="map">
+  <a class="brand" href="/desk" data-view="requests" aria-label="Homeward Support, requests">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22.500 53L15 63M41.500 53L49 63M19 58.500H45" fill="none" stroke="#b9c4e6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M42 9H49V21H42z" fill="#8f1f17"/>
+  <path d="M10.500 26.500V48A6 6 0 0 0 16.500 54H47.500A6 6 0 0 0 53.500 48V26.500L32 8.500z" fill="#ffc527"/>
+  <path d="M5.500 28.500L32 6.500L58.500 28.500" fill="none" stroke="#e23a2e" stroke-width="6.400" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="light"><circle cx="32" cy="21.500" r="4.700" fill="#fff8df" stroke="#141a2e" stroke-width="2.400"/></g>
+  <path d="M15.500 31.500A2 2 0 0 1 17.500 29.500H26V40H15.500zM38 29.500H46.500A2 2 0 0 1 48.500 31.500V40H38z" fill="#141a2e"/><path d="M17.500 38L22 31.500H24.500L20 38zM40 38L44.500 31.500H46.500L42 38z" fill="#7ea2e8"/>
+  <path d="M28.500 54V34.500A3.500 3.500 0 0 1 35.500 34.500V54z" fill="#e23a2e"/><circle cx="33.700" cy="44.500" r="1" fill="#ffc527"/>
+  <circle cx="19.500" cy="47.300" r="2.500" fill="#fff8df"/><circle cx="44.500" cy="47.300" r="2.500" fill="#fff8df"/></svg>
+    <span aria-hidden="true"><strong translate="no">Homeward</strong><b>Support</b></span>
+  </a>
+  <nav class="line" id="line" aria-label="Pages">
+    <a href="/desk" data-view="requests"><i><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3.200a1.800 1.800 0 0 0 0 3.600V17H4v-3.200a1.800 1.800 0 0 0 0-3.600zM14.500 9.500v5" fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Requests</span><b id="n-requests" hidden></b></a>
+    <a href="/desk/chats" data-view="chats"><i><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 5.500h15v10.500h-8l-4 3.500V16h-3z" fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Chats</span><b id="n-chats" hidden></b></a>
+    <a href="/desk/customers" data-view="customers"><i><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11.500a3.700 3.700 0 1 0 0-7.400a3.700 3.700 0 0 0 0 7.400zM5 19.500c.6-3.600 3.200-5.200 7-5.200s6.400 1.600 7 5.200" fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Customers</span></a>
+    <a href="/desk/history" data-view="history"><i><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.500a7.500 7.500 0 1 0 0 15a7.500 7.500 0 0 0 0-15zM12 8v4.300l2.900 1.800" fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>History</span></a>
+    <span class="lit" aria-hidden="true"></span>
+  </nav>
+  <section class="crew" aria-labelledby="crew-title"><h2 id="crew-title">On shift</h2><ul id="crew"></ul></section>
+  <div class="me">
+    <p class="ways-out"><a id="to-shop" href="/" target="_blank">Open the shop</a><a id="to-demo" href="/demo" hidden>See both sides</a><a id="to-results" href="/results" hidden>Test results</a></p>
+    <p class="self"><b id="who"></b><a href="/desk/sign-in#login" id="own-login" hidden>Choose a login</a><button id="sign-out">Sign out</button></p>
+  </div>
+</header>
+<main id="page" tabindex="-1">
+  <section class="view" id="requests" aria-label="Requests">
+    <header class="scene" id="scene">
+      <p class="board" role="status"><span>Refunds and cancellations</span><strong id="waiting">Requests</strong><span id="paid"></span></p>
+    </header>
+    <div class="bench">
+      <div class="queue">
+        <div class="slips" id="list"></div>
+        <section class="settled" id="settled" hidden><h2>Done today</h2><div class="rows" id="done"></div></section>
+      </div>
+      <div class="work" id="work" tabindex="0" aria-label="Decide"></div>
+      <aside class="beside" id="beside" hidden></aside>
+    </div>
+  </section>
+  <section class="view split" id="chats" aria-labelledby="chats-title" hidden>
+    <div class="pane">
+      <header class="pane-head"><h1 class="plate" id="chats-title">Chats</h1></header>
+      <div class="talks" id="talks"></div>
+    </div>
+    <div class="thread" id="thread"></div>
+    <aside class="beside" id="chat-beside" hidden></aside>
+  </section>
+  <section class="view split" id="customers" aria-labelledby="customers-title" hidden>
+    <div class="pane">
+      <header class="pane-head"><h1 class="plate" id="customers-title">Customers</h1>
+        <label class="hidden" for="who-is">Find a customer</label>
+        <input class="seek" id="who-is" type="search" autocomplete="off" spellcheck="false" maxlength="100" placeholder="Name, email or order"></header>
+      <div class="talks" id="people"></div>
+    </div>
+    <div class="profile" id="profile"></div>
+  </section>
+  <section class="view past" id="history" aria-labelledby="history-title" hidden>
+    <header class="pane-head"><h1 class="plate" id="history-title">History</h1>
+      <label class="hidden" for="find">Find in the history</label>
+      <input class="seek" id="find" type="search" autocomplete="off" spellcheck="false" placeholder="Order or name">
+      <label class="hidden" for="by">Who</label>
+      <select class="pick" id="by"></select>
+      <a class="quiet" href="/api/desk/history.csv" download>Download</a></header>
+    <div class="sheet" tabindex="0" aria-label="History"><table>
+      <thead><tr><th scope="col">When</th><th scope="col">Who</th><th scope="col">What</th><th scope="col">Order</th><th scope="col">Customer</th><th scope="col">Amount</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </section>
+</main>
+<p class="lost" id="lost" role="status" hidden>Reconnecting…</p>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

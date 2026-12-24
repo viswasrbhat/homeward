@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1738">
+<title>Homeward: everything, trained to your door</title>
+<meta name="description" content="An online shop with free delivery above ₹499 and returns for 30 days.">
+<link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400..800&family=Anek+Kannada:wght@400..800&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/shop.css">
+<link rel="modulepreload" href="/static/ui.js">
+<link rel="modulepreload" href="/static/art.js">
+<link rel="modulepreload" href="/static/shop/store.js">
+<link rel="modulepreload" href="/static/shop/parts.js">
+<script type="module" src="/static/shop/main.js"></script>
+</head>
+<body class="store">
+<a class="skip" href="#page">Skip to the page</a>
+<header class="mast">
+  <div class="mast-row">
+    <button class="mast-menu" id="open-drawer" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.500h16M4 12h16M4 17.500h16" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/></svg><span class="hidden">All departments</span></button>
+    <a class="logo" href="/" aria-label="Homeward, start page">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22.500 53L15 63M41.500 53L49 63M19 58.500H45" fill="none" stroke="#b9c4e6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M42 9H49V21H42z" fill="#8f1f17"/>
+  <path d="M10.500 26.500V48A6 6 0 0 0 16.500 54H47.500A6 6 0 0 0 53.500 48V26.500L32 8.500z" fill="#ffc527"/>
+  <path d="M5.500 28.500L32 6.500L58.500 28.500" fill="none" stroke="#e23a2e" stroke-width="6.400" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="light"><circle cx="32" cy="21.500" r="4.700" fill="#fff8df" stroke="#141a2e" stroke-width="2.400"/></g>
+  <path d="M15.500 31.500A2 2 0 0 1 17.500 29.500H26V40H15.500zM38 29.500H46.500A2 2 0 0 1 48.500 31.500V40H38z" fill="#141a2e"/><path d="M17.500 38L22 31.500H24.500L20 38zM40 38L44.500 31.500H46.500L42 38z" fill="#7ea2e8"/>
+  <path d="M28.500 54V34.500A3.500 3.500 0 0 1 35.500 34.500V54z" fill="#e23a2e"/><circle cx="33.700" cy="44.500" r="1" fill="#ffc527"/>
+  <circle cx="19.500" cy="47.300" r="2.500" fill="#fff8df"/><circle cx="44.500" cy="47.300" r="2.500" fill="#fff8df"/></svg>
+      <span aria-hidden="true"><strong translate="no">Homeward</strong><small>Everything, <i>trained</i> to your door</small></span>
+    </a>
+    <a class="place" href="/account/addresses"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4.500-5-6.500-8-6.500-11a6.500 6.500 0 0 1 13 0c0 3-2 6-6.500 11zM12 12.300a2.300 2.300 0 1 0 0-4.600a2.300 2.300 0 0 0 0 4.600z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Deliver to <b id="place">Add an address</b></span></a>
+    <form class="find" id="find" role="search" action="/search">
+      <label class="hidden" for="find-in">Department</label>
+      <select id="find-in" name="c"><option value="">All</option></select>
+      <label class="hidden" for="find-text">Search Homeward</label>
+      <input id="find-text" name="q" type="search" maxlength="100" placeholder="Search Homeward" autocomplete="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="ideas" aria-autocomplete="list">
+      <button aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 1 0 13a6.500 6.500 0 0 1 0-13zM15.500 15.500L20.500 20.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg></button>
+      <ul class="ideas" id="ideas" role="listbox" aria-label="Items" hidden></ul>
+    </form>
+    <div class="who" id="who">
+      <a class="mast-link" href="/account"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11.500a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM4.500 20.500c.6-4 3.500-6 7.500-6s6.900 2 7.500 6" fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round"/></svg><span id="hello">Hello</span><b>Account</b></a>
+      <div class="who-menu" id="who-menu"></div>
+    </div>
+    <a class="mast-link returns" href="/orders"><span>Returns</span><b>and orders</b></a>
+    <a class="mast-link to-cart" href="/cart" id="to-cart" aria-label="Cart">
+      <svg id="trolley" viewBox="0 0 48 40" aria-hidden="true"><path d="M3 5H10L14 29H44" fill="none" stroke="#fff" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="35" r="3.600" fill="#fff"/><circle cx="38" cy="35" r="3.600" fill="#fff"/><g class="case"><path d="M24 7V3.500H34V7" fill="none" stroke="#ffc527" stroke-width="2.600" stroke-linejoin="round"/><rect x="16" y="6.500" width="26" height="19.500" rx="3" fill="#ffc527"/><text id="count" x="29" y="21.500" text-anchor="middle" fill="#17130a" font-size="15" font-weight="800"></text></g></svg>
+      <b>Cart</b>
+    </a>
+  </div>
+  <nav class="mast-nav" id="nav" aria-label="Departments"></nav>
+</header>
+<main id="page" tabindex="-1"></main>
+<footer class="foot">
+  <button class="to-top" id="to-top">Back to top</button>
+  <div class="foot-row" id="foot"></div>
+  <p class="foot-note">A practice shop. Items, prices and ratings are made up, and nobody is charged. Made by Aniketan, Dibyansh, Mayank, Vedant and Viswas.</p>
+</footer>
+<dialog class="drawer" id="drawer" aria-label="All departments"></dialog>
+<div id="support"></div>
+<p class="lost" id="lost" role="status" hidden>Reconnecting…</p>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

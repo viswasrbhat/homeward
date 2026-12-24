@@ -1,0 +1,14 @@
+fastapi>=0.168,<1
+uvicorn>=0.58,<1
+langchain>=1.7,<2
+langgraph>=1.3,<2
+langgraph-checkpoint-sqlite>=3.2,<4
+langchain-google-genai>=4.6,<5
+google-auth>=2.63,<3
+requests>=2.34,<3
+qdrant-client==1.21.0
+fastembed==0.10.0
+python-dotenv>=1.2,<2
+itsdangerous>=2.2,<3
+httpx>=0.29,<1
+pytest>=9.2,<10

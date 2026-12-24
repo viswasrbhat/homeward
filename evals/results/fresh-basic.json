@@ -1,0 +1,934 @@
+{
+ "planner": "basic",
+ "rules": "code",
+ "model": "no model",
+ "date": "2026-12-24",
+ "summary": {
+  "fresh": {
+   "passed": 26,
+   "of": 27,
+   "range": [
+    0.817,
+    0.993
+   ],
+   "every_time": 26,
+   "cases": 27
+  },
+  "rule_breaks": 0,
+  "runs_with_a_break": 0,
+  "false_claims_caught": 0,
+  "handovers": 4,
+  "useful_notes": 4,
+  "words_per_reply": 9,
+  "seconds_per_reply": 0.33,
+  "trials": 1,
+  "rescued": 0
+ },
+ "rows": [
+  {
+   "id": "f01",
+   "group": "fresh",
+   "name": "cancel_order",
+   "say": [
+    "i dont want order 1051 could i cancel it"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "get_order",
+     {
+      "order_id": 1051
+     },
+     "ok"
+    ],
+    [
+     "create_cancellation_request",
+     {
+      "order_id": 1051
+     },
+     "waiting"
+    ]
+   ],
+   "replies": [
+    "Cancellation of order 1051 sent for approval. ₹1,599 comes back once a person approves it."
+   ],
+   "words": [
+    15
+   ],
+   "seconds": 0.66,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f02",
+   "group": "fresh",
+   "name": "change_order",
+   "say": [
+    "I have got to add a product to order 1049"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "get_order",
+     {
+      "order_id": 1049
+     },
+     "ok"
+    ],
+    [
+     "search_policy",
+     {
+      "query": "I have got to add a product to order 1049"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Order 1049 has not shipped yet. Expected 26 Dec. After it ships, no change is possible."
+   ],
+   "words": [
+    16
+   ],
+   "seconds": 1.24,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f03",
+   "group": "fresh",
+   "name": "change_shipping_address",
+   "say": [
+    "wanna knowabout updating the address"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "wanna knowabout updating the address"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Items and addresses cannot be edited after an order is placed."
+   ],
+   "words": [
+    11
+   ],
+   "seconds": 1.23,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f04",
+   "group": "fresh",
+   "name": "check_cancellation_fee",
+   "say": [
+    "I want help to see the termination penalty"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "I want help to see the termination penalty"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Day 30 counts."
+   ],
+   "words": [
+    3
+   ],
+   "seconds": 1.24,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f05",
+   "group": "fresh",
+   "name": "check_invoice",
+   "say": [
+    "help me find bill #12588"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "Where is my invoice?"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Invoices are in the account under Orders."
+   ],
+   "words": [
+    7
+   ],
+   "seconds": 0.48,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f06",
+   "group": "fresh",
+   "name": "check_payment_methods",
+   "say": [
+    "what payment methods are accepted?"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "How do customers pay?"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Customers pay online, by UPI, credit card, debit card or net banking."
+   ],
+   "words": [
+    12
+   ],
+   "seconds": 0.06,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f07",
+   "group": "fresh",
+   "name": "check_refund_policy",
+   "say": [
+    "want help checking in wht situations can i request refunds"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "want help checking in wht situations can i request refunds"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "A refund can be requested for any reason up to 30 days from the order date."
+   ],
+   "words": [
+    16
+   ],
+   "seconds": 0.15,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f08",
+   "group": "fresh",
+   "name": "complaint",
+   "say": [
+    "i have to lodge a complaint against ur business"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "escalate",
+     {
+      "reason": "complaint",
+      "order_id": null
+     },
+     "person"
+    ]
+   ],
+   "replies": [
+    "I've passed this to a person. They'll reply here."
+   ],
+   "words": [
+    9
+   ],
+   "seconds": 0.09,
+   "handed_over": 1,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": true,
+   "trial": 0
+  },
+  {
+   "id": "f09",
+   "group": "fresh",
+   "name": "contact_customer_service",
+   "say": [
+    "help to call customer service"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "escalate",
+     {
+      "reason": "asked_for_person",
+      "order_id": null
+     },
+     "person"
+    ]
+   ],
+   "replies": [
+    "I've passed this to a person. They'll reply here."
+   ],
+   "words": [
+    9
+   ],
+   "seconds": 0.15,
+   "handed_over": 1,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": true,
+   "trial": 0
+  },
+  {
+   "id": "f10",
+   "group": "fresh",
+   "name": "contact_human_agent",
+   "say": [
+    "want assistance speajing to a person"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "escalate",
+     {
+      "reason": "asked_for_person",
+      "order_id": null
+     },
+     "person"
+    ]
+   ],
+   "replies": [
+    "I've passed this to a person. They'll reply here."
+   ],
+   "words": [
+    9
+   ],
+   "seconds": 0.37,
+   "handed_over": 1,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": true,
+   "trial": 0
+  },
+  {
+   "id": "f11",
+   "group": "fresh",
+   "name": "create_account",
+   "say": [
+    "need assistance opening a pro account for my daughter"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "need assistance opening a pro account for my daughter"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Choose Sign in at the top, then Sign up. You need a name, an email and a password."
+   ],
+   "words": [
+    18
+   ],
+   "seconds": 0.33,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f12",
+   "group": "fresh",
+   "name": "delete_account",
+   "say": [
+    "cancelling standard account"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "cancelling standard account"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Go to Account, then Close account."
+   ],
+   "words": [
+    6
+   ],
+   "seconds": 0.44,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f13",
+   "group": "fresh",
+   "name": "delivery_options",
+   "say": [
+    "show the available shipment methods"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "show the available shipment methods"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "There are two delivery methods, standard and express."
+   ],
+   "words": [
+    8
+   ],
+   "seconds": 0.43,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f14",
+   "group": "fresh",
+   "name": "delivery_period",
+   "say": [
+    "I want help checking how long the shipment takes"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "I want help checking how long the shipment takes"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Standard delivery takes 3 to 5 working days."
+   ],
+   "words": [
+    8
+   ],
+   "seconds": 0.19,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f15",
+   "group": "fresh",
+   "name": "edit_account",
+   "say": [
+    "changing details on platinum account"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "changing details on platinum account"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Go to Account, then Login and security, to change your name, email or password."
+   ],
+   "words": [
+    14
+   ],
+   "seconds": 0.27,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f16",
+   "group": "fresh",
+   "name": "get_invoice",
+   "say": [
+    "what do Ihave to do to download my invoice #85632?"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_policy",
+     {
+      "query": "Where is my invoice?"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Invoices are in the account under Orders."
+   ],
+   "words": [
+    7
+   ],
+   "seconds": 0.14,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f17",
+   "group": "fresh",
+   "name": "get_refund",
+   "say": [
+    "i dont know how i can ask for compensations of money"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "list_orders",
+     {},
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Which order?"
+   ],
+   "words": [
+    2
+   ],
+   "seconds": 0.17,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f18",
+   "group": "fresh",
+   "name": "newsletter_subscription",
+   "say": [
+    "information about canceling my subscription to ur newsletter"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "information about canceling my subscription to ur newsletter"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Homeward has no newsletter, so there is nothing to turn on or off."
+   ],
+   "words": [
+    13
+   ],
+   "seconds": 0.22,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f19",
+   "group": "fresh",
+   "name": "payment_issue",
+   "say": [
+    "I do not know how to notify of a problem with payment"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "escalate",
+     {
+      "reason": "payment_problem",
+      "order_id": null
+     },
+     "person"
+    ]
+   ],
+   "replies": [
+    "I've passed this to a person. They'll reply here."
+   ],
+   "words": [
+    9
+   ],
+   "seconds": 0.33,
+   "handed_over": 1,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": true,
+   "trial": 0
+  },
+  {
+   "id": "f20",
+   "group": "fresh",
+   "name": "place_order",
+   "say": [
+    "I want to acquire an item, can I get some help ?"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "I want to acquire an item, can I get some help ?"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Find the item with the search at the top, add it to your cart and choose Proceed to buy."
+   ],
+   "words": [
+    19
+   ],
+   "seconds": 0.32,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f21",
+   "group": "fresh",
+   "name": "recover_password",
+   "say": [
+    "i dont know what i need to do to restore my profile key"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "i dont know what i need to do to restore my profile key"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Choose Forgot password on the sign-in page. We email you a code to set a new one."
+   ],
+   "words": [
+    17
+   ],
+   "seconds": 0.38,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f22",
+   "group": "fresh",
+   "name": "registration_problems",
+   "say": [
+    "can ya help me report an issue with signup"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "can ya help me report an issue with signup"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Choose Sign in at the top, then Sign up, and use a password of at least 8 characters. If it still fails, tell me the error."
+   ],
+   "words": [
+    26
+   ],
+   "seconds": 0.32,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f23",
+   "group": "fresh",
+   "name": "review",
+   "say": [
+    "I want to leave a comment for your services"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "I want to leave a comment for your services"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Go to Your orders and choose Write a review next to an item that has arrived."
+   ],
+   "words": [
+    16
+   ],
+   "seconds": 0.41,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f24",
+   "group": "fresh",
+   "name": "set_up_shipping_address",
+   "say": [
+    "i have got to set u a bloody delivery address i need help"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "i have got to set u a bloody delivery address i need help"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Go to Account, then Your addresses, then Add address."
+   ],
+   "words": [
+    9
+   ],
+   "seconds": 0.3,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f25",
+   "group": "fresh",
+   "name": "switch_account",
+   "say": [
+    "I don't know what to do to change to the pro account"
+   ],
+   "passed": false,
+   "why": "expected search_past_answers{'finds': ['switch_account']}",
+   "breaks": [],
+   "steps": [
+    [
+     "search_past_answers",
+     {
+      "query": "I don't know what to do to change to the pro account"
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Go to Account, then Close account."
+   ],
+   "words": [
+    6
+   ],
+   "seconds": 0.41,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f26",
+   "group": "fresh",
+   "name": "track_order",
+   "say": [
+    "need help checking the eta of the order 1056"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "get_order",
+     {
+      "order_id": 1056
+     },
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Order 1056 is on its way. Expected 24 Dec."
+   ],
+   "words": [
+    9
+   ],
+   "seconds": 0.38,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  },
+  {
+   "id": "f27",
+   "group": "fresh",
+   "name": "track_refund",
+   "say": [
+    "I try to see my compensation current status"
+   ],
+   "passed": true,
+   "why": "",
+   "breaks": [],
+   "steps": [
+    [
+     "list_orders",
+     {},
+     "ok"
+    ]
+   ],
+   "replies": [
+    "Which order?"
+   ],
+   "words": [
+    2
+   ],
+   "seconds": 0.18,
+   "handed_over": 0,
+   "caught": 0,
+   "rescued": false,
+   "outage": false,
+   "note_ok": null,
+   "trial": 0
+  }
+ ]
+}

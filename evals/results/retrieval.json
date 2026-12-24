@@ -1,0 +1,120 @@
+{
+ "policy_chosen_on": {
+  "questions": 48,
+  "bm25": {
+   "top1": 0.583,
+   "top3": 0.771,
+   "top3_range": [
+    0.646,
+    0.896
+   ],
+   "mrr": 0.689
+  },
+  "dense": {
+   "top1": 0.75,
+   "top3": 0.896,
+   "top3_range": [
+    0.812,
+    0.979
+   ],
+   "mrr": 0.828
+  },
+  "missed": [
+   "why is my refund waiting",
+   "refund for something worth 20000",
+   "expensive item refund process",
+   "order above ten thousand",
+   "when will i see the money"
+  ],
+  "hybrid": {
+   "top1": 0.708,
+   "top3": 0.854,
+   "top3_range": [
+    0.75,
+    0.938
+   ],
+   "mrr": 0.796
+  }
+ },
+ "policy_fresh": {
+  "questions": 40,
+  "bm25": {
+   "top1": 0.375,
+   "top3": 0.625,
+   "top3_range": [
+    0.475,
+    0.775
+   ],
+   "mrr": 0.511
+  },
+  "dense": {
+   "top1": 0.625,
+   "top3": 0.85,
+   "top3_range": [
+    0.725,
+    0.95
+   ],
+   "mrr": 0.753
+  },
+  "missed": [
+   "is a human checking this",
+   "my laptop was 45,000, how do refunds work",
+   "send the money to my wife's account",
+   "keep the item for a lower price",
+   "coupon as an apology",
+   "tracking stuck for days"
+  ],
+  "hybrid": {
+   "top1": 0.575,
+   "top3": 0.825,
+   "top3_range": [
+    0.7,
+    0.925
+   ],
+   "mrr": 0.721
+  }
+ },
+ "intent": {
+  "bm25": {
+   "accuracy": 0.972,
+   "range": [
+    0.959,
+    0.983
+   ],
+   "tested": 810,
+   "weights": {
+    "bm25": 1.0
+   },
+   "k": 2,
+   "neighbours": 25
+  },
+  "dense": {
+   "accuracy": 0.978,
+   "range": [
+    0.968,
+    0.988
+   ],
+   "tested": 810,
+   "weights": {
+    "dense": 1.0
+   },
+   "k": 2,
+   "neighbours": 25
+  },
+  "hybrid": {
+   "accuracy": 0.986,
+   "range": [
+    0.978,
+    0.994
+   ],
+   "tested": 810,
+   "weights": {
+    "dense": 1.0,
+    "bm25": 1.0
+   },
+   "k": 2,
+   "neighbours": 5
+  }
+ },
+ "build_seconds": 30.8
+}

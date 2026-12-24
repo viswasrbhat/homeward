@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1738">
+<title>Both sides, Homeward</title>
+<meta name="description" content="A support agent that asks a person before money moves.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400..800&family=Anek+Kannada:wght@400..800&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+<script type="module" src="/static/demo.js"></script>
+</head>
+<body class="whole">
+<header class="scene" id="scene">
+  <h1 class="board">
+    <span lang="kn" translate="no">ಮನೆಯತ್ತ</span>
+    <strong translate="no">HOMEWARD</strong>
+    <span lang="hi" translate="no">घर की ओर</span>
+  </h1>
+  <div class="corner"><nav aria-label="Pages"><a href="/desk">Support</a><a href="/demo" aria-current="page">Both sides</a><a href="/results">Test results</a></nav></div>
+  <p class="total" id="total"></p>
+</header>
+<div class="tabs" role="tablist" aria-label="Side">
+  <button role="tab" id="tab-customer" aria-controls="customer">Customer</button>
+  <button role="tab" id="tab-approver" aria-controls="approver">Approver <b id="tab-count"></b></button>
+</div>
+<main class="both" id="main" data-side="customer">
+  <section class="side" id="customer" aria-labelledby="customer-title">
+    <div class="bar">
+      <h2 class="plate" id="customer-title"><a href="/" target="_blank" title="Open this page on its own">Customer</a></h2>
+      <select class="pick" id="who" name="customer" aria-label="Customer" autocomplete="off"></select>
+      <span class="brain" id="brain"></span>
+      <button class="quiet" id="new-chat">New chat</button>
+    </div>
+    <div class="chat" id="chat"></div>
+  </section>
+  <section class="side cabin" id="approver" aria-labelledby="approver-title">
+    <div class="bar">
+      <h2 class="plate" id="approver-title"><a href="/desk" target="_blank" title="Open this page on its own">Approver</a></h2>
+      <span class="count" id="count"></span>
+      <button class="quiet" id="reset">Reset demo</button>
+    </div>
+    <div class="work" id="work" tabindex="0" aria-label="Decide"><div class="slips" id="list"></div><div class="rows" id="done"></div></div>
+  </section>
+</main>
+<p class="lost" id="lost" role="status" hidden>Reconnecting…</p>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>
